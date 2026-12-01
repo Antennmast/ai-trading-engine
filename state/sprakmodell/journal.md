@@ -251,3 +251,21 @@
 - **PROT** (PROTECTOR FORSIKRG) -0.10: Svak 60-dagers trend og 8,7 % under årshøyden, med beskjeden kortsiktig oppgang.
 - **ENDUR** (ENDÚR) -0.20: Nyhet om stengning av skipsvedlikeholdsvirksomheten svekker utsiktene til tross for positiv 20-dagersutvikling.
 - **RBREW.CO** (ROYAL UNIBREW) -0.20: Kursen ligger 22,6 % under 52-ukers høy og trenden er svak, så vi bør unngå kjøp.
+
+## 2026-11-30
+
+- **MORLD** (MORELD) +0.35: Sterk momentum på alle horisonter og på toppnivå, mens ledelsesskiftet er nøytralt.
+- **MEDI** (MEDISTIM) +0.35: Sterk trend over 60 og 126 dager, nær toppen, og innsidehandelen gir ingen tydelig negativt signal.
+- **NKR** (NEKKAR) +0.30: Sterk momentum og ny 52-ukers høyde, men kursen har steget mye på kort tid, så risikoen for tilbakefall øker.
+- **GMAB.CO** (GENMAB) +0.30: Kraftig trend over 60 og 126 dager og nær toppen, men 20-dagersavkastningen er svakere.
+- **AMBU-B.CO** (AMBU) +0.30: Solid trend over flere perioder og på 52-ukers høy, med moderat volatilitet.
+- **KID** (KID) +0.25: Stabil oppgang over 60 og 126 dager med lav volatilitet og kurs på ny høy.
+- **PLSV** (PARATUS ENERGY SER) +0.25: Sterk 5-dagers oppgang, på 52-ukers høyde og jevn trend over 60 og 126 dager.
+- **PROT** (PROTECTOR FORSIKRG) +0.15: Moderat positiv trend med lav volatilitet, men fortsatt 7 % under toppen.
+- **KOG** (KONGSBERG GRUPPEN) +0.05: Positiv kortsiktig utvikling, men 13 % under toppen og svak 20-dagerstrend; ansattprogrammet er nøytralt.
+- **ORNBV.HE** (ORION) +0.00: Svak siste uke og måned, ca. 4 % under 52-ukers høy, så momentumet har flatet ut.
+- **HUNT** (HUNTER GROUP) -0.10: Svært sterk oppgang, men 267 % på 126 dager og høy volatilitet gir overopphetet risiko.
+- **PUBLI** (PUBLIC PROPERTY IN) -0.10: Svak langsiktig utvikling og 22 % under 52-ukers høyde.
+- **ENDUR** (ENDÚR) -0.20: Nedleggelse av skipsvedlikeholdsvirksomheten er et negativt signal, og aksjen er litt under toppen.
+- **DDRIL** (DOLPHIN DRILLING) -0.30: Negativ 126-dagers avkastning og 32 % under toppen; kortsiktig oppgang endrer ikke bildet.
+- **APR** (APPEAR) -0.40: Ca. 56 % under 52-ukers høy og negativ 126-dagersavkastning, så trenden er brutt.
