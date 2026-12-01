@@ -269,3 +269,21 @@
 - **ENDUR** (ENDÚR) -0.20: Nedleggelse av skipsvedlikeholdsvirksomheten er et negativt signal, og aksjen er litt under toppen.
 - **DDRIL** (DOLPHIN DRILLING) -0.30: Negativ 126-dagers avkastning og 32 % under toppen; kortsiktig oppgang endrer ikke bildet.
 - **APR** (APPEAR) -0.40: Ca. 56 % under 52-ukers høy og negativ 126-dagersavkastning, så trenden er brutt.
+
+## 2026-12-01
+
+- **NKR** (NEKKAR) +0.40: Sterk trend på alle tidshorisonter og kursen står nær 52-ukershøyden, men momentumet kan være strukket etter 32 % på 20 dager.
+- **MEDI** (MEDISTIM) +0.35: Jevn oppgang over 60 og 126 dager med moderat volatilitet; kun en handelsmelding som nyhet.
+- **AMBU-B.CO** (AMBU) +0.35: Pent momentum på alle horisonter, nær 52-ukers høy og moderat volatilitet.
+- **MORLD** (MORELD) +0.30: Sterk 126-dagers avkastning (+57 %) og kurs på ny høy; ledelsesskiftet er nøytralt for kortsiktig utsikt.
+- **GMAB.CO** (GENMAB) +0.30: Svært sterk langsiktig trend (+145 % på 126 dager) og kurs på toppen, men 20-dagers avkastning er moderat.
+- **KID** (KID) +0.30: Jevn og lavvolatil oppgang over 20, 60 og 126 dager, med kursen nær 52-ukers høy.
+- **GN.CO** (GN STORE NORD) +0.25: Sterk trend og på toppen, men en 12 % oppgang på fem dager gir risiko for kortsiktig tilbakegang.
+- **SNTIA** (SENTIA) +0.25: Stabil oppgang over flere horisonter, kurs på ny høy og lav volatilitet.
+- **ENDUR** (ENDÚR) +0.15: Moderat positiv trend og stabil kurs nær toppen, men lite overbevisende kortsiktig momentum.
+- **ORNBV.HE** (ORION) +0.10: Langsiktig trend er intakt, men svak kortsiktig utvikling med negativ 5-dagersavkastning og lite momentum siste 20 dager.
+- **DOFG** (DOF GROUP) +0.10: Kursen er på toppen etter 13,5 % på fem dager, og salg av fartøy gir blandet signal.
+- **KOG** (KONGSBERG GRUPPEN) +0.10: Kortsiktig momentum er svakt med bare 1,7 % siste 20 dager og 12 % under toppen, til tross for en god 5-dagers bevegelse.
+- **HUNT** (HUNTER GROUP) +0.00: Svært sterk oppgang over 126 dager, men høy volatilitet (6,7 %) og bare en PDMR-melding gjør inngang risikabel.
+- **PUBLI** (PUBLIC PROPERTY IN) -0.20: Negativ 126-dagers avkastning og 21 % under toppen; kortvarig oppgang på 12 % er for svak til å endre bildet.
+- **DDRIL** (DOLPHIN DRILLING) -0.40 (sprik 0.30 mellom 3 svar): Negativ 126-dagers avkastning og 31 % under 52-ukers høy, så den er ikke i en opptrend til tross for kortsiktig bounce.

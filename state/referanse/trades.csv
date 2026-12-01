@@ -245,3 +245,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-30,BWO,BUY,0.1805,41.2,NOK,1.0,0.0,0.0,dividend reinvested
 2026-11-30,EQT.ST,DIV,1.5945,2.5,SEK,0.9538,0.0,3.8,dividend
 2026-11-30,EQT.ST,BUY,0.0129,308.0,SEK,0.9538,0.0,0.0,dividend reinvested
+2026-12-01,PEN,DIV,16.1211,0.356,NOK,1.0,0.0,5.74,dividend
+2026-12-01,PEN,BUY,0.2004,28.55,NOK,1.0,0.0,0.0,dividend reinvested

@@ -139,3 +139,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-30,MORLD,SELL,632,29.0855,NOK,1.0,10,256.15,flat at close
 2026-11-30,KOG,SELL,50,363.5181,NOK,1.0,10,76.87,flat at close
 2026-11-30,MEDI,SELL,52,353.823,NOK,1.0,10,179.7,flat at close
+2026-12-01,HUNT,BUY,768,23.2116,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-01,PLSV,BUY,338,53.5267,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-01,XPLRA,BUY,747,24.7624,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-01,APR,BUY,465,38.019,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-01,KOG,BUY,49,365.0824,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-01,HUNT,SELL,768,22.6387,NOK,1.0,10,-450.01,flat at close
+2026-12-01,PLSV,SELL,338,53.7731,NOK,1.0,10,73.27,flat at close
+2026-12-01,XPLRA,SELL,747,24.4378,NOK,1.0,10,-252.48,flat at close
+2026-12-01,APR,SELL,465,35.982,NOK,1.0,10,-957.2,flat at close
+2026-12-01,KOG,SELL,49,366.4167,NOK,1.0,10,55.38,flat at close
