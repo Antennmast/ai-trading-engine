@@ -15,3 +15,4 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m tools.diag_prices
       - run: python -m tools.fill_sensitivity
+      - run: python -m tools.dividend_momentum
