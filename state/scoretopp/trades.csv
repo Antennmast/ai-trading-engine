@@ -11,3 +11,22 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-11,MORLD,BUY,364,26.8634,NOK,1.0,10,0.0,top 10 score (77)
 2026-11-13,MOWI,DIV,42,2.3,NOK,1.0,0.0,96.6,dividend
 2026-11-18,ATEA,DIV,57,3.75,NOK,1.0,0.0,213.75,dividend
+2026-12-02,PLSV,DIV,193,2.15,NOK,1.0,0.0,414.95,dividend
+2026-12-02,ATEA,SELL,57,166.9165,NOK,1.0,10,-179.2,dropped out of top scores
+2026-12-02,KCC,SELL,93,111.944,NOK,1.0,10,761.17,dropped out of top scores
+2026-12-02,MORLD,SELL,364,29.1854,NOK,1.0,10,835.2,dropped out of top scores
+2026-12-02,PLSV,SELL,193,51.974,NOK,1.0,10,404.78,dropped out of top scores
+2026-12-02,SALM,SELL,16,564.7175,NOK,1.0,10,-467.26,dropped out of top scores
+2026-12-02,SB1NO,SELL,40,232.3838,NOK,1.0,10,-299.44,dropped out of top scores
+2026-12-02,SBNOR,SELL,46,204.8475,NOK,1.0,10,-182.81,dropped out of top scores
+2026-12-02,WWIB,SELL,11,887.556,NOK,1.0,10,596.54,dropped out of top scores
+2026-12-02,ZAP,SELL,165,60.7696,NOK,1.0,10,392.67,dropped out of top scores
+2026-12-02,ODL,BUY,93,105.0525,NOK,1.0,10,0.0,top 10 score (80)
+2026-12-02,BWLPG,BUY,42,232.116,NOK,1.0,10,0.0,top 10 score (80)
+2026-12-02,SMOP,BUY,172,57.8289,NOK,1.0,10,0.0,top 10 score (79)
+2026-12-02,WWI,BUY,10,922.461,NOK,1.0,10,0.0,top 10 score (79)
+2026-12-02,AFG,BUY,48,204.102,NOK,1.0,10,0.0,top 10 score (79)
+2026-12-02,HSHP,BUY,62,159.0795,NOK,1.0,10,0.0,top 10 score (79)
+2026-12-02,HUNT,BUY,434,22.9615,NOK,1.0,10,0.0,top 10 score (78)
+2026-12-02,FRO,BUY,20,489.8448,NOK,1.0,10,0.0,top 10 score (78)
+2026-12-02,GOD,BUY,643,15.5578,NOK,1.0,10,0.0,top 10 score (78)

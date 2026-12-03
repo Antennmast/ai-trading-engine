@@ -26,3 +26,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-30,DSV.CO,SELL,2,1438.7803,DKK,1.4267,10,151.47,bounce: close above 5-day average
 2026-12-01,JYSK.CO,SELL,6,1081.459,DKK,1.4245,10,-27.8,bounce: close above 5-day average
 2026-12-01,FORTUM.HE,SELL,25,22.4388,EUR,10.65342,10,85.28,bounce: close above 5-day average
+2026-12-02,ISS.CO,SELL,9,304.4477,DKK,1.4257,10,93.93,bounce: close above 5-day average
+2026-12-02,SALM,BUY,11,565.2825,NOK,1.0,10,0.0,dip in uptrend (RSI 8); sized by risk per trade
+2026-12-02,CARL-B.CO,BUY,6,986.493,DKK,1.4257,10,0.0,dip in uptrend (RSI 10); sized by risk per trade

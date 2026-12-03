@@ -287,3 +287,21 @@
 - **HUNT** (HUNTER GROUP) +0.00: Svært sterk oppgang over 126 dager, men høy volatilitet (6,7 %) og bare en PDMR-melding gjør inngang risikabel.
 - **PUBLI** (PUBLIC PROPERTY IN) -0.20: Negativ 126-dagers avkastning og 21 % under toppen; kortvarig oppgang på 12 % er for svak til å endre bildet.
 - **DDRIL** (DOLPHIN DRILLING) -0.40 (sprik 0.30 mellom 3 svar): Negativ 126-dagers avkastning og 31 % under 52-ukers høy, så den er ikke i en opptrend til tross for kortsiktig bounce.
+
+## 2026-12-02
+
+- **GMAB.CO** (GENMAB) +0.40: Svært sterk trend over 60 og 126 dager, og kursen er i 52-ukers høy med jevn 20-dagers oppgang.
+- **NKR** (NEKKAR) +0.35: Sterk trend over 20, 60 og 126 dager, og aksjen handler nær 52-ukers høy med moderat volatilitet.
+- **SNTIA** (SENTIA) +0.35: Flere kontraktsnyheter, stigende trend over 126 dager og kurs på toppnivå.
+- **MORLD** (MORELD) +0.30: God momentum over 126 dager og nær toppen, mens ledelsesskiftet er nøytralt for kursutsiktene.
+- **MEDI** (MEDISTIM) +0.30: Stabil oppgang over flere perioder og handler nær 52-ukers høy, med lav-moderat volatilitet.
+- **AMBU-B.CO** (AMBU) +0.30: Jevn oppgang over 60 og 126 dager, nær toppen, og den siste uken har gitt en god start.
+- **GN.CO** (GN STORE NORD) +0.25: Positiv trend over 20, 60 og 126 dager og kursen står i nærheten av 52-ukers høy.
+- **ENDUR** (ENDÚR) +0.25: Jevn oppgang over 60 og 126 dager og nær 52-ukers høy, med moderat volatilitet.
+- **ORNBV.HE** (ORION) +0.20: Langsiktig trend er positiv, men 20-dagersavkastningen på 4,1 % er svak, så den har mindre fart nå.
+- **DOFG** (DOF GROUP) +0.15: Kortsiktig sterk stigning, men 60-dagers trend er svak og nyhetene er nøytrale.
+- **HUNT** (HUNTER GROUP) +0.10: Svært sterk langsiktig oppgang, men volatiliteten er høy og kursen har steget raskt, så risikoen er stor.
+- **KOG** (KONGSBERG GRUPPEN) +0.10: Kurs 9,4 % under 52-ukers høy, og den svakere langsiktige trenden begrenser oppsiden.
+- **SUBC** (SUBSEA 7) +0.00: Sterk 5-dagers oppgang på 17 % etter svakere trend over 60 og 126 dager gir fare for tilbakegang.
+- **PUBLI** (PUBLIC PROPERTY IN) -0.20: Svak trend over 60 og 126 dager og 18,5 % under 52-ukers høy; kortsiktig oppgang er ikke nok.
+- **DDRIL** (DOLPHIN DRILLING) -0.40: Negativ utvikling over 20 og 126 dager, og kursen er 30,9 % under 52-ukers høy, så trenden er svak.

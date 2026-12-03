@@ -10,3 +10,10 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-11,PLT,BUY,860,11.2056,NOK,1.0,29,0.0,top 10 momentum 12-1 (+116%)
 2026-11-11,GOD,BUY,649,14.9074,NOK,1.0,29,0.0,top 10 momentum 12-1 (+108%)
 2026-11-23,HAUTO,DIV,56,5.0461,NOK,1.0,0.0,282.58,dividend
+2026-12-02,OKEA,DIV,214,2.0,NOK,1.0,0.0,428.0,dividend
+2026-12-02,CMBTO,SELL,61,181.5092,NOK,1.0,29,1412.45,dropped out of top ranks
+2026-12-02,GOD,SELL,649,15.5422,NOK,1.0,29,382.97,dropped out of top ranks
+2026-12-02,PLT,SELL,860,14.9525,NOK,1.0,29,3193.35,dropped out of top ranks
+2026-12-02,CRNA,BUY,1290,8.3242,NOK,1.0,29,0.0,top 10 momentum 12-1 (+800%)
+2026-12-02,SMOP,BUY,187,57.8289,NOK,1.0,29,0.0,top 10 momentum 12-1 (+110%)
+2026-12-02,VAR,BUY,239,45.2226,NOK,1.0,29,0.0,top 10 momentum 12-1 (+97%)

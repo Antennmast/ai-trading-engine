@@ -12,3 +12,10 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-20,HSHP,DIV,64,1.9514,NOK,1.0,0.0,124.89,dividend
 2026-11-20,OET,DIV,12,68.2976,NOK,1.0,0.0,819.57,dividend
 2026-11-23,HAUTO,DIV,56,5.0461,NOK,1.0,0.0,282.58,dividend
+2026-12-02,OKEA,DIV,214,2.0,NOK,1.0,0.0,428.0,dividend
+2026-12-02,CMBTO,SELL,61,181.5092,NOK,1.0,10,1431.45,dropped out of top ranks
+2026-12-02,HSHP,SELL,64,158.9205,NOK,1.0,10,389.63,dropped out of top ranks
+2026-12-02,NSKOG,SELL,267,38.2808,NOK,1.0,10,487.33,dropped out of top ranks
+2026-12-02,CRNA,BUY,1282,8.3242,NOK,1.0,10,0.0,top 10 momentum 12-1 (+800%)
+2026-12-02,SMOP,BUY,186,57.8289,NOK,1.0,10,0.0,top 10 momentum 12-1 (+110%)
+2026-12-02,BWLPG,BUY,45,232.116,NOK,1.0,10,0.0,top 10 momentum 12-1 (+109%)
