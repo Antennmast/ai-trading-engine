@@ -38,6 +38,21 @@ def export_scores(db_path, universe_csv, out_csv, days: int = 30) -> int:
     return len(out)
 
 
+def saved_after_close(day: str, created_at) -> bool:
+    """True if a row for `day` was written after Oslo's close that day (16:30 local time)."""
+    if not created_at:
+        return True                                    # older rows without a timestamp
+    from datetime import datetime, time
+    from zoneinfo import ZoneInfo
+    oslo = ZoneInfo("Europe/Oslo")
+    try:
+        created = datetime.fromisoformat(str(created_at).replace("Z", "")).replace(tzinfo=ZoneInfo("UTC"))
+        close = datetime.combine(datetime.fromisoformat(day).date(), time(16, 30), oslo)
+    except ValueError:
+        return True
+    return created >= close
+
+
 def compare_closes(db_path, bars: dict, tickers: dict[str, str], tolerance: float = 0.01) -> dict | None:
     """Cross-check our closes against aksjescore's for the newest date both have.
 
@@ -48,8 +63,10 @@ def compare_closes(db_path, bars: dict, tickers: dict[str, str], tolerance: floa
         return None
     con = sqlite3.connect(f"file:{Path(db_path).resolve()}?mode=ro", uri=True)
     try:
+        cols = {r[1] for r in con.execute("PRAGMA table_info(daily_scores)")}
+        created = "created_at" if "created_at" in cols else "NULL"
         rows = con.execute(
-            "SELECT ticker, score_date, close_price FROM daily_scores WHERE close_price > 0 "
+            f"SELECT ticker, score_date, close_price, {created} FROM daily_scores WHERE close_price > 0 "
             "AND score_date >= date('now', '-10 days')").fetchall()
     except sqlite3.Error:
         return None
@@ -57,7 +74,9 @@ def compare_closes(db_path, bars: dict, tickers: dict[str, str], tolerance: floa
         con.close()
     by_ticker = {t: s for s, t in tickers.items()}
     theirs: dict[str, dict[str, float]] = {}
-    for ticker, day, close in rows:
+    for ticker, day, close, created in rows:
+        if not saved_after_close(day, created):
+            continue            # saved during the trading day: not a closing price (seen 2026-12-02)
         if ticker in by_ticker:
             theirs.setdefault(day, {})[by_ticker[ticker]] = float(close)
     days = sorted(theirs, reverse=True)

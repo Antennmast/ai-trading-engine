@@ -94,12 +94,20 @@ def test_newest_bar_gets_its_close_from_the_market_price_once_the_session_is_ove
     quote["high"], quote["low"] = [383.8, 395.0], [373.2, 385.4]
     meta = payload["chart"]["result"][0]["meta"]
     close_time = stamps[-1] + 7 * 3600 + 26 * 60                          # 16:26 Oslo time, same day
-    meta.update(regularMarketPrice=395.2, regularMarketTime=close_time)
+    meta.update(regularMarketPrice=395.2, regularMarketTime=close_time,
+                currentTradingPeriod={"regular": {"end": stamps[-1] + 7 * 3600 + 30 * 60}})
     df = parse_chart(payload, now_ts=close_time + 3600)
     bar = df.loc[date(2026, 11, 11)]
     assert (bar["open"], bar["close"], bar["high"], bar["low"]) == (385.4, 395.2, 395.2, 385.4)
-    # still trading (price is only minutes old): the unfinished bar is left out
-    assert list(parse_chart(payload, now_ts=close_time + 60).index) == [date(2026, 11, 10)]
+    # still trading: the unfinished bar is left out, even when the (delayed) price is old
+    meta.update(regularMarketTime=stamps[-1] + 4 * 3600)                   # 13:00 Oslo
+    assert list(parse_chart(payload, now_ts=stamps[-1] + 5 * 3600).index) == [date(2026, 11, 10)]
+    # without session information nothing is filled in
+    no_period = {k: v for k, v in meta.items() if k != "currentTradingPeriod"}
+    payload["chart"]["result"][0]["meta"] = no_period
+    assert list(parse_chart(payload, now_ts=close_time + 3600).index) == [date(2026, 11, 10)]
+    payload["chart"]["result"][0]["meta"] = meta
+    meta.update(regularMarketTime=close_time)
     # a price from another day is never used for this bar
     meta["regularMarketTime"] = close_time - 86400
     assert list(parse_chart(payload, now_ts=close_time + 3600).index) == [date(2026, 11, 10)]
@@ -107,6 +115,7 @@ def test_newest_bar_gets_its_close_from_the_market_price_once_the_session_is_ove
     payload, stamps = _chart([2081.4, None], opens=[2079.9, 0.0])
     q2 = payload["chart"]["result"][0]["indicators"]["quote"][0]
     q2["high"], q2["low"] = [2084.9, 0.0], [2068.4, 0.0]
-    payload["chart"]["result"][0]["meta"].update(regularMarketPrice=2106.49, regularMarketTime=stamps[-1] + 9 * 3600)
+    payload["chart"]["result"][0]["meta"].update(regularMarketPrice=2106.49, regularMarketTime=stamps[-1] + 9 * 3600,
+                                                 currentTradingPeriod={"regular": {"end": stamps[-1] + 9 * 3600}})
     idx = parse_chart(payload, closes_only=True, now_ts=stamps[-1] + 12 * 3600)
     assert idx["close"].tolist() == [2081.4, 2106.49]

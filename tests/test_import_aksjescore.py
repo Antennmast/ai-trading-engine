@@ -51,3 +51,13 @@ def test_compare_closes_flags_disagreements(tmp_path):
     con.commit(); con.close()
     out = compare_closes(db, bars, {f"S{i}": f"S{i}.OL" for i in range(25)})
     assert out["compared"] == 24 and out["mismatched"] == []
+
+
+def test_rows_saved_during_the_trading_day_are_not_compared():
+    from app.import_aksjescore import saved_after_close
+    assert not saved_after_close("2026-12-02", "2026-12-02 14:08:01")   # 15:08 in Oslo
+    assert saved_after_close("2026-12-02", "2026-12-02 23:10:00")
+    assert saved_after_close("2026-12-02", "2026-12-03 02:00:00")
+    assert not saved_after_close("2026-07-01", "2026-07-01 14:00:00")   # 16:00 summer time
+    assert saved_after_close("2026-07-01", "2026-07-01 14:31:00")
+    assert saved_after_close("2026-12-02", None)

@@ -79,3 +79,13 @@ Våre modeller holder 10 aksjer og har derfor større avvik fra referansen.
   commit av docs-mappen.
 - Aksjescore lagret mandag 16. november som 17. november fordi jobben startet etter
   midnatt UTC. Rettet 17. november i aksjescore; 16. november mangler der.
+
+## 2026-12-03 – drift (ingen regelendringer)
+
+- Kjøringen natt til 3. desember stoppet på datakontrollen: 85 av 253 sluttkurser for
+  2. desember avvek fra aksjescore. Aksjescore hadde kjørt 15:08 norsk tid og lagret
+  kurser fra midt i børsdagen som sluttkurser, fordi regelen «siste kurs minst 15 minutter
+  gammel» ikke virker når Yahoo uansett er 15 minutter forsinket.
+- Rettet i begge repoer: nyeste dags sluttkurs brukes først når børsdagen er over.
+  Datakontrollen hopper nå over aksjescore-rader lagret før børsslutt samme dag.
+- 2. desember ble bokført etter rettelsen.

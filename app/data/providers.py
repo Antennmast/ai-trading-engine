@@ -84,8 +84,8 @@ def parse_chart(payload: dict, closes_only: bool = False, now_ts: float | None =
 
     Yahoo leaves the close of the newest daily bar empty for many hours after the session
     and reports the closing price as `regularMarketPrice` instead. That price is used for
-    the newest bar when it belongs to the same day and is at least 15 minutes old (the
-    session is over). Any other bar without a close is dropped.
+    the newest bar when it belongs to the same day and the regular session has ended
+    (meta.currentTradingPeriod.regular.end). Any other bar without a close is dropped.
     With closes_only (indices, FX) the other price fields may be missing or zero.
     """
     import time as _time
@@ -96,9 +96,12 @@ def parse_chart(payload: dict, closes_only: bool = False, now_ts: float | None =
     quote = {k: list(v) if v else v for k, v in result["indicators"]["quote"][0].items()}
     closes = quote.get("close") or []
     last_price, last_time = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
-    if (stamps and closes and closes[-1] is None and last_price and last_time
+    # The session must be over. (Checking the age of the last price is not enough: Yahoo's
+    # Nordic prices are delayed 15 minutes, so a mid-session price always looks old.)
+    session_end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
+    if (stamps and closes and closes[-1] is None and last_price and last_time and session_end
             and (int(last_time) + offset) // 86400 == (int(stamps[-1]) + offset) // 86400
-            and (now_ts or _time.time()) - int(last_time) >= 15 * 60):
+            and (now_ts or _time.time()) >= int(session_end) + 5 * 60):
         closes[-1] = float(last_price)
         for key, pick in (("high", max), ("low", min)):
             series = quote.get(key)
