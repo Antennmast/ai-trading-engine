@@ -108,6 +108,11 @@ def test_newest_bar_gets_its_close_from_the_market_price_once_the_session_is_ove
     assert list(parse_chart(payload, now_ts=close_time + 3600).index) == [date(2026, 11, 10)]
     payload["chart"]["result"][0]["meta"] = meta
     meta.update(regularMarketTime=close_time)
+    # next morning: Yahoo already describes the NEW day's session, which has not ended
+    next_day = {"regular": {"end": stamps[-1] + 86400 + 7 * 3600 + 30 * 60}}
+    meta.update(currentTradingPeriod=next_day)
+    assert parse_chart(payload, now_ts=stamps[-1] + 86400 - 3600).index[-1] == date(2026, 11, 11)
+    meta.update(currentTradingPeriod={"regular": {"end": stamps[-1] + 7 * 3600 + 30 * 60}})
     # a price from another day is never used for this bar
     meta["regularMarketTime"] = close_time - 86400
     assert list(parse_chart(payload, now_ts=close_time + 3600).index) == [date(2026, 11, 10)]

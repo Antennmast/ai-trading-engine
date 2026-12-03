@@ -99,6 +99,11 @@ def parse_chart(payload: dict, closes_only: bool = False, now_ts: float | None =
     # The session must be over. (Checking the age of the last price is not enough: Yahoo's
     # Nordic prices are delayed 15 minutes, so a mid-session price always looks old.)
     session_end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
+    if session_end and stamps:
+        # currentTradingPeriod describes today's (or the next) session, which may be a later
+        # day than the newest bar. Move its closing time onto the newest bar's own day.
+        bar_day = (int(stamps[-1]) + offset) // 86400
+        session_end = bar_day * 86400 + (int(session_end) + offset) % 86400 - offset
     if (stamps and closes and closes[-1] is None and last_price and last_time and session_end
             and (int(last_time) + offset) // 86400 == (int(stamps[-1]) + offset) // 86400
             and (now_ts or _time.time()) >= int(session_end) + 5 * 60):
