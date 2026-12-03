@@ -159,3 +159,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,XPLRA,SELL,728,24.1879,NOK,1.0,10,-246.13,flat at close
 2026-12-02,DOFG,SELL,124,145.2274,NOK,1.0,10,158.08,flat at close
 2026-12-02,GN.CO,SELL,96,129.5352,DKK,1.4257,10,136.59,flat at close
+2026-12-03,SUBC,BUY,45,382.7913,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-03,XPLRA,BUY,727,24.9124,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-03,PUBLI,BUY,912,19.3597,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-03,KOG,BUY,46,380.19,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-03,DOFG,BUY,121,145.3727,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-03,SUBC,SELL,45,380.8095,NOK,1.0,10,-99.18,flat at close
+2026-12-03,XPLRA,SELL,727,24.6877,NOK,1.0,10,-173.43,flat at close
+2026-12-03,PUBLI,SELL,912,19.3203,NOK,1.0,10,-45.88,flat at close
+2026-12-03,KOG,SELL,46,384.7075,NOK,1.0,10,197.81,flat at close
+2026-12-03,DOFG,SELL,121,144.7276,NOK,1.0,10,-88.05,flat at close

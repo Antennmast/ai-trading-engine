@@ -7,3 +7,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-17,KID,DIV,14,2.75,NOK,1.0,0.0,38.5,dividend
 2026-11-25,ELUX-B.ST,SELL,140,29.6088,SEK,0.9579,10,-370.39,stop hit
 2026-11-26,GMAB.CO,BUY,1,3848.9235,DKK,1.4314,10,0.0,uptrend; sized by risk per trade
+2026-12-03,AMBU-B.CO,DIV,53,0.56,DKK,1.4255,0.0,42.31,dividend
+2026-12-03,ORNBV.HE,SELL,6,100.3105,EUR,10.66282,10,-114.95,stop hit

@@ -305,3 +305,21 @@
 - **SUBC** (SUBSEA 7) +0.00: Sterk 5-dagers oppgang på 17 % etter svakere trend over 60 og 126 dager gir fare for tilbakegang.
 - **PUBLI** (PUBLIC PROPERTY IN) -0.20: Svak trend over 60 og 126 dager og 18,5 % under 52-ukers høy; kortsiktig oppgang er ikke nok.
 - **DDRIL** (DOLPHIN DRILLING) -0.40: Negativ utvikling over 20 og 126 dager, og kursen er 30,9 % under 52-ukers høy, så trenden er svak.
+
+## 2026-12-03
+
+- **SNTIA** (SENTIA) +0.45: På ny høy med flere positive kontraktsnyheter og jevn oppgang over alle perioder.
+- **NKR** (NEKKAR) +0.35: Sterk trend med kurs på 52-ukers høy og positiv momentum over 20 og 60 dager, men ingen nyheter å støtte opp.
+- **MEDI** (MEDISTIM) +0.35: Solid oppgang over flere perioder og kurs nær toppen; meldingen om handel er rutinemessig og gir lite ekstra signal.
+- **GMAB.CO** (GENMAB) +0.35: Svært sterk 6-månedersavkastning og på ny høy, med moderat volatilitet.
+- **AMBU-B.CO** (AMBU) +0.30: Står på ny høy med god 60- og 126-dagers trend, men kursen er strukket etter 11 % på en uke.
+- **ORNBV.HE** (ORION) +0.25: Langsiktig trend er god og aksjen står nær toppen, men kortsiktig momentum har avtatt.
+- **SUBC** (SUBSEA 7) +0.25: God kortsiktig oppgang og nær toppen, men svakere lengre trend og høy volatilitet.
+- **ENDUR** (ENDÚR) +0.25: Kurs på toppen med jevn 60-dagers oppgang og moderat volatilitet.
+- **DOFG** (DOF GROUP) +0.25: Nær toppen med god 20-dagers oppgang og 126-dagers trend, med moderat volatilitet.
+- **KOG** (KONGSBERG GRUPPEN) +0.20: God kortsiktig oppgang, men aksjen ligger noe under 52-ukers høy og har moderat langsiktig momentum.
+- **MORLD** (MORELD) +0.15: Langsiktig trend er god, men kursen har flatet ut de siste 5 dagene og ledelsesskiftet gir lite klart signal.
+- **SMOP** (SMARTOPTICS GROUP) +0.05: Svært høy volatilitet (3,8 %) og kraftig 5-dagers oppgang gjør inngang risikabel.
+- **HUNT** (HUNTER GROUP) +0.00: Ekstrem oppgang og høy volatilitet (6,6 %) gir stor risiko, og PDMR-meldingen er nøytral.
+- **PUBLI** (PUBLIC PROPERTY IN) -0.20: Ligger 18 prosent under 52-ukers høy og har svak 60- og 126-dagers trend, selv om siste uke var sterk.
+- **DDRIL** (DOLPHIN DRILLING) -0.70: Negativ 126-dagers avkastning, 30 % under toppen og høy volatilitet tyder på nedtrend.

@@ -30,3 +30,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,HUNT,BUY,434,22.9615,NOK,1.0,10,0.0,top 10 score (78)
 2026-12-02,FRO,BUY,20,489.8448,NOK,1.0,10,0.0,top 10 score (78)
 2026-12-02,GOD,BUY,643,15.5578,NOK,1.0,10,0.0,top 10 score (78)
+2026-12-03,BWLPG,DIV,42,12.7189,NOK,1.0,0.0,534.19,dividend

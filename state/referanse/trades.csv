@@ -253,3 +253,7 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,OKEA,BUY,0.4368,48.0,NOK,1.0,0.0,0.0,dividend reinvested
 2026-12-02,PLSV,DIV,9.5144,2.15,NOK,1.0,0.0,20.46,dividend
 2026-12-02,PLSV,BUY,0.3922,52.0,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-03,BWLPG,DIV,2.3273,12.7189,NOK,1.0,0.0,29.6,dividend
+2026-12-03,BWLPG,BUY,0.1354,218.0,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-03,AMBU-B.CO,DIV,3.8826,0.56,DKK,1.4255,0.0,3.1,dividend
+2026-12-03,AMBU-B.CO,BUY,0.0227,95.65,DKK,1.4255,0.0,0.0,dividend reinvested

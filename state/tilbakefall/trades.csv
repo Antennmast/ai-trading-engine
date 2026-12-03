@@ -29,3 +29,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,ISS.CO,SELL,9,304.4477,DKK,1.4257,10,93.93,bounce: close above 5-day average
 2026-12-02,SALM,BUY,11,565.2825,NOK,1.0,10,0.0,dip in uptrend (RSI 8); sized by risk per trade
 2026-12-02,CARL-B.CO,BUY,6,986.493,DKK,1.4257,10,0.0,dip in uptrend (RSI 10); sized by risk per trade
+2026-12-03,SALM,SELL,11,581.709,NOK,1.0,10,170.69,bounce: close above 5-day average
+2026-12-03,CARL-B.CO,SELL,6,988.5055,DKK,1.4255,10,7.21,bounce: close above 5-day average
+2026-12-03,COLO-B.CO,BUY,10,490.0449,DKK,1.4255,10,0.0,dip in uptrend (RSI 8); sized by risk per trade
