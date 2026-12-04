@@ -9,3 +9,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-26,GMAB.CO,BUY,1,3848.9235,DKK,1.4314,10,0.0,uptrend; sized by risk per trade
 2026-12-03,AMBU-B.CO,DIV,53,0.56,DKK,1.4255,0.0,42.31,dividend
 2026-12-03,ORNBV.HE,SELL,6,100.3105,EUR,10.66282,10,-114.95,stop hit
+2026-12-04,HUNT,BUY,114,22.5113,NOK,1.0,10,0.0,uptrend; sized by risk per trade

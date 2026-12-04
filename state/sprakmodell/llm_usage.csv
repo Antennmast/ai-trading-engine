@@ -18,3 +18,4 @@ date,model,shares,input_tokens,output_tokens,cost_usd
 2026-12-01,claude-haiku-5-5,15,7734,5043,0.00329
 2026-12-02,claude-haiku-5-5,15,7944,4866,0.00323
 2026-12-03,claude-haiku-5-5,15,7890,4828,0.0032
+2026-12-04,claude-haiku-5-5,15,8055,4664,0.00314

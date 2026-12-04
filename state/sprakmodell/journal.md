@@ -323,3 +323,21 @@
 - **HUNT** (HUNTER GROUP) +0.00: Ekstrem oppgang og høy volatilitet (6,6 %) gir stor risiko, og PDMR-meldingen er nøytral.
 - **PUBLI** (PUBLIC PROPERTY IN) -0.20: Ligger 18 prosent under 52-ukers høy og har svak 60- og 126-dagers trend, selv om siste uke var sterk.
 - **DDRIL** (DOLPHIN DRILLING) -0.70: Negativ 126-dagers avkastning, 30 % under toppen og høy volatilitet tyder på nedtrend.
+
+## 2026-12-04
+
+- **NKR** (NEKKAR) +0.40: Sterk trend over 60 og 126 dager, og aksjen ligger nær 52-ukershøyden med moderat volatilitet.
+- **SNTIA** (SENTIA) +0.40: Flere kontraktsnyheter støtter trenden, og kursen ligger nær 52-ukershøyden med god momentum.
+- **MEDI** (MEDISTIM) +0.30: Stabil oppgang over flere perioder og på 52-ukers høy, med kun en rutinemessig insiderhandelsmelding.
+- **GMAB.CO** (GENMAB) +0.30: Svært sterk momentum, men etter kraftig oppgang på 126 dager gir den høye prisen mindre margin.
+- **AMBU-B.CO** (AMBU) +0.30: Solid trend på alle horisonter og på årshøy, men kursen har steget mye den siste tiden.
+- **ORNBV.HE** (ORION) +0.30: Sterk trend over 60 og 126 dager, kurs på toppnivå og moderat volatilitet.
+- **MORLD** (MORELD) +0.25: Positiv 126-dagers avkastning og nær toppen, men ledelsesskiftet gir liten ny informasjon.
+- **KOG** (KONGSBERG GRUPPEN) +0.25: Sterk 5-dagers oppgang etter svakere måneder, men fortsatt 7 % under 52-ukers høy.
+- **ENDUR** (ENDÚR) +0.25: Kurs på toppnivå og god 60-dagers trend, men volatiliteten er forhøyet.
+- **SUBC** (SUBSEA 7) +0.20: Kortsiktig styrke etter 9 % på en uke, men svakere 126-dagerstrend og høy volatilitet.
+- **PROT** (PROTECTOR FORSIKRG) +0.15: Stabil oppgang med lav volatilitet, men momentumet er moderat og insiderhandelsvarslene gir lite ny informasjon.
+- **SMOP** (SMARTOPTICS GROUP) +0.10: Sterk uke, men høy volatilitet og 7 % under toppen gir et svakt grunnlag for kjøp nå.
+- **HUNT** (HUNTER GROUP) +0.00: Svært høy volatilitet og nylig kraftig rally, samtidig som aksjen er 8 % under toppen; for risikabel for nå.
+- **PUBLI** (PUBLIC PROPERTY IN) -0.10: Svak langsiktig utvikling og 17 % under toppen; den korte oppgangen er for tidlig til å være overbevisende.
+- **DDRIL** (DOLPHIN DRILLING) -0.40: Negativ 126-dagersutvikling, 30 % under toppen og svært høy volatilitet.
