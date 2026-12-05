@@ -190,6 +190,18 @@ def main() -> None:
                                if cfg.test_start and pf.last_date is None else None)
                 if replay_from:
                     print(f"[{m.key}] new model: replaying from {replay_from}")
+                if replay_from:
+                    # The tradable set must be the one each past day would have seen.
+                    fx_sym = {s: fx[i.currency] for s, i in instruments.items()}
+                    keep = m_tradable
+
+                    def m_tradable(day, keep=keep, fx_sym=fx_sym):
+                        if day >= max(df.index[-1] for df in bars.values()):
+                            return keep
+                        past = {s: df.loc[:day] for s, df in bars.items()}
+                        ok = liquid_symbols(past, fx_sym, min_turnover=cfg.min_turnover,
+                                            min_price=cfg.min_price)
+                        return ok & ask_ok if m.ask_only else ok
                 rows = run_engine(pf, bars, instruments, fx, cfg.limits_for(m.key), broker, m.strategy,
                                   scores_for(m), use_halt=m.use_halt, tradable=m_tradable,
                                   market=markets, dividend_tax=m_tax, start=replay_from)

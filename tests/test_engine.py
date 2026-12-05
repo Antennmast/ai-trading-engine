@@ -548,3 +548,17 @@ def test_momentum_stop_sells_a_falling_share_and_keeps_the_cash_until_next_month
     assert set(pf.positions) == {"GOOD"}                      # nothing bought in its place
     assert not [t for t in broker.trades if t["side"] == "BUY" and t["date"] > stops[0]["date"]]
     assert pf.cash > 0.4 * pf.equity(FX)
+
+
+def test_tradable_can_change_from_day_to_day():
+    bars = {s: make_bars([100 * 1.004 ** k for k in range(120)]) for s in ("A", "B")}
+    inst = {s: Instrument(s) for s in bars}
+    days = list(bars["A"].index)
+    switch = days[80]
+    pf = Portfolio(cash=100_000)
+    run(pf, bars, inst=inst, strategy=BuyAndHold(), start=days[60], use_halt=False,
+        tradable=lambda day: {"A"} if day < switch else {"A", "B"})
+    buys = {t["symbol"]: t["date"] for t in []}
+    assert set(pf.positions) == {"A", "B"}
+    first_b = min(t for t in pf.positions["B"].entry_date.split())
+    assert first_b > switch.isoformat()

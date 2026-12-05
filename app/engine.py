@@ -48,7 +48,7 @@ def run_engine(
     scores: Optional[ScoreBook] = None,
     start: Optional[Date] = None,
     use_halt: bool = True,
-    tradable: Optional[set] = None,     # symbols new buys are allowed in (None = all)
+    tradable=None,                      # symbols new buys are allowed in: a set, a function day -> set, or None (all)
     market=None,                        # index closes for market-regime rules: Series or {currency: Series}
     dividend_tax: Optional[dict] = None,   # currency -> share of dividends withheld (default none)
 ) -> list[dict]:
@@ -69,8 +69,10 @@ def run_engine(
 
     prev_day = _d(pf.last_date) if pf.last_date else None
     equity_rows: list[dict] = []
+    tradable_fn = tradable if callable(tradable) else (lambda _day: tradable)
     for day in dates:
         iso = day.isoformat()
+        tradable = tradable_fn(day)
         today = {s: df.loc[day] for s, df in bars.items() if day in df.index}
 
         # 0. corporate actions on this date, before anything trades -----------
