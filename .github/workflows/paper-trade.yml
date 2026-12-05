@@ -42,7 +42,10 @@ jobs:
         run: python -m pytest -q
       # Optional: needs a repository secret AKSJESCORE_TOKEN (read access to Antennmast/aksjescore).
       - name: Fetch aksjescore
+        id: aksjescore
         if: github.event_name != 'push' && env.AKSJESCORE_TOKEN != ''
+        # An expired token must not stop the other models: carry on without fresh scores.
+        continue-on-error: true
         uses: actions/checkout@v5
         with:
           repository: Antennmast/aksjescore
@@ -51,7 +54,7 @@ jobs:
           sparse-checkout: pipeline/aksjescore.db
           sparse-checkout-cone-mode: false
       - name: Import sentiment scores
-        if: github.event_name != 'push' && env.AKSJESCORE_TOKEN != ''
+        if: github.event_name != 'push' && steps.aksjescore.outcome == 'success'
         run: python -m app.import_aksjescore _aksjescore/pipeline/aksjescore.db
       - name: Advance simulated portfolio
         if: github.event_name != 'push'
@@ -73,6 +76,15 @@ jobs:
           commit=$(git -c user.name=paper-trade-bot -c user.email=actions@users.noreply.github.com \
             commit-tree "$(git rev-parse HEAD:docs)" -m "site $(date -u +%F)")
           git push origin "$commit":refs/heads/gh-pages --force
+      - name: Warn when aksjescore could not be fetched
+        if: github.event_name != 'push' && steps.aksjescore.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Aksjescore kunne ikke hentes"
+          body="Henting av aksjescore feilet $(date -u +%F), trolig fordi AKSJESCORE_TOKEN er utløpt. Modellene kjører, men Sentiment og Score topp 10 får ikke nye scorer. Lag et nytt token og oppdater secreten."
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title $title" --json number --jq '.[0].number')
+          [ -n "$number" ] || gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"
       - name: Show report
         if: github.event_name != 'push'
         run: cat state/REPORT.md >> "$GITHUB_STEP_SUMMARY" || true
