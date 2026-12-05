@@ -184,9 +184,15 @@ def main() -> None:
             try:
                 m_costs, m_tradable, m_tax = setup(m)
                 broker = SimBroker(pf, m_costs)
+                # A model without state yet is replayed from the test start, so every model
+                # covers the same period. The replay only ever uses data up to each day.
+                replay_from = (Date.fromisoformat(cfg.test_start)
+                               if cfg.test_start and pf.last_date is None else None)
+                if replay_from:
+                    print(f"[{m.key}] new model: replaying from {replay_from}")
                 rows = run_engine(pf, bars, instruments, fx, cfg.limits_for(m.key), broker, m.strategy,
                                   scores_for(m), use_halt=m.use_halt, tradable=m_tradable,
-                                  market=markets, dividend_tax=m_tax)
+                                  market=markets, dividend_tax=m_tax, start=replay_from)
                 if rows:
                     # portfolio.json is written last: if a step fails the next run redoes the day
                     append_csv(d / "trades.csv", broker.trades)

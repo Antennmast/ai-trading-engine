@@ -179,7 +179,7 @@ def _many(n=6, days=200, drift=None):
 
 def test_model_keys_are_unique_and_one_benchmark():
     keys = [m.key for m in MODELS]
-    assert len(keys) == len(set(keys)) == 11
+    assert len(keys) == len(set(keys)) == 12
     assert sum(m.benchmark for m in MODELS) == 1
 
 
@@ -522,3 +522,29 @@ def test_universe_ask_flags_follow_domicile():
         assert u.loc[sym, "ask"] == want, sym
     oslo = u[u["currency"] == "NOK"]
     assert (oslo["isin"].str.len() == 12).all() and (oslo["isin"].str[:2] == oslo["domicile"]).all()
+
+
+def test_momentum_stop_sells_a_falling_share_and_keeps_the_cash_until_next_month():
+    from app.strategy import MomentumWithStop
+    n = 300
+    days = list(make_bars([1.0] * n).index)
+    good = [100 * 1.002 ** k for k in range(n)]
+    crash = [100 * 1.003 ** k for k in range(270)] + [100 * 1.003 ** 270 * 0.97 ** k for k in range(1, 31)]
+    bars = {"GOOD": make_bars(good), "CRASH": make_bars(crash), "MID": make_bars([100 * 1.001 ** k for k in range(n)]),
+            "LOW": make_bars([100 * 1.0005 ** k for k in range(n)])}
+    inst = {s: Instrument(s) for s in bars}
+    pf = Portfolio(cash=100_000)
+    broker = SimBroker(pf, NO_COST)
+    start = next(i for i, d in enumerate(days) if i > 262 and days[i].month != days[i - 1].month)
+    run_engine(pf, {s: b.iloc[:start + 2] for s, b in bars.items()}, inst, FX, RiskLimits(), broker,
+               MomentumWithStop(top_n=2), start=days[start - 1], use_halt=False)
+    assert set(pf.positions) == {"GOOD", "CRASH"}
+    assert all(p.stop > 0 for p in pf.positions.values())
+    end = next((i for i in range(start + 2, n) if days[i].month != days[i - 1].month), n) - 1
+    run_engine(pf, {s: b.iloc[:end + 1] for s, b in bars.items()}, inst, FX, RiskLimits(), broker,
+               MomentumWithStop(top_n=2), use_halt=False)
+    stops = [t for t in broker.trades if t["reason"] == "stop hit"]
+    assert [t["symbol"] for t in stops] == ["CRASH"]
+    assert set(pf.positions) == {"GOOD"}                      # nothing bought in its place
+    assert not [t for t in broker.trades if t["side"] == "BUY" and t["date"] > stops[0]["date"]]
+    assert pf.cash > 0.4 * pf.equity(FX)

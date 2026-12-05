@@ -89,3 +89,15 @@ Våre modeller holder 10 aksjer og har derfor større avvik fra referansen.
 - Rettet i begge repoer: nyeste dags sluttkurs brukes først når børsdagen er over.
   Datakontrollen hopper nå over aksjescore-rader lagret før børsslutt samme dag.
 - 2. desember ble bokført etter rettelsen.
+
+## 2026-12-05 – ny modell: Momentum med stopp
+
+- Lik Momentum, men ved hvert månedsbytte får hver aksje en stop 10 % under dagens
+  sluttkurs. Faller aksjen gjennom den, selges den, og pengene står i kontanter til neste
+  månedsbytte. Det kjøpes ingen erstatning midt i måneden. Regelen følger Han, Zhou og Zhu
+  («Taming Momentum Crashes»), se `FORSKNING.md`.
+- Modellen er lagt til etter at testen startet. For at alle modellene skal dekke samme
+  periode, er 11. november–4. desember regnet ut i ettertid med de samme dagskursene.
+  Hver dag bruker bare kurser fram til den dagen. Regelen og 10 %-grensen er hentet fra
+  studien og valgt før denne perioden ble regnet ut, men perioden er likevel ikke en ekte
+  fremtidstest. Ekte fremtidstest fra 7. desember.

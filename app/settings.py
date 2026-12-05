@@ -24,6 +24,7 @@ class LlmSettings:
 @dataclass(frozen=True)
 class Settings:
     starting_cash: float = 100_000.0
+    test_start: str = ""
     base_currency: str = "NOK"
     risk: RiskLimits = RiskLimits()
     costs: Costs = Costs()
@@ -79,6 +80,7 @@ def load_settings(path="config.yaml", known_models: set[str] | None = None) -> S
     prices = llm.get("usd_per_mtok") or {}
     return Settings(
         starting_cash=float(raw.get("starting_cash", 100_000)),
+        test_start=str(raw.get("test_start", "") or ""),
         base_currency=str(raw.get("base_currency", "NOK")),
         risk=risk,
         costs=Costs(**(raw.get("costs") or {})),

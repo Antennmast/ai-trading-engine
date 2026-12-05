@@ -40,6 +40,17 @@ Ingenting her er investeringsråd.
 - **Aksjescore sin egen tilbakeprøving (2018–2026):** ren momentum 12-1 ga +8,5 % i året
   mot lik vekt (t = 2,1), med bare dagens overlevende selskaper i datagrunnlaget.
 
+- **Stop-loss per aksje i momentum.** Han, Zhou og Zhu fant på amerikanske data 1926–2011
+  at en 10 % stop som parkerer pengene til månedsslutt reduserte den verste
+  månedsforlusten fra −49,8 % til −11,3 %. Studien gjelder kjøp av vinnere og salg av tapere,
+  og er før kostnader. Når bare kjøpssiden ses for seg, ga 10 %-stoppen omtrent samme
+  avkastning som vanlig momentum, altså mest en risikodemper.
+  [sammendrag](https://www.crossingwallstreet.com/?p=28384),
+  [Alpha Architect](https://alphaarchitect.com/2016/08/taming-the-momentum-roller-coaster-fact-or-fiction/)
+- **Volatilitetsstyring.** Barroso og Santa-Clara fant at momentums risk varierer og kan
+  forutsies, og at styring av den nærmest fjernet krasjene. Ikke testet hos oss ennå.
+  [JFE 2015](https://econpapers.repec.org/RePEc:eee:jfinec:v:116:y:2015:i:1:p:111-120)
+
 **For oss:** regn med klart mindre enn det en tilbakeprøving viser. Aksjescore-testens
 +8 % per år mot lik vekt er et tak, ikke en forventning.
 
@@ -88,6 +99,7 @@ etterlyser. Hullet var at agenten svarte én gang per dag.
 | Språkmodellen svarte én gang per dag | Spørres 3 ganger, medianen brukes, og stort sprik noteres i dagboken |
 | Ingen statistisk målestokk | t-verdi mot referansen vises etter 60 børsdager |
 | Ingen markedsbrems | Ny modell «Momentum med brems»: en vinner holdes ikke når hjemmemarkedets indeks er under 200-dagerssnittet, og den delen står i kontanter |
+| Ingen beskyttelse mot at én sektor faller | Ny modell «Momentum med stopp»: 10 % stop-loss per aksje, kontanter til neste månedsbytte (Han, Zhou og Zhu) |
 | Ingen forhåndsbestemte kriterier | Skrevet inn i `ENDRINGSLOGG.md` |
 
 ## 5. Hull som står åpne

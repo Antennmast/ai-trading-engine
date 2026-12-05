@@ -1,6 +1,8 @@
 # All settings for the play-money engine. Edit and commit; the next run uses them.
 
 starting_cash: 100000
+# The day the test started. A model added later is replayed from here (see ENDRINGSLOGG.md).
+test_start: 2026-11-10
 base_currency: NOK
 
 # Shared risk rules. They apply to every model that sizes positions by risk

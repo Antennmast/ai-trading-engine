@@ -240,6 +240,37 @@ class MomentumWithBrake(MomentumRotation):
 
 
 @dataclass
+class MomentumWithStop(MomentumRotation):
+    """Momentum 12-1 with a stop-loss per share (Han, Zhou and Zhu, "Taming Momentum Crashes").
+
+    At each monthly re-rank every holding gets a stop 10 % below that day's close. A share
+    that falls through its stop is sold, and the money stays in cash until the next re-rank:
+    no replacement is bought mid-month, as in the study. (The engine never lowers a stop,
+    so a share kept from the month before keeps its old stop if that is higher.)
+    """
+    stop_pct: float = 0.10
+
+    def signals(self, ctx: Context) -> dict[str, Signal]:
+        new_month = ctx.prev_day is not None and ctx.prev_day.month != ctx.day.month
+        first_run = ctx.prev_day is None
+        if not (new_month or first_run):
+            return {}                                   # stopped-out money waits for the re-rank
+        ret = {s: float(h["close"].iloc[-1 - self.skip] / h["close"].iloc[-1 - self.lookback] - 1)
+               for s, h in ctx.hist.items() if len(h) > self.lookback}
+        winners = sorted(ret, key=ret.get, reverse=True)[: self.top_n]
+        out = {s: Signal("SELL", reason="dropped out of top ranks")
+               for s in ctx.pf.positions if s in ctx.hist and s not in winners}
+        for s in winners:
+            stop = round(float(ctx.hist[s]["close"].iloc[-1]) * (1 - self.stop_pct), 4)
+            if s in ctx.pf.positions:
+                out[s] = Signal("HOLD", stop=stop, reason="new month: stop reset")
+            else:
+                out[s] = Signal("BUY", weight=0.97 / self.top_n, stop=stop, score=ret[s],
+                                reason=f"top {self.top_n} momentum 12-1 ({ret[s]:+.0%}), stop -{self.stop_pct:.0%}")
+        return out
+
+
+@dataclass
 class MeanReversion:
     """Buy short, sharp dips in instruments that are in a longer uptrend."""
     trend: int = 100
