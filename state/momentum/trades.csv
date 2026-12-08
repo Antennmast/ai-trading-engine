@@ -20,3 +20,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,SMOP,BUY,186,57.8289,NOK,1.0,10,0.0,top 10 momentum 12-1 (+110%)
 2026-12-02,BWLPG,BUY,45,232.116,NOK,1.0,10,0.0,top 10 momentum 12-1 (+109%)
 2026-12-03,BWLPG,DIV,45,12.7189,NOK,1.0,0.0,572.35,dividend
+2026-12-08,FRO,DIV,23,23.4791,NOK,1.0,0.0,540.02,dividend

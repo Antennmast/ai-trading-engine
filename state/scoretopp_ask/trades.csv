@@ -29,3 +29,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,SUBC,BUY,25,380.19,NOK,1.0,29,0.0,top 10 score (77)
 2026-12-02,GJF,BUY,34,288.3441,NOK,1.0,29,0.0,top 10 score (77)
 2026-12-02,CMBTO,BUY,53,181.6908,NOK,1.0,29,0.0,top 10 score (77)
+2026-12-08,CMBTO,DIV,53,6.4123,NOK,1.0,0.0,339.85,dividend
+2026-12-08,FRO,DIV,19,23.4791,NOK,1.0,0.0,446.1,dividend

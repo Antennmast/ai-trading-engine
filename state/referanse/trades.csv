@@ -259,3 +259,7 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-03,AMBU-B.CO,BUY,0.0227,95.65,DKK,1.4255,0.0,0.0,dividend reinvested
 2026-12-07,ENH,DIV,70.1279,0.32,NOK,1.0,0.0,22.44,dividend
 2026-12-07,ENH,BUY,3.529,6.34,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-08,CMBTO,DIV,3.0048,6.4123,NOK,1.0,0.0,19.27,dividend
+2026-12-08,CMBTO,BUY,0.1038,185.0,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-08,FRO,DIV,1.1361,23.4791,NOK,1.0,0.0,26.67,dividend
+2026-12-08,FRO,BUY,0.0561,474.0,NOK,1.0,0.0,0.0,dividend reinvested

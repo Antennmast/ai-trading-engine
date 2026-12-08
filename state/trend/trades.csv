@@ -11,3 +11,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-03,ORNBV.HE,SELL,6,100.3105,EUR,10.66282,10,-114.95,stop hit
 2026-12-04,HUNT,BUY,114,22.5113,NOK,1.0,10,0.0,uptrend; sized by risk per trade
 2026-12-07,GMAB.CO,SELL,1,3886.5201,DKK,1.4382,10,44.07,stop hit
+2026-12-08,MORLD,BUY,251,30.4152,NOK,1.0,10,0.0,uptrend; sized by risk per trade
+2026-12-08,AMBU-B.CO,SELL,53,93.0181,DKK,1.4328,10,493.08,stop hit

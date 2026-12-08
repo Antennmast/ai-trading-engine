@@ -17,3 +17,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,CRNA,BUY,1290,8.3242,NOK,1.0,29,0.0,top 10 momentum 12-1 (+800%)
 2026-12-02,SMOP,BUY,187,57.8289,NOK,1.0,29,0.0,top 10 momentum 12-1 (+110%)
 2026-12-02,VAR,BUY,239,45.2226,NOK,1.0,29,0.0,top 10 momentum 12-1 (+97%)
+2026-12-08,FRO,DIV,23,23.4791,NOK,1.0,0.0,540.02,dividend

@@ -359,3 +359,21 @@
 - **PUBLI** (PUBLIC PROPERTY IN) -0.10: Svak langsiktig utvikling og 17 % under 52-ukers høy, selv om siste uke er positiv.
 - **DDRIL** (DOLPHIN DRILLING) -0.30: Negativ 126-dagers avkastning, 27 % under toppen og svært høy volatilitet.
 - **APR** (APPEAR) -0.40: Kraftig fall over 6 måneder og 55 % under toppen; kapitalmarkedsdagen gir usikkerhet.
+
+## 2026-12-08
+
+- **SNTIA** (SENTIA) +0.45: Flere konkrete kontraktsnyheter, nær toppen, og positiv momentum på alle horisonter med moderat volatilitet.
+- **KOG** (KONGSBERG GRUPPEN) +0.35: Positiv kontraktsnyhet og god trend over 60 og 126 dager, selv om aksjen er 8 % under toppen.
+- **NKR** (NEKKAR) +0.30: Sterk trend over 60 og 126 dager, og aksjen ligger nær 52-ukers toppen, men kursen har stått relativt stille siste uken.
+- **MORLD** (MORELD) +0.30: Stabil oppgang på alle horisonter og på toppen, men nyheten om ny administrerende direktør gir lite ekstra støtte.
+- **MEDI** (MEDISTIM) +0.30: Stabil oppgang over flere perioder og kurs nær toppen, med moderat volatilitet.
+- **GMAB.CO** (GENMAB) +0.30: Solid langsiktig trend med 81 % på 60 dager, men noe svakere de siste dagene og 7 % under toppen.
+- **ENDUR** (ENDÚR) +0.30: Ny topp med sterk 60-dagersavkastning, men volatiliteten er merkbar.
+- **SUBC** (SUBSEA 7) +0.25: Kurs på 52-ukers høy og god måneds-momentum, men langsiktig avkastning er mer moderat.
+- **PROT** (PROTECTOR FORSIKRG) +0.15: Stabil oppgang og lav volatilitet, men kun en insiderhandelsmelding og moderat avkastning over 126 dager.
+- **SMOP** (SMARTOPTICS GROUP) +0.15: Positiv trend over 60 dager, men kursen ligger 6 % under toppen og volatiliteten er høy.
+- **HUNT** (HUNTER GROUP) +0.05: Svært sterk 126-dagersavkastning, men 53 % på 20 dager og 6 % daglig volatilitet tyder på overopphetet pris og høy risiko for tilbakegang.
+- **PUBLI** (PUBLIC PROPERTY IN) +0.00: Svak langsiktig utvikling og 17 % under 52-ukershøyden, selv om den har steget de siste ukene.
+- **NTI** (NORSK TITANIUM) +0.00: Svak posisjon 17 % under toppen og lav kortsiktig trend, men positiv 126-dagersavkastning.
+- **DDRIL** (DOLPHIN DRILLING) -0.10: Kortsiktig oppgang på 18,6 % på fem dager, men negativ 126-dagersavkastning, 18 % under toppen og høy volatilitet.
+- **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Kraftig nedtrend over 126 dager og 55 % under toppen; den korte oppgangen endrer ikke bildet.
