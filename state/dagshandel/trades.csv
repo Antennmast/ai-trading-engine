@@ -179,3 +179,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-04,SUBC,SELL,46,376.4117,NOK,1.0,10,27.9,flat at close
 2026-12-04,KOG,SELL,45,388.4057,NOK,1.0,10,13.03,flat at close
 2026-12-04,NORBT,SELL,96,179.8101,NOK,1.0,10,-27.27,flat at close
+2026-12-07,SMOP,BUY,295,58.2291,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-07,NORBT,BUY,97,182.091,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-07,PUBLI,BUY,895,19.6598,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-07,SUBC,BUY,46,377.5887,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-07,KOG,BUY,45,390.6952,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-07,SMOP,SELL,295,59.7701,NOK,1.0,10,444.59,flat at close
+2026-12-07,NORBT,SELL,97,178.4108,NOK,1.0,10,-366.98,flat at close
+2026-12-07,PUBLI,SELL,895,19.6402,NOK,1.0,10,-27.59,flat at close
+2026-12-07,SUBC,SELL,46,377.4112,NOK,1.0,10,-18.16,flat at close
+2026-12-07,KOG,SELL,45,391.0044,NOK,1.0,10,3.91,flat at close

@@ -5,3 +5,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-11,MORLD,BUY,222,26.8634,NOK,1.0,10,0.0,"uptrend, score +0.30; sized by risk per trade"
 2026-12-03,ORNBV.HE,SELL,6,100.3105,EUR,10.66282,10,-114.95,stop hit
 2026-12-04,GMAB.CO,BUY,1,4152.075,DKK,1.4357,10,0.0,"uptrend, score +0.35; sized by risk per trade"
+2026-12-07,GMAB.CO,SELL,1,3886.5201,DKK,1.4382,10,-391.92,stop hit

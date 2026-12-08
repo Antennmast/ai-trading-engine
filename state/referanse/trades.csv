@@ -257,3 +257,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-03,BWLPG,BUY,0.1354,218.0,NOK,1.0,0.0,0.0,dividend reinvested
 2026-12-03,AMBU-B.CO,DIV,3.8826,0.56,DKK,1.4255,0.0,3.1,dividend
 2026-12-03,AMBU-B.CO,BUY,0.0227,95.65,DKK,1.4255,0.0,0.0,dividend reinvested
+2026-12-07,ENH,DIV,70.1279,0.32,NOK,1.0,0.0,22.44,dividend
+2026-12-07,ENH,BUY,3.529,6.34,NOK,1.0,0.0,0.0,dividend reinvested

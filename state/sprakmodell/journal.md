@@ -341,3 +341,21 @@
 - **HUNT** (HUNTER GROUP) +0.00: Svært høy volatilitet og nylig kraftig rally, samtidig som aksjen er 8 % under toppen; for risikabel for nå.
 - **PUBLI** (PUBLIC PROPERTY IN) -0.10: Svak langsiktig utvikling og 17 % under toppen; den korte oppgangen er for tidlig til å være overbevisende.
 - **DDRIL** (DOLPHIN DRILLING) -0.40: Negativ 126-dagersutvikling, 30 % under toppen og svært høy volatilitet.
+
+## 2026-12-07
+
+- **SNTIA** (SENTIA) +0.40: Flere konkrete kontraktsnyheter, på 52-ukers høy og god trend over flere perioder.
+- **MEDI** (MEDISTIM) +0.35: Jevn oppgang over 60 og 126 dager, nær toppen og med moderat volatilitet.
+- **MORLD** (MORELD) +0.30: Sterk trend over alle perioder og på 52-ukers høy, men ny toppsjef er en usikker faktor.
+- **NKR** (NEKKAR) +0.30: Solid momentum og kurs nær 52-ukers høy, med lav avstand til toppen.
+- **AMBU-B.CO** (AMBU) +0.30: Står på 52-ukers høy med 6 % oppgang siste uke og solid momentum over 60 dager.
+- **KOG** (KONGSBERG GRUPPEN) +0.30: Ny kontrakt og positivt kortsiktig momentum, med kurs noe under toppen.
+- **SUBC** (SUBSEA 7) +0.30: Sterk 20-dagers oppgang og nær toppnivå, med fortsatt god trend.
+- **ENDUR** (ENDÚR) +0.25: På 52-ukers høy med sterk 60-dagers trend og moderat volatilitet.
+- **PROT** (PROTECTOR FORSIKRG) +0.20: Stabil oppgang med lav volatilitet, nær toppen; innsidehandelsmeldinger gir liten retning.
+- **SMOP** (SMARTOPTICS GROUP) +0.15: Positiv trend og kontinuerlig oppgang, men 7 % under toppen og høy volatilitet begrenser score.
+- **GMAB.CO** (GENMAB) +0.05: Lang oppgang, men 9 % under toppen, negativ uke og høy volatilitet gir svakere utsikter.
+- **HUNT** (HUNTER GROUP) +0.00: Enorm 6-månedersoppgang, men nylig fall og svært høy volatilitet gir risiko for tilbakegang.
+- **PUBLI** (PUBLIC PROPERTY IN) -0.10: Svak langsiktig utvikling og 17 % under 52-ukers høy, selv om siste uke er positiv.
+- **DDRIL** (DOLPHIN DRILLING) -0.30: Negativ 126-dagers avkastning, 27 % under toppen og svært høy volatilitet.
+- **APR** (APPEAR) -0.40: Kraftig fall over 6 måneder og 55 % under toppen; kapitalmarkedsdagen gir usikkerhet.
