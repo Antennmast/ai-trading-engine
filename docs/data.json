@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08 19:02",
+ "updated_utc": "2026-12-09 02:45",
  "last_date": "2026-12-08",
  "starting_cash": 100000.0,
  "base_currency": "NOK",
@@ -6161,8 +6161,8 @@
   ]
  },
  "data_check": {
-  "date": "2026-12-07",
-  "compared": 245,
+  "date": "2026-12-08",
+  "compared": 223,
   "mismatched": []
  }
 }
