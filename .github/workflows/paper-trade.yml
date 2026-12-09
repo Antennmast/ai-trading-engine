@@ -40,6 +40,27 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - name: Tests (a failing test blocks trading)
         run: python -m pytest -q
+      # Log when the aksjescore token expires (GitHub sends it as a response header), and open
+      # an issue two weeks before, so the scores do not stop without warning.
+      - name: Check aksjescore token expiry
+        if: github.event_name != 'push' && env.AKSJESCORE_TOKEN != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          expiry=$(curl -sI -H "Authorization: Bearer $AKSJESCORE_TOKEN" \
+            https://api.github.com/repos/Antennmast/aksjescore \
+            | grep -i '^github-authentication-token-expiration:' | cut -d' ' -f2- | tr -d '\r')
+          echo "[token] aksjescore token expires: ${expiry:-unknown or never}"
+          [ -n "$expiry" ] || exit 0
+          days=$(( ( $(date -d "$expiry" +%s) - $(date +%s) ) / 86400 ))
+          echo "[token] days left: $days"
+          if [ "$days" -lt 14 ]; then
+            title="AKSJESCORE_TOKEN går ut snart"
+            number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title $title" --json number --jq '.[0].number')
+            [ -n "$number" ] || gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" \
+              --body "Tokenet som leser aksjescore går ut $expiry ($days dager). Lag et nytt og oppdater secreten AKSJESCORE_TOKEN."
+          fi
       # Optional: needs a repository secret AKSJESCORE_TOKEN (read access to Antennmast/aksjescore).
       - name: Fetch aksjescore
         id: aksjescore
