@@ -36,3 +36,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-07,EVO.ST,SELL,12,878.5605,SEK,0.9587,10,267.64,bounce: close above 5-day average
 2026-12-07,COLO-B.CO,SELL,10,491.4542,DKK,1.4382,10,10.27,bounce: close above 5-day average
 2026-12-08,ADDT-B.ST,BUY,22,337.9689,SEK,0.9528,10,0.0,dip in uptrend (RSI 10); sized by risk per trade
+2026-12-09,AUTO,BUY,304,15.7679,NOK,1.0,10,0.0,dip in uptrend (RSI 6); sized by risk per trade
+2026-12-09,HM-B.ST,BUY,51,176.8384,SEK,0.9506,10,0.0,dip in uptrend (RSI 8); sized by risk per trade
+2026-12-09,FORTUM.HE,BUY,31,22.4612,EUR,10.6956,10,0.0,dip in uptrend (RSI 8); sized by open-risk limit

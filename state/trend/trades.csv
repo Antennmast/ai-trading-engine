@@ -13,3 +13,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-07,GMAB.CO,SELL,1,3886.5201,DKK,1.4382,10,44.07,stop hit
 2026-12-08,MORLD,BUY,251,30.4152,NOK,1.0,10,0.0,uptrend; sized by risk per trade
 2026-12-08,AMBU-B.CO,SELL,53,93.0181,DKK,1.4328,10,493.08,stop hit
+2026-12-09,DDRIL,BUY,1083,2.6013,NOK,1.0,10,0.0,uptrend; sized by open-risk limit

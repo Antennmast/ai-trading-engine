@@ -377,3 +377,21 @@
 - **NTI** (NORSK TITANIUM) +0.00: Svak posisjon 17 % under toppen og lav kortsiktig trend, men positiv 126-dagersavkastning.
 - **DDRIL** (DOLPHIN DRILLING) -0.10: Kortsiktig oppgang på 18,6 % på fem dager, men negativ 126-dagersavkastning, 18 % under toppen og høy volatilitet.
 - **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Kraftig nedtrend over 126 dager og 55 % under toppen; den korte oppgangen endrer ikke bildet.
+
+## 2026-12-09
+
+- **KOG** (KONGSBERG GRUPPEN) +0.40: Ny kontrakt for Naval Strike Missile og jevn oppgang over flere perioder med lav volatilitet.
+- **SNTIA** (SENTIA) +0.35: Ny kontrakt fra Equinor og jevn oppgang på 5, 20 og 60 dager gir et godt bilde.
+- **MEDI** (MEDISTIM) +0.30: Sterk trend over 60 og 126 dager, nær 52-ukers høy og moderat volatilitet.
+- **MORLD** (MORELD) +0.30: Står på 52-ukers høy med sterk 126-dagersavkastning, men volatiliteten er litt høyere.
+- **NKR** (NEKKAR) +0.30: Jevn oppgang over 60 og 126 dager, på toppnivå og med moderat volatilitet.
+- **GMAB.CO** (GENMAB) +0.25: Sterk langsiktig trend, men svak siste uke og 6 % under toppen.
+- **SUBC** (SUBSEA 7) +0.25: Står på toppen med god 20-dagers avkastning, men svakere over 126 dager.
+- **ENDUR** (ENDÚR) +0.25: Solid trend over 60 dager, på toppnivå og med moderat volatilitet.
+- **PROT** (PROTECTOR FORSIKRG) +0.20: Stabil oppgang nær 52-ukers høy med lav volatilitet, men begrenset momentum.
+- **HUNT** (HUNTER GROUP) +0.10: Eksplosiv langsiktig trend, men etter 46 % på 20 dager og høy volatilitet er den strukket.
+- **IDEX** (IDEX BIOMETRICS) +0.00: Svært sterk oppgang, men høy volatilitet og strakt etter 110 % på 60 dager gjør inngang risikabel.
+- **DDRIL** (DOLPHIN DRILLING) -0.10: Ligger 17,8 % under 52-ukers høy og har svak 126-dagersutvikling, så trenden er ikke bekreftet.
+- **NTI** (NORSK TITANIUM) -0.10: Ligger 16 % under 52-ukers høy og har svak 60-dagersutvikling, så oppgangen er skjør.
+- **APR** (APPEAR) -0.40: Svært svak 126-dagersutvikling og over 50 % under 52-ukers høy, til tross for kortsiktig oppgang.
+- **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Kraftig fall over 126 dager og lang vei tilbake mot toppen, så trenden er negativ.
