@@ -101,3 +101,10 @@ Våre modeller holder 10 aksjer og har derfor større avvik fra referansen.
   Hver dag bruker bare kurser fram til den dagen. Regelen og 10 %-grensen er hentet fra
   studien og valgt før denne perioden ble regnet ut, men perioden er likevel ikke en ekte
   fremtidstest. Ekte fremtidstest fra 7. desember.
+
+## 2026-12-09 – drift (ingen regelendringer)
+
+- 5. desember avviste GitHub publiseringen av nettsiden uten begrunnelse. Porteføljene var
+  allerede lagret, så ingen data gikk tapt. Publiseringen prøver nå tre ganger, og en
+  feil der utløser ikke lenger varselet «Daglig kjøring feilet».
+- Et utløpt AKSJESCORE_TOKEN stopper ikke lenger kjøringen; det gir en egen sak i stedet.

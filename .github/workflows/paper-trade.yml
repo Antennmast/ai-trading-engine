@@ -71,11 +71,18 @@ jobs:
       # The website is served from the gh-pages branch, which mirrors docs/. It is published
       # as one parentless commit of the docs/ tree. (git subtree split failed on the shallow
       # checkout with "missing necessary objects", 2026-11-19.)
+      # GitHub occasionally rejects the push without a reason ("remote rejected ... (failed)",
+      # 2026-12-05). Retry, and never let the website fail a run whose state is already saved.
       - name: Publish website
+        continue-on-error: true
         run: |
           commit=$(git -c user.name=paper-trade-bot -c user.email=actions@users.noreply.github.com \
             commit-tree "$(git rev-parse HEAD:docs)" -m "site $(date -u +%F)")
-          git push origin "$commit":refs/heads/gh-pages --force
+          for attempt in 1 2 3; do
+            git push origin "$commit":refs/heads/gh-pages --force && exit 0
+            echo "push attempt $attempt failed"; sleep $((attempt * 20))
+          done
+          exit 1
       - name: Warn when aksjescore could not be fetched
         if: github.event_name != 'push' && steps.aksjescore.outcome == 'failure'
         env:
