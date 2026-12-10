@@ -1,6 +1,6 @@
 # AI Trading Engine — play-money model test
 
-Twelve trading models compete with 100,000 play-money NOK each on Nordic shares.
+Thirteen trading models compete with 100,000 play-money NOK each on Nordic shares.
 The universe is every share in `config/universe.csv` (278 Oslo listings plus about 80
 large companies in Stockholm, Copenhagen and Helsinki); each run only
 allows new buys in shares with a median daily turnover of at least 1 MNOK over the last
@@ -17,6 +17,7 @@ Nothing here trades real money, and nothing here is a validated strategy or inve
 | `momentum` | Momentum rotation | hold the 10 strongest by 12-1 momentum, re-rank monthly |
 | `momentumbrems` | Momentum with market brake | as `momentum`, but a winner is not held while its home index is below its 200-day average; that slice stays in cash |
 | `momentumstopp` | Momentum with stop-loss | as `momentum`, but a share 10 % below its monthly formation price is sold; cash until the next re-rank |
+| `momentum20` | Momentum, 20 holdings | 12-1 momentum, 20 shares; at each re-rank the whole cash pot (sales + dividends) goes to the new buys |
 | `tilbakefall` | Mean reversion | buy sharp dips in shares that are in an uptrend |
 | `sentiment` | Trend + sentiment score | needs rows in `signals/scores.csv`; in cash until then |
 | `sprakmodell` | Trend + LLM score | needs rows in `signals/llm_scores.csv`; in cash until then |
@@ -109,7 +110,7 @@ risk rule. Without the secrets both models simply stay in cash.
 - Rules are frozen during the test; changes are recorded in `ENDRINGSLOGG.md`.
 - ASK eligibility (`ask` in `config/universe.csv`) is derived from the ISIN country code.
   Tax domicile can differ; the broker has the final word.
-- With twelve models, the best one after a few months may simply have been lucky.
+- With thirteen models, the best one after a few months may simply have been lucky.
 
 ---
 

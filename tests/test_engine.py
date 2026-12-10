@@ -179,7 +179,7 @@ def _many(n=6, days=200, drift=None):
 
 def test_model_keys_are_unique_and_one_benchmark():
     keys = [m.key for m in MODELS]
-    assert len(keys) == len(set(keys)) == 12
+    assert len(keys) == len(set(keys)) == 13
     assert sum(m.benchmark for m in MODELS) == 1
 
 

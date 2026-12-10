@@ -120,7 +120,7 @@ const svg = (tag, attrs = {}) => {
   for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
   return n;
 };
-const key = m => el("span", { class: "key" + (m.index ? " dot" : (m.benchmark || m.variant_of) ? " dash" : ""), style: `border-color:${colorOf(m)}` });
+const key = m => el("span", { class: "key" + ((m.index || m.line_style === "dot") ? " dot" : (m.benchmark || m.variant_of) ? " dash" : ""), style: `border-color:${colorOf(m)}` });
 
 fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(render).catch(() => {
   document.getElementById("sub").textContent = "Ingen data ennå. Første kjøring har ikke gått.";
@@ -281,7 +281,7 @@ function drawChart(models, start) {
     root.append(svg("path", { d: dPath, fill: "none", stroke: colorOf(s.m), "stroke-width": 2,
       "stroke-linejoin": "round", "stroke-linecap": "round",
       ...(s.m.index ? { "stroke-dasharray": "1 5" } : s.m.benchmark ? { "stroke-dasharray": "5 4" }
-        : s.m.variant_of ? { "stroke-dasharray": "9 4" } : {}) }));
+        : s.m.line_style === "dot" ? { "stroke-dasharray": "2 5" } : s.m.variant_of ? { "stroke-dasharray": "9 4" } : {}) }));
     if (dates.length === 1 && s.vals[0] != null)
       root.append(svg("circle", { cx: x(0), cy: y(s.vals[0]), r: 4, fill: colorOf(s.m), stroke: "var(--surface)", "stroke-width": 2 }));
   });

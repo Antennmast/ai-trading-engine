@@ -164,3 +164,17 @@ justert for risiko i denne perioden.
 **Forbehold:** som for stop-loss-testen. I tillegg blir hver post mindre med flere aksjer,
 så minstekurtasjen hos norske meglere (29 kr) betyr mer: 20 aksjer à 4 850 kr gir 0,6 % per
 handel med Nordnet Mini.
+
+## 8. Egen test: hva gjøres med utbytte og ledige kontanter (10. desember 2026)
+
+| Variant | Per år | Sharpe | Største fall | Kurtasje | Snitt kontanter |
+|---|---:|---:|---:|---:|---:|
+| 10 aksjer, fast andel per kjøp | 21,0 % | 0,97 | −31,8 % | 2 871 | 3,0 % |
+| 10 aksjer, hele potten til nye kjøp | 22,2 % | 1,00 | −31,9 % | 2 823 | 0,8 % |
+| 20 aksjer, fast andel per kjøp | 21,2 % | 1,15 | −24,0 % | 5 550 | 1,1 % |
+| 20 aksjer, hele potten til nye kjøp | 21,8 % | 1,17 | −24,3 % | 5 450 | 1,0 % |
+
+«Hele potten» betyr at salgssummen og mottatt utbytte deles likt på aksjene som kjøpes ved
+månedsbyttet. Fordelen er liten og ikke statistisk sikker (t = 1,4 for 10 aksjer), men
+regelen gir mindre ledige kontanter uten flere handler. Utbytte blir liggende til neste
+månedsbytte med nye kjøp.

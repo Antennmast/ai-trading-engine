@@ -53,7 +53,7 @@ def model_summary(model, state_dir: Path, pf: Portfolio, fx: dict, starting_cash
     return {
         "key": model.key, "name": model.name, "blurb": model.blurb, "benchmark": model.benchmark,
         "variant_of": model.variant_of, "ask_only": model.ask_only,
-        "historical_excess": model.historical_excess,
+        "historical_excess": model.historical_excess, "line_style": model.line_style,
         "last_date": pf.last_date,
         "equity": round(eq, 2), "cash": round(pf.cash, 2),
         "return_pct": round((eq / starting_cash - 1) * 100, 3),

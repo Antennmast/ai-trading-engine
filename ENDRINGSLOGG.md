@@ -108,3 +108,14 @@ Våre modeller holder 10 aksjer og har derfor større avvik fra referansen.
   allerede lagret, så ingen data gikk tapt. Publiseringen prøver nå tre ganger, og en
   feil der utløser ikke lenger varselet «Daglig kjøring feilet».
 - Et utløpt AKSJESCORE_TOKEN stopper ikke lenger kjøringen; det gir en egen sak i stedet.
+
+## 2026-12-10 – ny modell: Momentum 20
+
+- Samme rangering som Momentum (12-1, månedlig bytte), men 20 aksjer, og ved hvert
+  månedsbytte deles hele potten – kontanter fra salg og mottatt utbytte – likt på de nye
+  kjøpene. Aksjer som beholdes fylles ikke opp, og utbytte reinvesteres ikke i samme aksje.
+- Begrunnelse: historisk test 2023–2026 (`FORSKNING.md`, avsnitt 7 og 8) viste samme
+  avkastning som 10 aksjer, men klart mindre fall (−24 % mot −32 %), og at regelen for
+  potten reduserte ledige kontanter uten flere handler.
+- Lagt til etter start. 11. november–9. desember er regnet ut i ettertid med tidsriktig
+  aksjeliste; ekte fremtidstest fra 11. desember.

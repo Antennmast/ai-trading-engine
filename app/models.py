@@ -23,6 +23,7 @@ class Model:
     # Annual excess return over the equal-weight benchmark found in aksjescore's backtest
     # (2018-2026, top 30, 30 bp costs). Used to test whether the live result still fits.
     historical_excess: Optional[float] = None
+    line_style: Optional[str] = None   # dashboard: "dot" draws the line dotted
 
 
 MODELS = [
@@ -38,6 +39,10 @@ MODELS = [
     Model("momentumstopp", "Momentum med stopp",
           "Som Momentum, men en aksje som faller 10 % etter kjøp selges. Pengene står i kontanter til neste månedsbytte.",
           MomentumWithStop(), use_halt=False),
+    Model("momentum20", "Momentum 20",
+          "Som Momentum, men 20 aksjer, og hele potten (salg + utbytte) fordeles på de nye kjøpene ved månedsbyttet.",
+          MomentumRotation(top_n=20, spend_all_cash=True), use_halt=False,
+          variant_of="momentum", line_style="dot"),
     Model("tilbakefall", "Tilbakefall", "Kjøper korte dipper i aksjer i opptrend.",
           MeanReversion()),
     Model("sentiment", "Sentiment", "Trend, men kjøper bare når aksjescore er 60 eller høyere.",
