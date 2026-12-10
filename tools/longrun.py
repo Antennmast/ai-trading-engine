@@ -1,0 +1,104 @@
+"""How would 100 000 NOK have grown with 12-1 momentum, 15 shares, whole pot to new buys?
+
+Runs from the first month with enough history up to today. Prints the end value, yearly
+returns, largest fall, costs and dividends, next to equal weight and the OSEBX index.
+Limits: the universe is today's listings (companies that went bust or were taken over
+are missing, which flatters every result), and FX is held at today's rates.
+Usage: python -m tools.longrun [START] [all|NOK]
+"""
+import sys
+from datetime import date
+
+import pandas as pd
+
+from app.data.providers import YahooProvider, liquid_symbols
+from app.engine import run_engine
+from app.models import MODELS
+from app.portfolio import Portfolio
+from app.run_daily import load_universe
+from app.settings import load_settings
+from app.sim_broker import Costs, SimBroker
+from app.strategy import BuyAndHold, MomentumRotation
+
+START = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date(2011, 1, 3)
+SCOPE = sys.argv[2] if len(sys.argv) > 2 else "all"
+
+cfg = load_settings("config.yaml", {m.key for m in MODELS})
+instruments, tickers, names, _ = load_universe("config/universe.csv")
+if SCOPE == "NOK":
+    instruments = {s: i for s, i in instruments.items() if i.currency == "NOK"}
+    tickers = {s: t for s, t in tickers.items() if s in instruments}
+provider = YahooProvider(period="max", workers=6)
+bars = provider.history(tickers)
+fx = provider.fx({i.currency for i in instruments.values()}, "NOK")
+instruments = {s: i for s, i in instruments.items() if i.currency in fx and s in bars}
+bars = {s: df[[d >= date(2008, 1, 1) for d in df.index]] for s, df in bars.items() if s in instruments}
+bars = {s: df for s, df in bars.items() if len(df)}
+fx_sym = {s: fx[i.currency] for s, i in instruments.items()}
+first = min(df.index[0] for df in bars.values())
+print(f"{len(bars)} instruments ({SCOPE}); data from {first}; test from {START}", flush=True)
+by_year = pd.Series([df.index[0].year for df in bars.values()]).value_counts().sort_index()
+print("shares with data, by first year:", dict(by_year.cumsum()), flush=True)
+
+_cache = {}
+def tradable(day):
+    key = (day.year, day.month)
+    if key not in _cache:
+        past = {s: df.loc[:day] for s, df in bars.items() if df.index[0] <= day}
+        _cache[key] = liquid_symbols(past, fx_sym, min_turnover=cfg.min_turnover, min_price=cfg.min_price)
+    return _cache[key]
+
+
+class MonthlyBuyAndHold(BuyAndHold):
+    def active(self, day, prev_day, pf):
+        return prev_day is None or prev_day.month != day.month
+
+
+def run(label, strategy, costs):
+    pf = Portfolio(cash=100_000)
+    broker = SimBroker(pf, costs)
+    rows = run_engine(pf, bars, instruments, fx, cfg.risk, broker, strategy, start=START,
+                      use_halt=False, tradable=tradable, apply_splits=False)
+    eq = pd.Series({pd.Timestamp(r["date"]): r["equity"] for r in rows})
+    tr = pd.DataFrame(broker.trades)
+    years = (eq.index[-1] - eq.index[0]).days / 365.25
+    yearly = pd.concat([pd.Series([100_000.0], index=[eq.index[0]]), eq.resample("YE").last()]).pct_change().dropna()
+    out = {"label": label, "end": eq.iloc[-1], "cagr": ((eq.iloc[-1] / 1e5) ** (1 / years) - 1) * 100,
+           "maxdd": float((eq / eq.cummax() - 1).min() * 100),
+           "fees": float(tr["fee"].sum()) if len(tr) else 0.0,
+           "divs": float(tr.loc[tr["side"] == "DIV", "pnl"].sum()) if len(tr) else 0.0,
+           "years": {d.year: round(v * 100, 1) for d, v in yearly.items()}, "eq": eq, "trades": tr}
+    print(f"done {label}", flush=True)
+    return out
+
+
+free = Costs(commission_rate=0, min_commission=0, slippage_bps=0, min_order_value=0)
+mom = run("Momentum 15, hele potten", MomentumRotation(top_n=15, spend_all_cash=True), cfg.costs)
+ew = run("Lik vekt (uten kostnader)", MonthlyBuyAndHold(), free)
+
+idx = provider.history({"OSEBX": "OSEBX.OL"}, closes_only=True).get("OSEBX")
+lines = []
+if idx is not None:
+    c = idx["close"]
+    c = c[[d >= mom["eq"].index[0].date() for d in c.index]]
+    if len(c):
+        years = (pd.Timestamp(c.index[-1]) - pd.Timestamp(c.index[0])).days / 365.25
+        end = 100_000 * c.iloc[-1] / c.iloc[0]
+        lines.append(f"{'OSEBX (indeks, med utbytte)':28s}{end:14,.0f}{((end / 1e5) ** (1 / years) - 1) * 100:8.1f}"
+                     f"{float((c / c.cummax() - 1).min() * 100):10.1f}   index from {c.index[0]}")
+
+print()
+print(f"{'variant':28s}{'sluttverdi':>14s}{'år %':>8s}{'maks fall':>10s}{'kurtasje':>10s}{'utbytte':>10s}")
+for r in (mom, ew):
+    print(f"{r['label']:28s}{r['end']:14,.0f}{r['cagr']:8.1f}{r['maxdd']:10.1f}{r['fees']:10,.0f}{r['divs']:10,.0f}")
+for line in lines:
+    print(line)
+print()
+print("Per year, momentum:", mom["years"])
+print("Per year, equal wt:", ew["years"])
+t = mom["trades"]
+if len(t):
+    sells = t[t["side"] == "SELL"]
+    print("Best sells:", sells.nlargest(5, "pnl")[["date", "symbol", "pnl"]].values.tolist())
+    print("Worst sells:", sells.nsmallest(5, "pnl")[["date", "symbol", "pnl"]].values.tolist())
+    print("Months:", len(mom["eq"].resample("ME").last()), "fills:", int((t["side"] != "DIV").sum()))
