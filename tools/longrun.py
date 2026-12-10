@@ -39,7 +39,7 @@ first = min(df.index[0] for df in bars.values())
 print(f"{len(bars)} instruments ({SCOPE}); data from {first}; test from {START}", flush=True)
 by_year = pd.Series([df.index[0].year for df in bars.values()]).value_counts().sort_index()
 print("shares with data, by first year:", {int(k): int(v) for k, v in by_year.cumsum().items()}, flush=True)
-gaps = {s: int(pd.Series(pd.to_datetime(list(df.index))).diff().dt.days.median()) for s, df in bars.items()}
+gaps = {s: float(pd.Series(pd.to_datetime(list(df.index))).diff().dt.days.median()) for s, df in bars.items() if len(df) > 2}
 print("median days between bars:", pd.Series(gaps).describe()[["min", "50%", "max"]].to_dict(), flush=True)
 
 _cache = {}
