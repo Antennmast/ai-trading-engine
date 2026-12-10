@@ -150,7 +150,14 @@ class YahooProvider:
 
     def _get(self, ticker: str) -> dict | None:
         import json, time, urllib.error, urllib.parse, urllib.request
-        query = urllib.parse.urlencode({"interval": "1d", "range": self.period, "events": "div,splits"})
+        params = {"interval": "1d", "events": "div,splits"}
+        if self.period[:4].isdigit():
+            # An explicit start date. (range=max returns roughly one bar a month, not daily bars.)
+            start = datetime.fromisoformat(self.period).replace(tzinfo=ZoneInfo("UTC"))
+            params.update(period1=int(start.timestamp()), period2=int(time.time()) + 86400)
+        else:
+            params["range"] = self.period
+        query = urllib.parse.urlencode(params)
         for host in YAHOO_HOSTS:
             url = f"{host}/v8/finance/chart/{urllib.parse.quote(ticker)}?{query}"
             for attempt in range(1, 4):

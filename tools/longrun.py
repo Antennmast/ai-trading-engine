@@ -28,7 +28,7 @@ instruments, tickers, names, _ = load_universe("config/universe.csv")
 if SCOPE == "NOK":
     instruments = {s: i for s, i in instruments.items() if i.currency == "NOK"}
     tickers = {s: t for s, t in tickers.items() if s in instruments}
-provider = YahooProvider(period="max", workers=6)
+provider = YahooProvider(period="2009-06-01", workers=6)
 bars = provider.history(tickers)
 fx = provider.fx({i.currency for i in instruments.values()}, "NOK")
 instruments = {s: i for s, i in instruments.items() if i.currency in fx and s in bars}
@@ -38,7 +38,9 @@ fx_sym = {s: fx[i.currency] for s, i in instruments.items()}
 first = min(df.index[0] for df in bars.values())
 print(f"{len(bars)} instruments ({SCOPE}); data from {first}; test from {START}", flush=True)
 by_year = pd.Series([df.index[0].year for df in bars.values()]).value_counts().sort_index()
-print("shares with data, by first year:", dict(by_year.cumsum()), flush=True)
+print("shares with data, by first year:", {int(k): int(v) for k, v in by_year.cumsum().items()}, flush=True)
+gaps = {s: int(pd.Series(pd.to_datetime(list(df.index))).diff().dt.days.median()) for s, df in bars.items()}
+print("median days between bars:", pd.Series(gaps).describe()[["min", "50%", "max"]].to_dict(), flush=True)
 
 _cache = {}
 def tradable(day):
