@@ -62,8 +62,14 @@ def run(label, strategy, costs=cfg.costs):
     print(f"done {label}", flush=True)
     return out
 
+class MonthlyBuyAndHold(BuyAndHold):
+    """Benchmark that adds newly tradable shares at month starts (the set changes monthly here)."""
+    def active(self, day, prev_day, pf):
+        return prev_day is None or prev_day.month != day.month
+
+
 free = Costs(commission_rate=0, min_commission=0, slippage_bps=0, min_order_value=0)
-res = [run("Lik vekt (referanse)", BuyAndHold(), free), run("Momentum, ingen stopp", MomentumRotation())]
+res = [run("Lik vekt (referanse)", MonthlyBuyAndHold(), free), run("Momentum, ingen stopp", MomentumRotation())]
 res += [run(f"Stopp {lvl:.1%}".replace(".0%", " %").replace(".5%", ",5 %"), MomentumWithStop(stop_pct=lvl)) for lvl in LEVELS]
 
 base = res[1]["monthly"]

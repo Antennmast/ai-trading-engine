@@ -152,6 +152,10 @@ def run_engine(
 
         # 4. signals for the next open ---------------------------------------
         queued = {o.symbol for o in pf.pending}
+        if hasattr(strategy, "active") and not strategy.active(day, prev_day, pf):
+            prev_day = day                      # nothing to decide today (e.g. mid-month)
+            pf.last_date, pf.last_equity = iso, equity
+            continue
         hist = {s: bars[s].loc[:day] for s in today            # only symbols with a fresh bar
                 if s in instruments and s not in queued}
         if tradable is not None:                # held positions are still managed and sold

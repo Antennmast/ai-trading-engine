@@ -166,6 +166,11 @@ class MomentumRotation:
     top_n: int = 10
     intraday = False
 
+    def active(self, day, prev_day, pf) -> bool:
+        """Days on which signals() can return anything; lets the engine skip the rest."""
+        new_month = prev_day is not None and prev_day.month != day.month
+        return new_month or (not pf.positions and not pf.pending)
+
     def signals(self, ctx: Context) -> dict[str, Signal]:
         new_month = ctx.prev_day is not None and ctx.prev_day.month != ctx.day.month
         empty = not ctx.pf.positions and not ctx.pf.pending
@@ -249,6 +254,9 @@ class MomentumWithStop(MomentumRotation):
     so a share kept from the month before keeps its old stop if that is higher.)
     """
     stop_pct: float = 0.10
+
+    def active(self, day, prev_day, pf) -> bool:
+        return prev_day is None or prev_day.month != day.month
 
     def signals(self, ctx: Context) -> dict[str, Signal]:
         new_month = ctx.prev_day is not None and ctx.prev_day.month != ctx.day.month
