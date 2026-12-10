@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-10 08:26",
+ "updated_utc": "2026-12-10 08:31",
  "last_date": "2026-12-09",
  "starting_cash": 100000.0,
  "base_currency": "NOK",
@@ -3733,19 +3733,19 @@
    "historical_excess": null,
    "line_style": "dot",
    "last_date": "2026-12-08",
-   "equity": 112104.48,
-   "cash": 13063.9,
-   "return_pct": 12.104,
-   "max_drawdown_pct": -2.04,
+   "equity": 112794.79,
+   "cash": 1547.23,
+   "return_pct": 12.795,
+   "max_drawdown_pct": -2.141,
    "fills": 30,
    "closed_trades": 6,
    "win_rate_pct": 83.3,
    "fees": 300.0,
-   "dividends": 1453.64,
+   "dividends": 1511.61,
    "positions": [
     {
      "symbol": "BNOR",
-     "qty": 10,
+     "qty": 14,
      "avg": 523.26,
      "last": 513.0,
      "stop": 0.0,
@@ -3754,7 +3754,7 @@
     },
     {
      "symbol": "BWLPG",
-     "qty": 24,
+     "qty": 25,
      "avg": 206.7,
      "last": 231.8,
      "stop": 0.0,
@@ -3763,7 +3763,7 @@
     },
     {
      "symbol": "CRNA",
-     "qty": 672,
+     "qty": 875,
      "avg": 8.32,
      "last": 9.01,
      "stop": 0.0,
@@ -3772,7 +3772,7 @@
     },
     {
      "symbol": "DNO",
-     "qty": 270,
+     "qty": 352,
      "avg": 20.99,
      "last": 20.64,
      "stop": 0.0,
@@ -3781,7 +3781,7 @@
     },
     {
      "symbol": "EQNR",
-     "qty": 14,
+     "qty": 18,
      "avg": 400.0,
      "last": 390.0,
      "stop": 0.0,
@@ -3790,7 +3790,7 @@
     },
     {
      "symbol": "FRO",
-     "qty": 11,
+     "qty": 12,
      "avg": 419.61,
      "last": 472.1,
      "stop": 0.0,
@@ -3799,7 +3799,7 @@
     },
     {
      "symbol": "GOD",
-     "qty": 332,
+     "qty": 350,
      "avg": 14.91,
      "last": 16.05,
      "stop": 0.0,
@@ -3808,7 +3808,7 @@
     },
     {
      "symbol": "HAFNI",
-     "qty": 57,
+     "qty": 60,
      "avg": 86.54,
      "last": 92.25,
      "stop": 0.0,
@@ -3817,7 +3817,7 @@
     },
     {
      "symbol": "HAUTO",
-     "qty": 29,
+     "qty": 30,
      "avg": 171.99,
      "last": 168.3,
      "stop": 0.0,
@@ -3826,7 +3826,7 @@
     },
     {
      "symbol": "HSHP",
-     "qty": 33,
+     "qty": 34,
      "avg": 152.68,
      "last": 165.4,
      "stop": 0.0,
@@ -3835,7 +3835,7 @@
     },
     {
      "symbol": "HUNT",
-     "qty": 320,
+     "qty": 337,
      "avg": 15.51,
      "last": 23.75,
      "stop": 0.0,
@@ -3844,7 +3844,7 @@
     },
     {
      "symbol": "NSKOG",
-     "qty": 137,
+     "qty": 144,
      "avg": 36.42,
      "last": 39.25,
      "stop": 0.0,
@@ -3862,7 +3862,7 @@
     },
     {
      "symbol": "OKEA",
-     "qty": 109,
+     "qty": 115,
      "avg": 45.52,
      "last": 47.0,
      "stop": 0.0,
@@ -3871,7 +3871,7 @@
     },
     {
      "symbol": "SMOP",
-     "qty": 93,
+     "qty": 98,
      "avg": 54.23,
      "last": 60.0,
      "stop": 0.0,
@@ -3880,7 +3880,7 @@
     },
     {
      "symbol": "VAR",
-     "qty": 124,
+     "qty": 162,
      "avg": 45.22,
      "last": 45.04,
      "stop": 0.0,
@@ -3889,7 +3889,7 @@
     },
     {
      "symbol": "WAWI",
-     "qty": 31,
+     "qty": 32,
      "avg": 160.68,
      "last": 176.2,
      "stop": 0.0,
@@ -3898,7 +3898,7 @@
     },
     {
      "symbol": "ZAP",
-     "qty": 84,
+     "qty": 89,
      "avg": 58.33,
      "last": 64.4,
      "stop": 0.0,
@@ -3912,31 +3912,31 @@
      "date": "2026-12-08",
      "symbol": "FRO",
      "side": "DIV",
-     "qty": 11,
-     "price": 23.4242,
+     "qty": 12,
+     "price": 23.4304,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 0.0,
-     "pnl": 257.67,
+     "pnl": 281.16,
      "reason": "dividend"
     },
     {
      "date": "2026-12-03",
      "symbol": "BWLPG",
      "side": "DIV",
-     "qty": 24,
+     "qty": 25,
      "price": 12.7189,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 0.0,
-     "pnl": 305.25,
+     "pnl": 317.97,
      "reason": "dividend"
     },
     {
      "date": "2026-12-02",
      "symbol": "DNO",
      "side": "BUY",
-     "qty": 270,
+     "qty": 352,
      "price": 20.9905,
      "currency": "NOK",
      "fx": 1.0,
@@ -3948,7 +3948,7 @@
      "date": "2026-12-02",
      "symbol": "BNOR",
      "side": "BUY",
-     "qty": 10,
+     "qty": 14,
      "price": 523.2615,
      "currency": "NOK",
      "fx": 1.0,
@@ -3960,7 +3960,7 @@
      "date": "2026-12-02",
      "symbol": "EQNR",
      "side": "BUY",
-     "qty": 14,
+     "qty": 18,
      "price": 399.9999,
      "currency": "NOK",
      "fx": 1.0,
@@ -3972,7 +3972,7 @@
      "date": "2026-12-02",
      "symbol": "VAR",
      "side": "BUY",
-     "qty": 124,
+     "qty": 162,
      "price": 45.2226,
      "currency": "NOK",
      "fx": 1.0,
@@ -3984,7 +3984,7 @@
      "date": "2026-12-02",
      "symbol": "CRNA",
      "side": "BUY",
-     "qty": 672,
+     "qty": 875,
      "price": 8.3242,
      "currency": "NOK",
      "fx": 1.0,
@@ -4008,84 +4008,84 @@
      "date": "2026-12-02",
      "symbol": "WWIB",
      "side": "SELL",
-     "qty": 5,
+     "qty": 6,
      "price": 887.556,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 10.0,
-     "pnl": 265.7,
+     "pnl": 320.84,
      "reason": "dropped out of top ranks"
     },
     {
      "date": "2026-12-02",
      "symbol": "NORAM",
      "side": "SELL",
-     "qty": 111,
+     "qty": 117,
      "price": 42.9785,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 10.0,
-     "pnl": -192.46,
+     "pnl": -202.32,
      "reason": "dropped out of top ranks"
     },
     {
      "date": "2026-12-02",
      "symbol": "SUBC",
      "side": "SELL",
-     "qty": 15,
+     "qty": 16,
      "price": 379.81,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 10.0,
-     "pnl": 938.78,
+     "pnl": 1002.03,
      "reason": "dropped out of top ranks"
     },
     {
      "date": "2026-12-02",
      "symbol": "PLT",
      "side": "SELL",
-     "qty": 441,
+     "qty": 464,
      "price": 14.9525,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 10.0,
-     "pnl": 1642.39,
+     "pnl": 1728.57,
      "reason": "dropped out of top ranks"
     },
     {
      "date": "2026-12-02",
      "symbol": "CMBTO",
      "side": "SELL",
-     "qty": 31,
+     "qty": 33,
      "price": 181.5092,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 10.0,
-     "pnl": 722.54,
+     "pnl": 769.8,
      "reason": "dropped out of top ranks"
     },
     {
      "date": "2026-12-02",
      "symbol": "OKEA",
      "side": "DIV",
-     "qty": 109,
+     "qty": 115,
      "price": 2.0,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 0.0,
-     "pnl": 218.0,
+     "pnl": 230.0,
      "reason": "dividend"
     },
     {
      "date": "2026-11-23",
      "symbol": "HAUTO",
      "side": "DIV",
-     "qty": 29,
+     "qty": 30,
      "price": 5.0461,
      "currency": "NOK",
      "fx": 1.0,
      "fee": 0.0,
-     "pnl": 146.34,
+     "pnl": 151.38,
      "reason": "dividend"
     }
    ],
@@ -4096,88 +4096,88 @@
     ],
     [
      "2026-11-11",
-     101332.53
+     101407.05
     ],
     [
      "2026-11-12",
-     100885.03
+     100947.23
     ],
     [
      "2026-11-13",
-     101303.08
+     101393.91
     ],
     [
      "2026-11-16",
-     101280.22
+     101359.91
     ],
     [
      "2026-11-17",
-     101978.01
+     102111.28
     ],
     [
      "2026-11-18",
-     102218.17
+     102366.13
     ],
     [
      "2026-11-19",
-     101807.62
+     101948.73
     ],
     [
      "2026-11-20",
-     100132.65
+     100174.98
     ],
     [
      "2026-11-23",
-     102966.97
+     103162.77
     ],
     [
      "2026-11-24",
-     102321.33
+     102470.9
     ],
     [
      "2026-11-25",
-     102192.73
+     102342.21
     ],
     [
      "2026-11-26",
-     103351.5
+     103562.84
     ],
     [
      "2026-11-27",
-     104643.62
+     104926.02
     ],
     [
      "2026-11-30",
-     107197.99
+     107607.65
     ],
     [
      "2026-12-01",
-     108844.67
+     109344.66
     ],
     [
      "2026-12-02",
-     109230.48
+     109800.66
     ],
     [
      "2026-12-03",
-     109982.19
+     110578.87
     ],
     [
      "2026-12-04",
-     109637.53
+     110193.63
     ],
     [
      "2026-12-07",
-     110664.95
+     111309.13
     ],
     [
      "2026-12-08",
-     112104.48
+     112794.79
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 9.265,
+   "vs_benchmark_pct": 9.956,
    "error": null,
    "days": 20,
    "t_vs_benchmark": null,
