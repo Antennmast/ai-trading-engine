@@ -51,6 +51,7 @@ def run_engine(
     tradable=None,                      # symbols new buys are allowed in: a set, a function day -> set, or None (all)
     market=None,                        # index closes for market-regime rules: Series or {currency: Series}
     dividend_tax: Optional[dict] = None,   # currency -> share of dividends withheld (default none)
+    apply_splits: bool = True,          # False when replaying history: Yahoo's past prices are already split-adjusted
 ) -> list[dict]:
     """Process all bar dates after pf.last_date (or `start`). Returns equity rows."""
     strategy = strategy or TrendStrategy()
@@ -78,7 +79,7 @@ def run_engine(
         # 0. corporate actions on this date, before anything trades -----------
         for sym, bar in today.items():
             ratio = float(bar.get("splits", 0) or 0)
-            if ratio > 0 and ratio != 1:
+            if apply_splits and ratio > 0 and ratio != 1:
                 broker.split(sym, ratio)
             div = float(bar.get("dividends", 0) or 0)
             # a 'dividend' above half the share price is treated as bad data and ignored

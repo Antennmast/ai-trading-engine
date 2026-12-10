@@ -148,7 +148,8 @@ def main() -> None:
             broker = SimBroker(pf, m_costs)
             rows = run_engine(pf, bars, instruments, fx, cfg.limits_for(m.key), broker, m.strategy, scores_for(m),
                               start=Date.fromisoformat(args.backtest), use_halt=m.use_halt,
-                              tradable=m_tradable, market=markets, dividend_tax=m_tax)
+                              tradable=m_tradable, market=markets, dividend_tax=m_tax,
+                              apply_splits=False)
             if not rows:
                 raise SystemExit("No bars in backtest window.")
             st = stats(pd.DataFrame(rows)["equity"], pd.DataFrame(broker.trades))
@@ -204,7 +205,8 @@ def main() -> None:
                         return ok & ask_ok if m.ask_only else ok
                 rows = run_engine(pf, bars, instruments, fx, cfg.limits_for(m.key), broker, m.strategy,
                                   scores_for(m), use_halt=m.use_halt, tradable=m_tradable,
-                                  market=markets, dividend_tax=m_tax, start=replay_from)
+                                  market=markets, dividend_tax=m_tax, start=replay_from,
+                                  apply_splits=replay_from is None)
                 if rows:
                     # portfolio.json is written last: if a step fails the next run redoes the day
                     append_csv(d / "trades.csv", broker.trades)

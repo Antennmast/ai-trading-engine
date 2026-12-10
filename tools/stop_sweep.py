@@ -46,7 +46,7 @@ def run(label, strategy, costs=cfg.costs):
     pf = Portfolio(cash=cfg.starting_cash)
     broker = SimBroker(pf, costs)
     rows = run_engine(pf, bars, instruments, fx, cfg.risk, broker, strategy, start=START,
-                      use_halt=False, tradable=tradable)
+                      use_halt=False, tradable=tradable, apply_splits=False)
     eq = pd.Series({pd.Timestamp(r["date"]): r["equity"] for r in rows})
     tr = pd.DataFrame(broker.trades)
     st = stats(eq.reset_index(drop=True), tr if len(tr) else None)
@@ -55,6 +55,10 @@ def run(label, strategy, costs=cfg.costs):
     yearly = eq.resample("YE").last()
     yearly = pd.concat([pd.Series([cfg.starting_cash], index=[eq.index[0]]), yearly]).pct_change().dropna()
     stops = int((tr["reason"] == "stop hit").sum()) if len(tr) else 0
+    if len(tr):
+        sells = tr[tr["side"] == "SELL"].copy()
+        worst = sells.nsmallest(3, "pnl")[["date", "symbol", "pnl", "reason"]].values.tolist()
+        print(f"  {label}: worst sells {worst}", flush=True)
     out = {"label": label, "cagr": ((eq.iloc[-1] / eq.iloc[0]) ** (1 / years) - 1) * 100,
            "maxdd": st["max_drawdown_pct"], "worst_m": monthly.min() * 100, "stops": stops,
            "fees": st["fees"], "divs": st.get("dividends", 0.0),
