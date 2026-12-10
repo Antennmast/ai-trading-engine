@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       tool:
-        description: "tools module to run (stop_sweep or topn_sweep)"
+        description: "tools module to run (stop_sweep, topn_sweep or pot_sweep)"
         default: "stop_sweep"
       start:
         description: "first test day (YYYY-MM-DD)"

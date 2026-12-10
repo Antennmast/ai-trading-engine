@@ -164,6 +164,7 @@ class MomentumRotation:
     lookback: int = 252
     skip: int = 21
     top_n: int = 10
+    spend_all_cash: bool = False     # True: new buys share the whole pot (cash + sells + dividends)
     intraday = False
 
     def active(self, day, prev_day, pf) -> bool:

@@ -562,3 +562,20 @@ def test_tradable_can_change_from_day_to_day():
     assert set(pf.positions) == {"A", "B"}
     first_b = min(t for t in pf.positions["B"].entry_date.split())
     assert first_b > switch.isoformat()
+
+
+def test_spend_all_cash_puts_dividends_and_sale_proceeds_into_the_new_buys():
+    bars, inst = _many(n=6, days=300)
+    days = list(bars["S0"].index)
+    start = next(i for i, d in enumerate(days) if i > 262 and d.month != days[i - 1].month)
+    for flag, expect_cash_below in ((False, None), (True, 1_000)):
+        pf = Portfolio(cash=100_000)
+        strat = MomentumRotation(top_n=3, spend_all_cash=flag)
+        run(pf, {s: b.iloc[:start] for s, b in bars.items()}, inst=inst, strategy=strat,
+            start=days[start - 3], use_halt=False)
+        pf.cash += 20_000                                   # e.g. dividends received during the month
+        run(pf, bars, inst=inst, strategy=strat, use_halt=False)
+        if expect_cash_below:
+            assert pf.cash < expect_cash_below or not [t for t in pf.pending]  # pot spent when buying
+        else:
+            assert pf.cash > 15_000                          # fixed share per buy: dividends stay idle

@@ -186,11 +186,23 @@ def run_engine(
             open_risk = pf.open_risk(fx)
             n_open = len(pf.positions)
             cash = pf.cash
+            pot_scale = 1.0
+            if getattr(strategy, "spend_all_cash", False):
+                # The whole pot (cash incl. dividends + what today's sells will bring in) is
+                # shared equally by the new buys, instead of a fixed share of equity each.
+                selling = {o.symbol for o in pf.pending if o.side == "SELL"}
+                pot = pf.cash + sum(pf.positions[s].qty * pf.last_prices.get(s, pf.positions[s].avg_price)
+                                    * fx[pf.positions[s].currency] for s in selling if s in pf.positions)
+                wanted = [(sig, sym, close) for sig, sym, close in candidates if sig.weight > 0]
+                if wanted:
+                    each = pot * 0.995 / len(wanted)
+                    planned = sum(equity * sig.weight for sig, _, _ in wanted)
+                    pot_scale = each * len(wanted) / planned if planned > 0 else 1.0
             for sig, sym, close in sorted(candidates, key=lambda c: -c[0].score):
                 rate = fx[instruments[sym].currency]
                 if sig.weight > 0:
                     # weight-based models: cash is re-checked at the fill, after sells
-                    qty = equity * sig.weight / (close * rate * 1.003)
+                    qty = equity * sig.weight * pot_scale / (close * rate * 1.003)
                     qty = round(qty, 4) if getattr(strategy, "fractional", False) else int(qty)
                     if qty > 0:
                         pf.pending.append(PendingOrder(sym, "BUY", qty, iso, round(sig.stop, 4),
