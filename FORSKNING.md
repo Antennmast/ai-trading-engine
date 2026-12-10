@@ -141,3 +141,26 @@ regel basert på sluttkurs.
 
 **Konsekvens:** «Momentum med stopp» (10 %) går videre uendret som fremtidstest, slik
 reglene sier, men forventningen er nå at den vil ligge bak vanlig Momentum.
+
+## 7. Egen test: antall aksjer i momentum (10. desember 2026)
+
+Samme oppsett som testen av stop-loss (`tools/topn_sweep.py`), 2. januar 2023 – 10. desember 2026.
+
+| Variant | Per år | Svingning | Sharpe | Største fall | Verste måned |
+|---|---:|---:|---:|---:|---:|
+| Lik vekt (referanse, uten kostnader) | 15,8 % | 11,7 % | 1,30 | −15,2 % | −3,3 % |
+| 5 aksjer | 30,1 % | 28,1 % | 1,07 | −33,6 % | −8,0 % |
+| 10 aksjer (dagens modell) | 20,4 % | 22,0 % | 0,95 | −31,8 % | −10,0 % |
+| 15 aksjer | 23,1 % | 19,8 % | 1,14 | −28,1 % | −9,2 % |
+| 20 aksjer | 20,8 % | 18,0 % | 1,13 | −24,0 % | −6,8 % |
+| 30 aksjer | 18,7 % | 16,1 % | 1,13 | −19,8 % | −5,5 % |
+
+**Funn:** forskjellene i avkastning mellom 5, 10, 15, 20 og 30 aksjer er ikke statistisk
+sikre (alle t-verdier under 1 mot 10 aksjer). Det som endrer seg tydelig, er risikoen:
+svingningene og det største fallet blir jevnt mindre jo flere aksjer. 15–30 aksjer ga
+bedre forhold mellom avkastning og risiko enn 10. Ingen av momentumvariantene slo lik vekt
+justert for risiko i denne perioden.
+
+**Forbehold:** som for stop-loss-testen. I tillegg blir hver post mindre med flere aksjer,
+så minstekurtasjen hos norske meglere (29 kr) betyr mer: 20 aksjer à 4 850 kr gir 0,6 % per
+handel med Nordnet Mini.
