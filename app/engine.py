@@ -194,10 +194,19 @@ def run_engine(
                 pot = pf.cash + sum(pf.positions[s].qty * pf.last_prices.get(s, pf.positions[s].avg_price)
                                     * fx[pf.positions[s].currency] for s in selling if s in pf.positions)
                 wanted = [(sig, sym, close) for sig, sym, close in candidates if sig.weight > 0]
-                if wanted:
+                # A share costing more than its slice cannot be bought; give its slice to the rest.
+                while wanted:
                     each = pot * 0.995 / len(wanted)
+                    cheap = [w for w in wanted
+                             if w[2] * fx[instruments[w[1]].currency] * 1.003 <= each]
+                    if len(cheap) == len(wanted):
+                        break
+                    wanted = cheap
+                keep = {sym for _, sym, _ in wanted}
+                candidates = [c for c in candidates if c[0].weight <= 0 or c[1] in keep]
+                if wanted:
                     planned = sum(equity * sig.weight for sig, _, _ in wanted)
-                    pot_scale = each * len(wanted) / planned if planned > 0 else 1.0
+                    pot_scale = pot * 0.995 / planned if planned > 0 else 1.0
             for sig, sym, close in sorted(candidates, key=lambda c: -c[0].score):
                 rate = fx[instruments[sym].currency]
                 if sig.weight > 0:

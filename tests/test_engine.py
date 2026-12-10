@@ -579,3 +579,15 @@ def test_spend_all_cash_puts_dividends_and_sale_proceeds_into_the_new_buys():
             assert pf.cash < expect_cash_below or not [t for t in pf.pending]  # pot spent when buying
         else:
             assert pf.cash > 15_000                          # fixed share per buy: dividends stay idle
+
+
+def test_spend_all_cash_skips_shares_too_expensive_for_their_slice():
+    cheap = {f"C{i}": make_bars([100 * 1.003 ** k for k in range(300)]) for i in range(3)}
+    pricey = {"BIG": make_bars([60_000 * 1.004 ** k for k in range(300)])}   # strongest, but > one slice
+    bars = {**cheap, **pricey}
+    inst = {s: Instrument(s) for s in bars}
+    pf = Portfolio(cash=100_000)
+    run(pf, bars, inst=inst, strategy=MomentumRotation(top_n=4, spend_all_cash=True),
+        start=bars["C0"].index[-3], use_halt=False)
+    assert set(pf.positions) == set(cheap)
+    assert pf.cash < 2_000                                    # BIG's slice went to the others (rest is rounding)
