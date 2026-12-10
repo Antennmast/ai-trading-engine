@@ -178,3 +178,15 @@ handel med Nordnet Mini.
 månedsbyttet. Fordelen er liten og ikke statistisk sikker (t = 1,4 for 10 aksjer), men
 regelen gir mindre ledige kontanter uten flere handler. Utbytte blir liggende til neste
 månedsbytte med nye kjøp.
+
+## 9. 15-årstest: Momentum 15 med hele potten (des. 2011 – des. 2026)
+
+100 000 kr, 15 aksjer, månedlig rotasjon, utbytte og salg samles i potten og deles likt på nye kjøp, kurtasje 0,05 %/min 10 kr + 5 bp glipp. Verktøy: `tools/longrun.py`.
+
+| Univers | Momentum 15 | År % | Maks fall | Lik vekt (gratis) | År % |
+|---|---|---|---|---|---|
+| Norden (356) | 3 383 942 | 26,4 | −35,7 | 895 259 | 15,7 |
+| Kun Oslo (277) | 1 600 959 | 20,3 | −39,9 | 771 931 | 14,6 |
+
+OSEBX med utbytte: 11,5 %/år (indeksdata fra mars 2013).
+Forbehold: overlevelsesskjevhet (bare aksjer som er notert i dag), fast valutakurs, få aksjer tidlig i perioden. Tallene er en øvre grense, ikke en forventning.
