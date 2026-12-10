@@ -395,3 +395,21 @@
 - **NTI** (NORSK TITANIUM) -0.10: Ligger 16 % under 52-ukers høy og har svak 60-dagersutvikling, så oppgangen er skjør.
 - **APR** (APPEAR) -0.40: Svært svak 126-dagersutvikling og over 50 % under 52-ukers høy, til tross for kortsiktig oppgang.
 - **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Kraftig fall over 126 dager og lang vei tilbake mot toppen, så trenden er negativ.
+
+## 2026-12-10
+
+- **NKR** (NEKKAR) +0.40: Står på 52-ukershøyden med sterk momentum over 20, 60 og 126 dager og lav volatilitet.
+- **MORLD** (MORELD) +0.40: Sterk trend og nær årshøyden, og siste uke gir 7,7 % oppgang; meldingen om handel er rutinemessig.
+- **KOG** (KONGSBERG GRUPPEN) +0.35: Stabil oppgang, nær toppen, og nyhetene om kontrakt og samarbeid er positive.
+- **MEDI** (MEDISTIM) +0.30: Kraftig trend over 60 og 126 dager, men svak uke og 3,6 % under toppen.
+- **GMAB.CO** (GENMAB) +0.30: Kraftig momentum over 60 og 126 dager, 5 % under høyden, men nylig tilbakegang på 4,2 % siste uke.
+- **ENDUR** (ENDÚR) +0.30: Står på 52-ukershøyden med solid 60-dagers avkastning og lav volatilitet.
+- **SUBC** (SUBSEA 7) +0.25: Sterk 20-dagers oppgang og nær årshøyden, men svakere langsiktig momentum.
+- **PROT** (PROTECTOR FORSIKRG) +0.25: Jevn og lavvolatil oppgang med nær årshøyden; flere meldinger om handel er nøytrale.
+- **HUNT** (HUNTER GROUP) +0.20: Ekstrem 126-dagers avkastning og nær toppen, men svært høy volatilitet og rask oppgang gir overopphetingsrisiko.
+- **SNTIA** (SENTIA) +0.10: Positiv trend over 126 dager, men aksjen er 2,9 % under 52-ukershøyden og har ingen nyheter.
+- **SMOP** (SMARTOPTICS GROUP) +0.10: Positiv trend på tre og seks måneder, men aksjen er 5 % under toppen og har høy volatilitet.
+- **NTI** (NORSK TITANIUM) +0.00: Svak 60-dagers avkastning og 16,9 % under årshøyden, selv om den siste måneden var positiv.
+- **IDEX** (IDEX BIOMETRICS) -0.10: Svært høy volatilitet, 8,5 % fall siste uke og 13 % under toppen, så risikoen er stor selv med sterk 60-dagers trend.
+- **DDRIL** (DOLPHIN DRILLING) -0.10: Svak langsiktig utvikling (3 % over 126 dager) og 17,5 % under toppen, til tross for god siste uke.
+- **DFENS** (FJORD DEFENCE GR) -0.20: Negativ 126-dagersavkastning og 26,6 % under toppen; den siste ukens oppgang er for kort til å veie opp.

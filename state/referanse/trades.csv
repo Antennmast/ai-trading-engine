@@ -263,3 +263,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-08,CMBTO,BUY,0.1038,185.0,NOK,1.0,0.0,0.0,dividend reinvested
 2026-12-08,FRO,DIV,1.1361,23.4791,NOK,1.0,0.0,26.67,dividend
 2026-12-08,FRO,BUY,0.0561,474.0,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-10,MPCC,DIV,19.4656,0.3972,NOK,1.0,0.0,7.73,dividend
+2026-12-10,MPCC,BUY,0.3385,22.77,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-10,IDEX,BUY,39.1221,12.9,NOK,1.0,0.0,0.0,benchmark equal weight

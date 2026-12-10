@@ -39,3 +39,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-09,AUTO,BUY,304,15.7679,NOK,1.0,10,0.0,dip in uptrend (RSI 6); sized by risk per trade
 2026-12-09,HM-B.ST,BUY,51,176.8384,SEK,0.9506,10,0.0,dip in uptrend (RSI 8); sized by risk per trade
 2026-12-09,FORTUM.HE,BUY,31,22.4612,EUR,10.6956,10,0.0,dip in uptrend (RSI 8); sized by open-risk limit
+2026-12-10,ADDT-B.ST,SELL,22,340.2298,SEK,0.9471,10,37.11,bounce: close above 5-day average
