@@ -112,3 +112,32 @@ etterlyser. Hullet var at agenten svarte én gang per dag.
   men alle tilbakeprøvinger ser for gode ut.
 - **Kort test og mange modeller.** Tre til seks måneder er lite. Forskjeller under en
   t-verdi på 2 er støy, og med åtte modeller vil én passere av og til ved ren flaks.
+
+## 6. Egen test: stop-loss-nivåer for momentum (10. desember 2026)
+
+Historisk test 2. januar 2023 – 10. desember 2026 med samme motor, kostnader, aksjeliste og
+likviditetsfilter som roboten (`tools/stop_sweep.py`, kjøres via arbeidsflyten `research`).
+Stop settes ved hvert månedsbytte og utløses når dagens laveste kurs går under den.
+
+| Variant | Per år | Største fall | Verste måned | Antall stopp | Kurtasje |
+|---|---:|---:|---:|---:|---:|
+| Lik vekt (referanse, uten kostnader) | 15,9 % | −15,0 % | −3,3 % | – | 0 |
+| Momentum uten stopp | 20,4 % | −31,8 % | −10,0 % | 0 | 2 851 |
+| Stopp 5 % | −0,1 % | −34,6 % | −6,0 % | 309 | 7 480 |
+| Stopp 7,5 % | 2,4 % | −40,9 % | −8,6 % | 235 | 6 440 |
+| Stopp 10 % | 4,1 % | −40,6 % | −10,7 % | 171 | 5 482 |
+| Stopp 15 % | 6,7 % | −42,7 % | −10,5 % | 104 | 4 343 |
+| Stopp 20 % | 15,8 % | −36,7 % | −8,9 % | 53 | 3 550 |
+
+**Funn:** alle stoppnivåene ga lavere avkastning enn momentum uten stopp, og ingen ga
+mindre fall. Jo strammere stopp, jo dårligere. Stopp 5 % lå 1,5 prosentpoeng per måned
+bak (t = −2,9). Momentumaksjene på Oslo Børs er så volatile at stoppen ofte selger rett
+før de henter seg inn, og pengene står da i kontanter resten av måneden.
+
+**Forbehold:** fire år, én periode, bare dagens børsnoterte selskaper, faste valutakurser.
+Studien til Han, Zhou og Zhu gjaldt amerikanske aksjer, både kjøp og salg, og hele perioden
+1926–2011. Stoppen utløses her på dagens laveste kurs, som gir flere utløsninger enn en
+regel basert på sluttkurs.
+
+**Konsekvens:** «Momentum med stopp» (10 %) går videre uendret som fremtidstest, slik
+reglene sier, men forventningen er nå at den vil ligge bak vanlig Momentum.
