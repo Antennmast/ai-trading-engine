@@ -190,3 +190,15 @@ månedsbytte med nye kjøp.
 
 OSEBX med utbytte: 11,5 %/år (indeksdata fra mars 2013).
 Forbehold: overlevelsesskjevhet (bare aksjer som er notert i dag), fast valutakurs, få aksjer tidlig i perioden. Tallene er en øvre grense, ikke en forventning.
+
+### 9b. ASK og skatt (samme periode)
+
+Skatt 37,84 %, skjermingsfradrag ikke tatt med.
+
+| Variant | I kontoen i dag | Etter skatt hvis alt tas ut |
+|---|---|---|
+| Vanlig konto, Norden (skatt på gevinst og utbytte hvert år) | – | 1 208 009 (415 000 betalt underveis) |
+| Samme handler, men på ASK | 3 367 448 | 2 131 046 |
+| Realistisk ASK: bare tillatte aksjer (329), ASK-kurtasje 0,15 %/min 29 kr, 15 % utenlandsk kildeskatt på utbytte | 1 939 600 | 1 243 495 |
+
+Det at bare 27 aksjer falt ut endret banen mye (2017: −10 % mot +2 %), så forskjellen mellom de to ASK-radene er mest flaks i aksjeutvalget, ikke skatt.
