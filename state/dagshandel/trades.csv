@@ -219,3 +219,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-10,APR,SELL,441,39.1804,NOK,1.0,10,-336.14,flat at close
 2026-12-10,XPLRA,SELL,660,26.5867,NOK,1.0,10,-60.57,flat at close
 2026-12-10,HEX,SELL,1383,12.7236,NOK,1.0,10,55.42,flat at close
+2026-12-11,DDRIL,BUY,6556,2.6213,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-11,DFENS,BUY,1161,14.9575,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-11,APR,BUY,441,39.1195,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-11,XPLRA,BUY,650,26.6633,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-11,MORLD,BUY,560,30.7654,NOK,1.0,10,0.0,day trade: uptrend
+2026-12-11,DDRIL,SELL,6556,2.7386,NOK,1.0,10,759.15,flat at close
+2026-12-11,DFENS,SELL,1161,14.8426,NOK,1.0,10,-143.4,flat at close
+2026-12-11,APR,SELL,441,39.2803,NOK,1.0,10,60.91,flat at close
+2026-12-11,XPLRA,SELL,650,25.4873,NOK,1.0,10,-774.45,flat at close
+2026-12-11,MORLD,SELL,560,29.985,NOK,1.0,10,-447.01,flat at close

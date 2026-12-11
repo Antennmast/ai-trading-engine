@@ -40,3 +40,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-09,HM-B.ST,BUY,51,176.8384,SEK,0.9506,10,0.0,dip in uptrend (RSI 8); sized by risk per trade
 2026-12-09,FORTUM.HE,BUY,31,22.4612,EUR,10.6956,10,0.0,dip in uptrend (RSI 8); sized by open-risk limit
 2026-12-10,ADDT-B.ST,SELL,22,340.2298,SEK,0.9471,10,37.11,bounce: close above 5-day average
+2026-12-11,HEXA-B.ST,BUY,74,104.7023,SEK,0.9536,10,0.0,dip in uptrend (RSI 4); sized by risk per trade
+2026-12-11,NSIS-B.CO,BUY,5,438.0189,DKK,1.4375,10,0.0,dip in uptrend (RSI 5); sized by open-risk limit

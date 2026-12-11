@@ -413,3 +413,21 @@
 - **IDEX** (IDEX BIOMETRICS) -0.10: Svært høy volatilitet, 8,5 % fall siste uke og 13 % under toppen, så risikoen er stor selv med sterk 60-dagers trend.
 - **DDRIL** (DOLPHIN DRILLING) -0.10: Svak langsiktig utvikling (3 % over 126 dager) og 17,5 % under toppen, til tross for god siste uke.
 - **DFENS** (FJORD DEFENCE GR) -0.20: Negativ 126-dagersavkastning og 26,6 % under toppen; den siste ukens oppgang er for kort til å veie opp.
+
+## 2026-12-11
+
+- **MORLD** (MORELD) +0.40: Kraftig trend over 126 dager, nær toppen og positiv kontraktsnyhet fra Shell.
+- **NKR** (NEKKAR) +0.40: Jevn oppgang over 20, 60 og 126 dager, og kursen ligger nær årshøyden.
+- **KOG** (KONGSBERG GRUPPEN) +0.40: Flere forsvarskontrakter og samarbeid med Vard og Fincantieri støtter trenden.
+- **SAAB-B.ST** (SAAB) +0.35: Solid trend over flere perioder, nær årshøyden og lav volatilitet, med forsvarssektoren i fokus.
+- **GMAB.CO** (GENMAB) +0.30: Sterk trend over 60 og 126 dager, men svak siste uke og 6,7 % under toppen.
+- **ENDUR** (ENDÚR) +0.30: Står på 52-ukers høy med jevn oppgang og lav volatilitet.
+- **MEDI** (MEDISTIM) +0.25: Sterk trend over 126 dager og moderat volatilitet, men kursen har falt 4,2 % siste uke.
+- **SNTIA** (SENTIA) +0.20: Positiv trend og ny fase 2-avtale, men svakere momentum enn de sterkeste aksjene.
+- **PROT** (PROTECTOR FORSIKRG) +0.20: Stabil oppgang med lav volatilitet og nær toppen, men begrenset momentum.
+- **HUNT** (HUNTER GROUP) +0.10: Ekstrem 126-dagers gevinst, men kraftig oppvarming den siste måneden og høy volatilitet tilsier forsiktighet.
+- **BORR** (BORR DRILLING) +0.00: Kraftig oppgang de siste 20 dagene står mot en svak 60-dagers trend, en stor avstand til toppen og høy volatilitet.
+- **DDRIL** (DOLPHIN DRILLING) -0.10: Kraftig 5-dagers oppgang på 22,9 % med høy volatilitet gir overopphetet inngang.
+- **IDEX** (IDEX BIOMETRICS) -0.10: Høy volatilitet på 7 % per dag og et kraftig fall på 10,9 % siste 5 dager gjør risikoen for stor sammenlignet med den sterke 60-dagers trenden.
+- **NAS** (NORWEGIAN AIR SHUT) -0.10: Negativ halvårstrend og 17 % under årshøyden, selv om kursen har steget litt den siste tiden.
+- **DFENS** (FJORD DEFENCE GR) -0.20: Negativ avkastning over 126 dager og 26,8 % under toppen viser svak trend til tross for kortsiktig oppgang.
