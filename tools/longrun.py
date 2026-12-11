@@ -4,7 +4,10 @@ Runs from the first month with enough history up to today. Prints the end value,
 returns, largest fall, costs and dividends, next to equal weight and the OSEBX index.
 Limits: the universe is today's listings (companies that went bust or were taken over
 are missing, which flatters every result), and FX is held at today's rates.
-Usage: python -m tools.longrun [START] [all|NOK]
+Scope "ask" keeps only shares allowed on an aksjesparekonto, with ASK costs and foreign
+dividend withholding. Every run also prints a tax estimate: ordinary account (tax on
+realised gains and dividends each year) and ASK (tax only when everything is withdrawn).
+Usage: python -m tools.longrun [START] [all|NOK|ask]
 """
 import sys
 from datetime import date
@@ -24,10 +27,17 @@ START = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date(2011, 1, 
 SCOPE = sys.argv[2] if len(sys.argv) > 2 else "all"
 
 cfg = load_settings("config.yaml", {m.key for m in MODELS})
-instruments, tickers, names, _ = load_universe("config/universe.csv")
+instruments, tickers, names, ask_ok = load_universe("config/universe.csv")
+TAX = 0.22 * 1.72  # 37.84 %: tax on share income for individuals
 if SCOPE == "NOK":
     instruments = {s: i for s, i in instruments.items() if i.currency == "NOK"}
     tickers = {s: t for s, t in tickers.items() if s in instruments}
+if SCOPE == "ask":
+    instruments = {s: i for s, i in instruments.items() if s in ask_ok}
+    tickers = {s: t for s, t in tickers.items() if s in instruments}
+COSTS = cfg.ask_costs if SCOPE == "ask" else cfg.costs
+DIV_TAX = ({c: cfg.ask_foreign_dividend_withholding for c in ("SEK", "DKK", "EUR", "USD")}
+           if SCOPE == "ask" else None)
 provider = YahooProvider(period="2009-06-01", workers=6)
 bars = provider.history(tickers)
 fx = provider.fx({i.currency for i in instruments.values()}, "NOK")
@@ -56,11 +66,12 @@ class MonthlyBuyAndHold(BuyAndHold):
         return prev_day is None or prev_day.month != day.month
 
 
-def run(label, strategy, costs):
+def run(label, strategy, costs, dividend_tax=None):
     pf = Portfolio(cash=100_000)
     broker = SimBroker(pf, costs)
     rows = run_engine(pf, bars, instruments, fx, cfg.risk, broker, strategy, start=START,
-                      use_halt=False, tradable=tradable, apply_splits=False)
+                      use_halt=False, tradable=tradable, apply_splits=False,
+                      dividend_tax=dividend_tax)
     eq = pd.Series({pd.Timestamp(r["date"]): r["equity"] for r in rows})
     tr = pd.DataFrame(broker.trades)
     years = (eq.index[-1] - eq.index[0]).days / 365.25
@@ -75,7 +86,7 @@ def run(label, strategy, costs):
 
 
 free = Costs(commission_rate=0, min_commission=0, slippage_bps=0, min_order_value=0)
-mom = run("Momentum 15, hele potten", MomentumRotation(top_n=15, spend_all_cash=True), cfg.costs)
+mom = run("Momentum 15, hele potten", MomentumRotation(top_n=15, spend_all_cash=True), COSTS, DIV_TAX)
 ew = run("Lik vekt (uten kostnader)", MonthlyBuyAndHold(), free)
 
 idx = provider.history({"OSEBX": "OSEBX.OL"}, closes_only=True).get("OSEBX")
@@ -104,3 +115,44 @@ if len(t):
     print("Best sells:", sells.nlargest(5, "pnl")[["date", "symbol", "pnl"]].values.tolist())
     print("Worst sells:", sells.nsmallest(5, "pnl")[["date", "symbol", "pnl"]].values.tolist())
     print("Months:", len(mom["eq"].resample("ME").last()), "fills:", int((t["side"] != "DIV").sum()))
+
+
+def taxed(r):
+    """End value after tax, ordinary account vs ASK (skjermingsfradrag ignored).
+
+    Ordinary account: each year's realised gains and dividends are taxed at year end, with
+    losses carried forward. Paying tax shrinks the portfolio, so later values are scaled by
+    the share kept (a fully invested strategy grows in proportion to its capital).
+    ASK: nothing is taxed inside the account; the gain is taxed once when it is all withdrawn.
+    """
+    t = r["trades"]
+    if not len(t):
+        return None
+    t = t.copy()
+    t["year"] = pd.to_datetime(t["date"]).dt.year
+    realised = t[t["side"].isin(["SELL", "DIV"])].groupby("year")["pnl"].sum()
+    year_end = r["eq"].resample("YE").last()
+    scale, carry, paid = 1.0, 0.0, 0.0
+    for ts, eq in year_end.items():
+        gain = realised.get(ts.year, 0.0) * scale + carry
+        tax = max(gain, 0.0) * TAX
+        carry = min(gain, 0.0)
+        if ts == year_end.index[-1]:
+            break  # the open year: settled below together with the final sale
+        paid += tax
+        scale *= (eq * scale - tax) / (eq * scale)
+    end = r["end"]
+    # Final year: tax on this year's realised gains, then on unrealised gains if sold today.
+    open_pos_gain = end - 100_000 - t[t["side"].isin(["SELL", "DIV"])]["pnl"].sum()
+    final_ordinary = end * scale - tax - max(open_pos_gain, 0) * scale * TAX
+    ask = end - max(end - 100_000, 0) * TAX
+    return {"ordinary_paid_yearly": paid, "ordinary_after_all": final_ordinary, "ask_after_withdraw": ask}
+
+
+tx = taxed(mom)
+if tx:
+    print()
+    print(f"Skatt ({TAX * 100:.2f} %), momentum, sluttverdi etter skatt hvis alt tas ut i dag:")
+    print(f"  vanlig konto: {tx['ordinary_after_all']:,.0f}  (skatt betalt underveis {tx['ordinary_paid_yearly']:,.0f})")
+    print(f"  ASK:          {tx['ask_after_withdraw']:,.0f}  (ingen skatt før uttak)")
+    print(f"  ASK, uten uttak (står i kontoen): {mom['end']:,.0f}")
