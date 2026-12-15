@@ -431,3 +431,21 @@
 - **IDEX** (IDEX BIOMETRICS) -0.10: Høy volatilitet på 7 % per dag og et kraftig fall på 10,9 % siste 5 dager gjør risikoen for stor sammenlignet med den sterke 60-dagers trenden.
 - **NAS** (NORWEGIAN AIR SHUT) -0.10: Negativ halvårstrend og 17 % under årshøyden, selv om kursen har steget litt den siste tiden.
 - **DFENS** (FJORD DEFENCE GR) -0.20: Negativ avkastning over 126 dager og 26,8 % under toppen viser svak trend til tross for kortsiktig oppgang.
+
+## 2026-12-14
+
+- **NKR** (NEKKAR) +0.40: Sterk trend over 60 og 126 dager og kursen ligger nær 52-ukers høyde med moderat volatilitet.
+- **MORLD** (MORELD) +0.35: Kontraktsgevinst med Shell og sterk trend over 126 dager, med kun en moderat avstand fra toppen.
+- **KOG** (KONGSBERG GRUPPEN) +0.35: Stabil trend med flere kontraktsnyheter innen forsvar og maritim, og moderat volatilitet.
+- **SNTIA** (SENTIA) +0.30: Positiv kontraktnyhet og sterk 6-månedersutvikling, men kursen er litt under toppen og siste uke er svak.
+- **MEDI** (MEDISTIM) +0.30: Solid langsiktig momentum, men kortsiktig svakhet på -3,9 % over fem dager gir en noe lavere score.
+- **ENDUR** (ENDÚR) +0.30: Nær 52-ukers høy med jevn oppgang over 60 og 126 dager og moderat volatilitet.
+- **ZAP** (ZAPTEC) +0.30: Trenden er god med ny toppnotering og sterk 20-dagersavkastning, men volatiliteten er forhøyet.
+- **GN.CO** (GN STORE NORD) +0.30: På 52-ukers høy med stabil oppgang over 60 og 126 dager og moderat volatilitet.
+- **HUNT** (HUNTER GROUP) +0.10: Ekstrem 6-månedersoppgang, men høy volatilitet og stor risiko for hard reversering.
+- **DDRIL** (DOLPHIN DRILLING) +0.00: Kraftig oppgang på kort sikt (+48 % på 20 dager) med høy volatilitet gir overopphetet inngangspunkt.
+- **BORR** (BORR DRILLING) +0.00: Sterk siste måned, men lang avstand til toppen, svak 6-månedersutvikling og høy volatilitet.
+- **NAS** (NORWEGIAN AIR SHUT) +0.00: Negativ 126-dagers trend trekker ned, selv om kortsiktig momentum og oppkjøpsnyheter er positive.
+- **DFENS** (FJORD DEFENCE GR) -0.10: Aksjen er 23,6 % under toppen og har negativ 126-dagers avkastning, så trenden er svak.
+- **IDEX** (IDEX BIOMETRICS) -0.30: Svak uke, svært høy volatilitet og nyheter om emisjon og utlån av aksjer tilsier forsiktighet.
+- **APR** (APPEAR) -0.40: Kursen er 53 % under 52-ukershøyden og har falt kraftig over 126 dager, så trenden er klart negativ.
