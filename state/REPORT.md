@@ -18,7 +18,7 @@ Siste børsdag behandlet: **2026-12-15** · startkapital 100 000 NOK per modell
 | 12 | Tilbakefall | 99 718 | -0.28 % | -1.52 % | -1.64 % | 45 | 450 |
 | 13 | Dagshandel | 91 950 | -8.05 % | -9.28 % | -9.93 % | 250 | 2 500 |
 
-OSEBX (indeks, med utbytte) i samme periode: **+0.47 %**
+OSEBX (indeks, med utbytte) i samme periode: **-0.70 %**
 
 ## Referanse
 
