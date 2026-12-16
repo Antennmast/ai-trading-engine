@@ -10,3 +10,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-11-26,MEDI,BUY,20,325.1625,NOK,1.0,10,0.0,"uptrend, score +0.57; sized by risk per trade"
 2026-11-26,AFG,BUY,25,199.0995,NOK,1.0,10,0.0,"uptrend, score +0.67; sized by open-risk limit"
 2026-12-14,MOWI,SELL,49,226.1939,NOK,1.0,10,-6.03,stop hit
+2026-12-15,IDEX,BUY,178,12.2061,NOK,1.0,10,0.0,"uptrend, score +0.45; sized by risk per trade"

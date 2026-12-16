@@ -449,3 +449,21 @@
 - **DFENS** (FJORD DEFENCE GR) -0.10: Aksjen er 23,6 % under toppen og har negativ 126-dagers avkastning, så trenden er svak.
 - **IDEX** (IDEX BIOMETRICS) -0.30: Svak uke, svært høy volatilitet og nyheter om emisjon og utlån av aksjer tilsier forsiktighet.
 - **APR** (APPEAR) -0.40: Kursen er 53 % under 52-ukershøyden og har falt kraftig over 126 dager, så trenden er klart negativ.
+
+## 2026-12-15
+
+- **KOG** (KONGSBERG GRUPPEN) +0.40: Jevn oppgang på alle horisonter, lav volatilitet og et positivt samarbeidsnyhet med Vard.
+- **ENDUR** (ENDÚR) +0.40: Ny 52-ukers høy med sterk 60-dagers trend og lav volatilitet.
+- **MORLD** (MORELD) +0.35: Sterk 126-dagers avkastning og ny kontrakt med Shell, selv om aksjen er litt under toppen.
+- **GN.CO** (GN STORE NORD) +0.35: Nær 52-ukers høy med sterk 126-dagers trend og moderat volatilitet.
+- **NKR** (NEKKAR) +0.30: Solid momentum over 60 og 126 dager med moderat volatilitet og nær 52-ukershøyden.
+- **SNTIA** (SENTIA) +0.25: Fase 2-avtale med Platzer gir en konkret positiv driver, men aksjen har hatt en mild nedgang de siste fem dagene.
+- **MEDI** (MEDISTIM) +0.20: Sterk trend over 60 og 126 dager, men svak de siste fem dagene og 4,7 % under 52-ukershøyden.
+- **SMOP** (SMARTOPTICS GROUP) +0.20: Positiv trend over 20 dager og moderat nedgang fra toppen, men svakere langsiktig momentum enn de sterkeste kandidatene.
+- **HUNT** (HUNTER GROUP) +0.10: Ekstremt sterk 126-dagers avkastning og på ny høyde, men volatiliteten er høy og kjøpet blir sent.
+- **IDEX** (IDEX BIOMETRICS) +0.00: Svært høy volatilitet og mulig salgspress fra utlånte aksjer etter emisjon, til tross for sterk 60-dagers avkastning.
+- **DDRIL** (DOLPHIN DRILLING) +0.00: Kraftig oppgang den siste måneden, men 15 % under 52-ukers topp og svak 126-dagers avkastning gir blandet bilde.
+- **DFENS** (FJORD DEFENCE GR) +0.00: Kursen har steget kraftig de siste fem dagene, men 126-dagers trenden er svak og aksjen er 17 % under toppen.
+- **NAS** (NORWEGIAN AIR SHUT) +0.00: Negativ 126-dagers utvikling og ukjent effekt av oppkjøpet av NLTG, men kortsiktig momentum er positivt.
+- **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Negativ 126-dagers avkastning og over 50 % under 52-ukershøyden, så trenden er brutt.
+- **APR** (APPEAR) -0.40: Kraftig negativ 126-dagers avkastning og mer enn 50 % under toppen, til tross for kortsiktig rebound.
