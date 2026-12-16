@@ -467,3 +467,21 @@
 - **NAS** (NORWEGIAN AIR SHUT) +0.00: Negativ 126-dagers utvikling og ukjent effekt av oppkjøpet av NLTG, men kortsiktig momentum er positivt.
 - **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Negativ 126-dagers avkastning og over 50 % under 52-ukershøyden, så trenden er brutt.
 - **APR** (APPEAR) -0.40: Kraftig negativ 126-dagers avkastning og mer enn 50 % under toppen, til tross for kortsiktig rebound.
+
+## 2026-12-16
+
+- **MORLD** (MORELD) +0.30: Sterk 6-månedstrend og ny kontrakt med Shell, men aksjen ligger fortsatt litt under toppen.
+- **NKR** (NEKKAR) +0.30: Sterk trend over 60 og 126 dager med lav volatilitet og kun en liten nedgang nær toppen.
+- **ZAP** (ZAPTEC) +0.30: Ny 52-ukers høy, sterk 126-dagersutvikling og moderat volatilitet gir et stabilt trendbilde.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Jevn oppgang over flere perioder og nær toppen med relativt lav volatilitet.
+- **GN.CO** (GN STORE NORD) +0.30: Jevn trend til 52-ukers høyde med lav volatilitet og sterk 6-månedsavkastning.
+- **ENDUR** (ENDÚR) +0.30: Står på toppen med god trend og lav volatilitet; eierskapsoverføringen er nøytral.
+- **MEDI** (MEDISTIM) +0.20: Solid langsiktig oppgang, men aksjen har falt 3,9 % den siste uken og ligger 5,3 % under toppen.
+- **SNTIA** (SENTIA) +0.20: Positiv trend og en fase 2-avtale, men svakere momentum enn de sterkeste kandidatene.
+- **DDRIL** (DOLPHIN DRILLING) +0.05: Kortsiktig momentum er sterkt, men aksjen er 13 % under toppen og langsiktig avkastning er svak.
+- **HUNT** (HUNTER GROUP) +0.00: Ekstrem oppgang over 126 dager gir overopphetet risiko, selv om aksjen handler på 52-ukers høy.
+- **DFENS** (FJORD DEFENCE GR) +0.00: Brå oppgang på 20 % på fem dager og 15 % under toppen gir en utvidet og mindre attraktiv inngang.
+- **IDEX** (IDEX BIOMETRICS) -0.10: Svært eksplosiv oppgang på +142 % over 60 dager med ekstrem volatilitet og aksjelån-relatert nedfall.
+- **BORR** (BORR DRILLING) -0.10: Aksjen er 23 % under 52-ukers høy og har svak langsiktig utvikling, til tross for den nylige oppgangen.
+- **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Aksjen har falt 31 % over 126 dager og ligger over 50 % under toppen, så trenden er svak selv etter den korte oppgangen.
+- **APR** (APPEAR) -0.40: Aksjen har falt 44 % over 126 dager og ligger over 50 % under toppen, så den korte oppgangen virker svak.

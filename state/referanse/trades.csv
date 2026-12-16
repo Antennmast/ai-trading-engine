@@ -266,3 +266,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-10,MPCC,DIV,19.4656,0.3972,NOK,1.0,0.0,7.73,dividend
 2026-12-10,MPCC,BUY,0.3385,22.77,NOK,1.0,0.0,0.0,dividend reinvested
 2026-12-10,IDEX,BUY,39.1221,12.9,NOK,1.0,0.0,0.0,benchmark equal weight
+2026-12-16,NORAM,DIV,10.7526,0.4571,NOK,1.0,0.0,4.92,dividend
+2026-12-16,NORAM,BUY,0.1148,42.7,NOK,1.0,0.0,0.0,dividend reinvested
