@@ -202,3 +202,14 @@ Skatt 37,84 %, skjermingsfradrag ikke tatt med.
 | Realistisk ASK: bare tillatte aksjer (329), ASK-kurtasje 0,15 %/min 29 kr, 15 % utenlandsk kildeskatt på utbytte | 1 939 600 | 1 243 495 |
 
 Det at bare 27 aksjer falt ut endret banen mye (2017: −10 % mot +2 %), så forskjellen mellom de to ASK-radene er mest flaks i aksjeutvalget, ikke skatt.
+
+### 9c. Med 5 000 kr i månaden (start 100 000 kr, des. 2011 – des. 2026, 1 000 000 kr innbetalt)
+
+| Variant | I kontoen i dag | Avkastning på innbetalt (IRR) | Over 1 mill. |
+|---|---|---|---|
+| Momentum 15, realistisk ASK | 6 339 822 | 20,1 %/år | nov. 2016 |
+| Momentum 15, Norden (uten skatt) | 10 766 480 | 25,5 %/år | des. 2016 |
+| Lik vekt, Norden (gratis) | 3 081 669 | 12,6 %/år | mai 2019 |
+| OSEBX (fra mars 2013, 925 000 innbetalt) | 2 378 419 | 11,6 %/år | mai 2021 |
+
+ASK etter skatt ved fullt uttak: 4 319 234. Samme forbehold som over (overlevelsesskjevhet, fast valuta).
