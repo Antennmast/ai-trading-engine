@@ -25,6 +25,7 @@ from app.strategy import BuyAndHold, MomentumRotation
 
 START = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date(2011, 1, 3)
 SCOPE = sys.argv[2] if len(sys.argv) > 2 else "all"
+DEPOSIT = float(sys.argv[3]) if len(sys.argv) > 3 else 0.0   # kr added at each new month
 
 cfg = load_settings("config.yaml", {m.key for m in MODELS})
 instruments, tickers, names, ask_ok = load_universe("config/universe.csv")
@@ -66,21 +67,45 @@ class MonthlyBuyAndHold(BuyAndHold):
         return prev_day is None or prev_day.month != day.month
 
 
+def xirr(flows):
+    """Money-weighted annual return for [(Timestamp, amount)], deposits negative, end value positive."""
+    t0 = flows[0][0]
+    def npv(r):
+        return sum(a / (1 + r) ** ((d - t0).days / 365.25) for d, a in flows)
+    lo, hi = -0.9, 2.0
+    for _ in range(200):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if npv(mid) > 0 else (lo, mid)
+    return mid * 100
+
+
+def summarise(label, eq, dep, tr=None):
+    """eq: equity per day, dep: deposit per day (same index). Returns are time-weighted, so
+    deposits don't count as gains; irr is the money-weighted return on what was paid in."""
+    ret = (eq - dep) / eq.shift(1) - 1
+    unit = (1 + ret.fillna(0)).cumprod()
+    years = (eq.index[-1] - eq.index[0]).days / 365.25
+    yearly = pd.concat([pd.Series([1.0], index=[eq.index[0]]), unit.resample("YE").last()]).pct_change().dropna()
+    paid = 100_000 + float(dep.sum())
+    flows = [(eq.index[0], -100_000.0)] + [(d, -a) for d, a in dep.items() if a] + [(eq.index[-1], float(eq.iloc[-1]))]
+    return {"label": label, "end": float(eq.iloc[-1]), "paid": paid, "irr": xirr(flows),
+            "cagr": (unit.iloc[-1] ** (1 / years) - 1) * 100,
+            "maxdd": float((unit / unit.cummax() - 1).min() * 100),
+            "fees": float(tr["fee"].sum()) if tr is not None and len(tr) else 0.0,
+            "divs": float(tr.loc[tr["side"] == "DIV", "pnl"].sum()) if tr is not None and len(tr) else 0.0,
+            "years": {d.year: round(v * 100, 1) for d, v in yearly.items()}, "eq": eq,
+            "trades": tr if tr is not None else pd.DataFrame()}
+
+
 def run(label, strategy, costs, dividend_tax=None):
     pf = Portfolio(cash=100_000)
     broker = SimBroker(pf, costs)
     rows = run_engine(pf, bars, instruments, fx, cfg.risk, broker, strategy, start=START,
                       use_halt=False, tradable=tradable, apply_splits=False,
-                      dividend_tax=dividend_tax)
+                      dividend_tax=dividend_tax, monthly_deposit=DEPOSIT)
     eq = pd.Series({pd.Timestamp(r["date"]): r["equity"] for r in rows})
-    tr = pd.DataFrame(broker.trades)
-    years = (eq.index[-1] - eq.index[0]).days / 365.25
-    yearly = pd.concat([pd.Series([100_000.0], index=[eq.index[0]]), eq.resample("YE").last()]).pct_change().dropna()
-    out = {"label": label, "end": eq.iloc[-1], "cagr": ((eq.iloc[-1] / 1e5) ** (1 / years) - 1) * 100,
-           "maxdd": float((eq / eq.cummax() - 1).min() * 100),
-           "fees": float(tr["fee"].sum()) if len(tr) else 0.0,
-           "divs": float(tr.loc[tr["side"] == "DIV", "pnl"].sum()) if len(tr) else 0.0,
-           "years": {d.year: round(v * 100, 1) for d, v in yearly.items()}, "eq": eq, "trades": tr}
+    dep = pd.Series({pd.Timestamp(r["date"]): r.get("deposit", 0.0) for r in rows})
+    out = summarise(label, eq, dep, pd.DataFrame(broker.trades))
     print(f"done {label}", flush=True)
     return out
 
@@ -90,22 +115,28 @@ mom = run("Momentum 15, hele potten", MomentumRotation(top_n=15, spend_all_cash=
 ew = run("Lik vekt (uten kostnader)", MonthlyBuyAndHold(), free)
 
 idx = provider.history({"OSEBX": "OSEBX.OL"}, closes_only=True).get("OSEBX")
-lines = []
+osebx = None
 if idx is not None:
     c = idx["close"]
     c = c[[d >= mom["eq"].index[0].date() for d in c.index]]
-    if len(c):
-        years = (pd.Timestamp(c.index[-1]) - pd.Timestamp(c.index[0])).days / 365.25
-        end = 100_000 * c.iloc[-1] / c.iloc[0]
-        lines.append(f"{'OSEBX (indeks, med utbytte)':28s}{end:14,.0f}{((end / 1e5) ** (1 / years) - 1) * 100:8.1f}"
-                     f"{float((c / c.cummax() - 1).min() * 100):10.1f}   index from {c.index[0]}")
+    if len(c) > 1:
+        c.index = pd.to_datetime(list(c.index))
+        units, eqs, deps, prev = 100_000 / c.iloc[0], [], [], None
+        for d, px in c.items():
+            a = DEPOSIT if (DEPOSIT and prev is not None and prev.month != d.month) else 0.0
+            units += a / px
+            eqs.append(units * px); deps.append(a); prev = d
+        osebx = summarise(f"OSEBX fra {c.index[0].date()}", pd.Series(eqs, index=c.index), pd.Series(deps, index=c.index))
 
 print()
-print(f"{'variant':28s}{'sluttverdi':>14s}{'år %':>8s}{'maks fall':>10s}{'kurtasje':>10s}{'utbytte':>10s}")
-for r in (mom, ew):
-    print(f"{r['label']:28s}{r['end']:14,.0f}{r['cagr']:8.1f}{r['maxdd']:10.1f}{r['fees']:10,.0f}{r['divs']:10,.0f}")
-for line in lines:
-    print(line)
+print(f"Månedlig innskudd: {DEPOSIT:,.0f} kr")
+print(f"{'variant':28s}{'sluttverdi':>14s}{'innbetalt':>12s}{'år %':>8s}{'irr %':>8s}{'maks fall':>10s}{'kurtasje':>10s}{'utbytte':>10s}")
+for r in [x for x in (mom, ew, osebx) if x]:
+    print(f"{r['label']:28s}{r['end']:14,.0f}{r['paid']:12,.0f}{r['cagr']:8.1f}{r['irr']:8.1f}{r['maxdd']:10.1f}{r['fees']:10,.0f}{r['divs']:10,.0f}")
+for r in (mom, ew, osebx):
+    if r:
+        hit = r["eq"][r["eq"] >= 1_000_000]
+        print(f"  {r['label']}: første dag over 1 mill.: {hit.index[0].date() if len(hit) else 'aldri'}")
 print()
 print("Per year, momentum:", mom["years"])
 print("Per year, equal wt:", ew["years"])
@@ -143,9 +174,9 @@ def taxed(r):
         scale *= (eq * scale - tax) / (eq * scale)
     end = r["end"]
     # Final year: tax on this year's realised gains, then on unrealised gains if sold today.
-    open_pos_gain = end - 100_000 - t[t["side"].isin(["SELL", "DIV"])]["pnl"].sum()
+    open_pos_gain = end - r["paid"] - t[t["side"].isin(["SELL", "DIV"])]["pnl"].sum()
     final_ordinary = end * scale - tax - max(open_pos_gain, 0) * scale * TAX
-    ask = end - max(end - 100_000, 0) * TAX
+    ask = end - max(end - r["paid"], 0) * TAX
     return {"ordinary_paid_yearly": paid, "ordinary_after_all": final_ordinary, "ask_after_withdraw": ask}
 
 

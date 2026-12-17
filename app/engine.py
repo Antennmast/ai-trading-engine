@@ -52,6 +52,7 @@ def run_engine(
     market=None,                        # index closes for market-regime rules: Series or {currency: Series}
     dividend_tax: Optional[dict] = None,   # currency -> share of dividends withheld (default none)
     apply_splits: bool = True,          # False when replaying history: Yahoo's past prices are already split-adjusted
+    monthly_deposit: float = 0.0,       # cash added on the first trading day of each new month (savings tests)
 ) -> list[dict]:
     """Process all bar dates after pf.last_date (or `start`). Returns equity rows."""
     strategy = strategy or TrendStrategy()
@@ -75,6 +76,8 @@ def run_engine(
         iso = day.isoformat()
         tradable = tradable_fn(day)
         today = {s: df.loc[day] for s, df in bars.items() if day in df.index}
+        deposit = monthly_deposit if (monthly_deposit and prev_day and prev_day.month != day.month) else 0.0
+        pf.cash += deposit
 
         # 0. corporate actions on this date, before anything trades -----------
         for sym, bar in today.items():
@@ -146,7 +149,7 @@ def run_engine(
         equity = pf.equity(fx)
         halted = use_halt and daily_loss_breached(pf.last_equity, equity, limits)
         equity_rows.append({
-            "date": iso, "equity": round(equity, 2), "cash": round(pf.cash, 2),
+            "date": iso, "equity": round(equity, 2), "cash": round(pf.cash, 2), "deposit": deposit,
             "positions_value": round(equity - pf.cash, 2),
             "n_positions": len(pf.positions), "halted": int(halted),
         })
