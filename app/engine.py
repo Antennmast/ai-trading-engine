@@ -149,10 +149,13 @@ def run_engine(
         equity = pf.equity(fx)
         halted = use_halt and daily_loss_breached(pf.last_equity, equity, limits)
         equity_rows.append({
-            "date": iso, "equity": round(equity, 2), "cash": round(pf.cash, 2), "deposit": deposit,
+            "date": iso, "equity": round(equity, 2), "cash": round(pf.cash, 2),
             "positions_value": round(equity - pf.cash, 2),
             "n_positions": len(pf.positions), "halted": int(halted),
         })
+        if monthly_deposit:
+            # Only savings tests get this column; the daily state files keep their fixed layout.
+            equity_rows[-1]["deposit"] = deposit
 
         # 4. signals for the next open ---------------------------------------
         queued = {o.symbol for o in pf.pending}

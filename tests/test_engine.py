@@ -591,3 +591,11 @@ def test_spend_all_cash_skips_shares_too_expensive_for_their_slice():
         start=bars["C0"].index[-3], use_halt=False)
     assert set(pf.positions) == set(cheap)
     assert pf.cash < 2_000                                    # BIG's slice went to the others (rest is rounding)
+
+
+def test_equity_rows_keep_fixed_columns():
+    """Daily state files are read back as CSV: the row layout must not change (bug 17.12.2026)."""
+    import inspect
+    from app import engine
+    src = inspect.getsource(engine.run_engine)
+    assert '"deposit": deposit,' not in src.split("equity_rows.append(")[1].split("})")[0]
