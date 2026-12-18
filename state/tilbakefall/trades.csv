@@ -49,3 +49,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-17,HEXA-B.ST,SELL,74,108.8955,SEK,0.9469,10,283.82,bounce: close above 5-day average
 2026-12-17,HM-B.ST,SELL,51,168.4158,SEK,0.9469,10,-416.74,time exit
 2026-12-17,FORTUM.HE,SELL,31,21.6092,EUR,10.6796,10,-292.08,time exit
+2026-12-18,AZN.ST,BUY,4,1856.4277,SEK,0.9464,10,0.0,dip in uptrend (RSI 1); sized by risk per trade
+2026-12-18,KNEBV.HE,BUY,15,59.0895,EUR,10.64887,10,0.0,dip in uptrend (RSI 2); sized by risk per trade
+2026-12-18,PUBLI,BUY,363,18.5092,NOK,1.0,10,0.0,dip in uptrend (RSI 2); sized by open-risk limit

@@ -36,3 +36,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-02,DNO,BUY,352,20.9905,NOK,1.0,10,0.0,top 20 momentum 12-1 (+76%)
 2026-12-03,BWLPG,DIV,25,12.7189,NOK,1.0,0.0,317.97,dividend
 2026-12-08,FRO,DIV,12,23.4304,NOK,1.0,0.0,281.16,dividend
+2026-12-18,HSHP,DIV,34,1.9962,NOK,1.0,0.0,67.87,dividend

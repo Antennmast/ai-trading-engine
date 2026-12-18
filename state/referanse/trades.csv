@@ -268,3 +268,5 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-10,IDEX,BUY,39.1221,12.9,NOK,1.0,0.0,0.0,benchmark equal weight
 2026-12-16,NORAM,DIV,10.7526,0.4571,NOK,1.0,0.0,4.92,dividend
 2026-12-16,NORAM,BUY,0.1148,42.7,NOK,1.0,0.0,0.0,dividend reinvested
+2026-12-18,HSHP,DIV,3.2114999999999996,1.9962,NOK,1.0,0.0,6.41,dividend
+2026-12-18,HSHP,BUY,0.0396,161.6,NOK,1.0,0.0,0.0,dividend reinvested

@@ -503,3 +503,21 @@
 - **IDEX** (IDEX BIOMETRICS) -0.10: Svært utstrakt 60-dagers rally, høy volatilitet og utlån/emisjonsrelaterte aksjer gir usikkerhet.
 - **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Over 50 % under 52-ukers høy og negativ 126-dagers avkastning, til tross for kortsiktig oppgang.
 - **APR** (APPEAR) -0.40: Stor langsiktig nedgang med 126-dagers avkastning på -43,8 % og kursen 52 % under toppen, så den kortsiktige oppgangen er svak grunn for kjøp.
+
+## 2026-12-18
+
+- **SNTIA** (SENTIA) +0.40: Står på 52-ukers høyde, har positivt kontraktsnyhet og jevn oppgang over flere perioder.
+- **ZAP** (ZAPTEC) +0.35: Jevn styrke på tvers av alle horisonter, og aksjen er på 52-ukers høyde med moderat volatilitet.
+- **ENDUR** (ENDÚR) +0.35: Står på 52-ukers høyde med sterk 60- og 126-dagers avkastning og lav volatilitet.
+- **MORLD** (MORELD) +0.30: Stabil oppgang over 126 dager og lav volatilitet, men aksjen er litt under 52-ukers høyde.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: På 52-ukers høyde med god trend over 60 og 126 dager og moderat volatilitet.
+- **GN.CO** (GN STORE NORD) +0.30: Står på 52-ukers høyde med jevn oppgang og moderat volatilitet.
+- **MEDI** (MEDISTIM) +0.25: Solid langsiktig avkastning, men kursen har vært flat de siste 5 dagene og ligger 5,5 % under toppen.
+- **NKR** (NEKKAR) +0.25: Sterk 60-dagers avkastning med moderat volatilitet, men litt svakere siste uke.
+- **DDRIL** (DOLPHIN DRILLING) +0.25: Sterk kortsiktig oppgang nær toppen, men volatiliteten er høy.
+- **HUNT** (HUNTER GROUP) +0.05: Svært sterk avkastning, men over 70 % på 20 dager og 6 % daglig volatilitet gir høy overstrekningsrisiko.
+- **IDEX** (IDEX BIOMETRICS) +0.00: Svært høy volatilitet og kraftig rally etter emisjon med utlånte aksjer, som gir uklar risiko.
+- **DFENS** (FJORD DEFENCE GR) +0.00: Kortsiktig oppgang, men 16,5 % under toppen og svak 126-dagers trend.
+- **BORR** (BORR DRILLING) +0.00: Kraftig oppgang på 20 dager, men 22 % under toppen og svak langsiktig trend.
+- **APR** (APPEAR) -0.35: Halvparten under 52-ukershøyden og kraftig negativ 126-dagers avkastning.
+- **XPLRA** (XPLORA TECHNOLOGIE) -0.40 (sprik 0.40 mellom 3 svar): Over 50 % under 52-ukershøyden og negativ 126-dagers avkastning, til tross for kortsiktig oppgang.
