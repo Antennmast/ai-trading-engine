@@ -485,3 +485,21 @@
 - **BORR** (BORR DRILLING) -0.10: Aksjen er 23 % under 52-ukers høy og har svak langsiktig utvikling, til tross for den nylige oppgangen.
 - **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Aksjen har falt 31 % over 126 dager og ligger over 50 % under toppen, så trenden er svak selv etter den korte oppgangen.
 - **APR** (APPEAR) -0.40: Aksjen har falt 44 % over 126 dager og ligger over 50 % under toppen, så den korte oppgangen virker svak.
+
+## 2026-12-17
+
+- **SNTIA** (SENTIA) +0.40: Stabil oppgang over flere perioder, nær toppen og nye fase 2-kontrakter støtter videre hold.
+- **ENDUR** (ENDÚR) +0.35: Lav volatilitet, nær toppen og god trend over 60 og 126 dager.
+- **MEDI** (MEDISTIM) +0.30: Sterk trend over 60 og 126 dager, men aksjen har falt 2 % den siste uken og ligger 5,5 % under 52-ukershøyden uten nyheter.
+- **MORLD** (MORELD) +0.30: Sterk 126-dagers avkastning og ny kontrakt med Shell, men nylig fall på 4,7 % i uken.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Nær toppen med jevn oppgang over flere perioder og moderat volatilitet.
+- **GN.CO** (GN STORE NORD) +0.30: Nær toppen med god 126-dagers trend og moderat volatilitet.
+- **ZAP** (ZAPTEC) +0.25: Nær 52-ukers høy med positiv 126-dagers trend, men svakere 60-dagers avkastning.
+- **NKR** (NEKKAR) +0.20: Sterk 60-dagers trend, men kursen har falt 4,8 % den siste uken og uten nyheter som bekrefter bevegelsen.
+- **DFENS** (FJORD DEFENCE GR) +0.15: God momentum de siste ukene, men aksjen ligger nesten 16 % under 52-ukershøyden og 126-dagers avkastningen er svak.
+- **DDRIL** (DOLPHIN DRILLING) +0.10: Kraftig kortsiktig oppgang, men 126-dagers avkastningen er svakere og volatiliteten høy.
+- **BORR** (BORR DRILLING) +0.05: Sterk måned, men 19 % under 52-ukers høy og svak langsiktig trend.
+- **HUNT** (HUNTER GROUP) +0.00: Ekstrem oppgang og høy volatilitet (6,8 %) gir risiko for kraftig tilbakegang.
+- **IDEX** (IDEX BIOMETRICS) -0.10: Svært utstrakt 60-dagers rally, høy volatilitet og utlån/emisjonsrelaterte aksjer gir usikkerhet.
+- **XPLRA** (XPLORA TECHNOLOGIE) -0.40: Over 50 % under 52-ukers høy og negativ 126-dagers avkastning, til tross for kortsiktig oppgang.
+- **APR** (APPEAR) -0.40: Stor langsiktig nedgang med 126-dagers avkastning på -43,8 % og kursen 52 % under toppen, så den kortsiktige oppgangen er svak grunn for kjøp.

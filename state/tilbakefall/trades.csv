@@ -46,3 +46,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-15,NSIS-B.CO,SELL,5,451.674,DKK,1.4529,10,89.2,bounce: close above 5-day average
 2026-12-16,ASSA-B.ST,BUY,29,389.5947,SEK,0.9519,10,0.0,dip in uptrend (RSI 1); sized by risk per trade
 2026-12-16,SHB-A.ST,BUY,76,154.2771,SEK,0.9519,10,0.0,dip in uptrend (RSI 2); sized by risk per trade
+2026-12-17,HEXA-B.ST,SELL,74,108.8955,SEK,0.9469,10,283.82,bounce: close above 5-day average
+2026-12-17,HM-B.ST,SELL,51,168.4158,SEK,0.9469,10,-416.74,time exit
+2026-12-17,FORTUM.HE,SELL,31,21.6092,EUR,10.6796,10,-292.08,time exit
