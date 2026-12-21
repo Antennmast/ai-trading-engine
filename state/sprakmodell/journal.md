@@ -521,3 +521,21 @@
 - **BORR** (BORR DRILLING) +0.00: Kraftig oppgang på 20 dager, men 22 % under toppen og svak langsiktig trend.
 - **APR** (APPEAR) -0.35: Halvparten under 52-ukershøyden og kraftig negativ 126-dagers avkastning.
 - **XPLRA** (XPLORA TECHNOLOGIE) -0.40 (sprik 0.40 mellom 3 svar): Over 50 % under 52-ukershøyden og negativ 126-dagers avkastning, til tross for kortsiktig oppgang.
+
+## 2026-12-21
+
+- **MORLD** (MORELD) +0.40: Sterk trend over 60 og 126 dager, og aksjen ligger nær 52-ukershøyden uten negative nyheter.
+- **SNTIA** (SENTIA) +0.40: Ny fase 2-kontrakt for badeanlegg i Falkenberg støtter oppgangen, og aksjen handler på 52-ukers høy.
+- **ZAP** (ZAPTEC) +0.35: Står på 52-ukershøyden med positiv momentum over 5, 20 og 126 dager og moderat volatilitet.
+- **NKR** (NEKKAR) +0.30: Kraftig oppgang på 59 % over 60 dager med moderat volatilitet, men aksjen har litt svekket seg siste uke.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Står på 52-ukershøyden med jevn oppgang over flere perioder og moderat volatilitet.
+- **ENDUR** (ENDÚR) +0.30: Stabil oppgang på 47 % over 60 dager, nær toppen og med lav volatilitet.
+- **CMBTO** (CMB.TECH) +0.30: Handler på 52-ukers høy med sterk 126-dagers avkastning på 51 % og moderat volatilitet.
+- **GN.CO** (GN STORE NORD) +0.30: Handler på 52-ukers høy med jevn oppgang på 62 % over 126 dager og moderat volatilitet.
+- **MEDI** (MEDISTIM) +0.25: Solid 60- og 126-dagers avkastning, men aksjen har falt 5 % fra toppen og er svak siste 5 dager.
+- **DDRIL** (DOLPHIN DRILLING) +0.10: Stor kursoppgang på 55 % siste 20 dager gjør inngang mindre attraktiv etter et kraftig løp.
+- **HUNT** (HUNTER GROUP) +0.10: Svært sterk langsiktig trend, men 18 % på 5 dager og høy volatilitet gjør inngang risikabel.
+- **IDEX** (IDEX BIOMETRICS) +0.00: Svært høy volatilitet (7 % daglig) og sterk oppgang etter emisjon, og utlånsmeldingen gir ingen klar retning.
+- **DFENS** (FJORD DEFENCE GR) +0.00: Kortsiktig oppgang er sterk, men aksjen er 11 % under toppen og 126-dagers avkastningen er svak.
+- **BORR** (BORR DRILLING) +0.00: Aksjen er 19 % under 52-ukers høy og 126-dagers utviklingen er svak, selv om den har steget siste måned.
+- **APR** (APPEAR) -0.40: Kursen er 50 % under 52-ukershøyden og har falt 42 % over 126 dager, så den kortsiktige oppgangen ser ut som en korreksjon i nedtrend.
