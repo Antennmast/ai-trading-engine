@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 14:35",
- "last_date": "2026-12-21",
+ "updated_utc": "2026-12-22 22:10",
+ "last_date": "2026-12-22",
  "starting_cash": 100000.0,
  "base_currency": "NOK",
  "models": [
@@ -13,10 +13,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 103037.47,
+   "last_date": "2026-12-22",
+   "equity": 103838.34,
    "cash": 452.89,
-   "return_pct": 3.037,
+   "return_pct": 3.838,
    "max_drawdown_pct": -4.283,
    "fills": 240,
    "closed_trades": 0,
@@ -37,325 +37,325 @@
      "symbol": "ABG",
      "qty": 66.77,
      "avg": 7.15,
-     "last": 6.86,
+     "last": 6.88,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -4.06
+     "pnl_pct": -3.78
     },
     {
      "symbol": "ACR",
      "qty": 109.9,
      "avg": 4.16,
-     "last": 4.3,
+     "last": 4.38,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.49
+     "pnl_pct": 5.29
     },
     {
      "symbol": "ADDT-B.ST",
      "qty": 1.52,
      "avg": 327.6,
-     "last": 340.2,
+     "last": 350.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 3.85
+     "pnl_pct": 6.96
     },
     {
      "symbol": "AFG",
      "qty": 2.4,
      "avg": 199.07,
-     "last": 224.0,
+     "last": 225.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 12.53
+     "pnl_pct": 13.03
     },
     {
      "symbol": "AKAST",
      "qty": 52.74,
      "avg": 11.54,
-     "last": 10.4,
+     "last": 10.74,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -9.86
+     "pnl_pct": -6.91
     },
     {
      "symbol": "AKER",
      "qty": 0.43,
      "avg": 1098.0,
-     "last": 1012.0,
+     "last": 1014.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -7.83
+     "pnl_pct": -7.65
     },
     {
      "symbol": "AKRBP",
      "qty": 1.51,
      "avg": 317.1,
-     "last": 309.0,
+     "last": 313.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.55
+     "pnl_pct": -1.07
     },
     {
      "symbol": "AKSO",
      "qty": 12.91,
      "avg": 36.96,
-     "last": 37.26,
+     "last": 37.56,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 0.81
+     "pnl_pct": 1.62
     },
     {
      "symbol": "ALFA.ST",
      "qty": 0.93,
      "avg": 540.8,
-     "last": 536.8,
+     "last": 539.8,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -0.74
+     "pnl_pct": -0.18
     },
     {
      "symbol": "AMBU-B.CO",
      "qty": 3.91,
      "avg": 86.4,
-     "last": 91.2,
+     "last": 91.6,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 5.55
+     "pnl_pct": 6.01
     },
     {
      "symbol": "APR",
      "qty": 12.4,
      "avg": 33.0,
-     "last": 41.8,
+     "last": 41.6,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 26.67
+     "pnl_pct": 26.06
     },
     {
      "symbol": "ARCH",
      "qty": 27.54,
      "avg": 17.02,
-     "last": 17.02,
+     "last": 17.24,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.0
+     "pnl_pct": 1.29
     },
     {
      "symbol": "ARR",
      "qty": 95.72,
      "avg": 5.02,
-     "last": 5.8,
+     "last": 5.86,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.54
+     "pnl_pct": 16.73
     },
     {
      "symbol": "ASSA-B.ST",
      "qty": 1.28,
      "avg": 389.0,
-     "last": 393.3,
+     "last": 395.7,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 1.11
+     "pnl_pct": 1.72
     },
     {
      "symbol": "ATCO-A.ST",
      "qty": 2.61,
      "avg": 193.0,
-     "last": 194.55,
+     "last": 192.3,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 0.8
+     "pnl_pct": -0.36
     },
     {
      "symbol": "ATEA",
      "qty": 2.87,
      "avg": 169.72,
-     "last": 186.0,
+     "last": 188.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.59
+     "pnl_pct": 10.77
     },
     {
      "symbol": "AUSS",
      "qty": 5.26,
      "avg": 90.4,
-     "last": 88.1,
+     "last": 89.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.54
+     "pnl_pct": -1.11
     },
     {
      "symbol": "AUTO",
      "qty": 30.41,
      "avg": 15.7,
-     "last": 17.85,
+     "last": 17.79,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 13.69
+     "pnl_pct": 13.31
     },
     {
      "symbol": "AZN.ST",
      "qty": 0.27,
      "avg": 1836.5,
-     "last": 1831.5,
+     "last": 1835.0,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -0.27
+     "pnl_pct": -0.08
     },
     {
      "symbol": "B2I",
      "qty": 19.3,
      "avg": 24.75,
-     "last": 23.5,
+     "last": 23.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -5.05
+     "pnl_pct": -3.84
     },
     {
      "symbol": "BAKKA",
      "qty": 1.08,
      "avg": 442.6,
-     "last": 400.0,
+     "last": 408.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -9.62
+     "pnl_pct": -7.73
     },
     {
      "symbol": "BAVA.CO",
      "qty": 1.39,
      "avg": 241.2,
-     "last": 263.4,
+     "last": 265.2,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 9.2
+     "pnl_pct": 9.95
     },
     {
      "symbol": "BEWI",
      "qty": 26.23,
      "avg": 19.25,
-     "last": 17.7,
+     "last": 17.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -8.07
+     "pnl_pct": -10.66
     },
     {
      "symbol": "BNOR",
      "qty": 0.89,
      "avg": 535.0,
-     "last": 507.0,
+     "last": 512.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -5.23
+     "pnl_pct": -4.3
     },
     {
      "symbol": "BOL.ST",
      "qty": 0.96,
      "avg": 527.4,
-     "last": 444.6,
+     "last": 443.3,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -15.7
+     "pnl_pct": -15.95
     },
     {
      "symbol": "BONHR",
      "qty": 1.73,
      "avg": 277.0,
-     "last": 289.0,
+     "last": 292.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.33
+     "pnl_pct": 5.6
     },
     {
      "symbol": "BORR",
      "qty": 15.75,
      "avg": 30.2,
-     "last": 48.44,
+     "last": 50.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 60.4
+     "pnl_pct": 65.56
     },
     {
      "symbol": "BOUV",
      "qty": 9.4,
      "avg": 50.8,
-     "last": 54.1,
+     "last": 55.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.5
+     "pnl_pct": 9.25
     },
     {
      "symbol": "BRG",
      "qty": 3.01,
      "avg": 157.6,
-     "last": 160.0,
+     "last": 162.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 1.52
+     "pnl_pct": 3.05
     },
     {
      "symbol": "BWE",
      "qty": 10.5,
      "avg": 46.05,
-     "last": 50.9,
+     "last": 52.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 10.53
+     "pnl_pct": 14.44
     },
     {
      "symbol": "BWLPG",
      "qty": 2.46,
      "avg": 207.23,
-     "last": 230.0,
+     "last": 229.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 10.99
+     "pnl_pct": 10.89
     },
     {
      "symbol": "BWO",
      "qty": 12.37,
      "avg": 38.74,
-     "last": 43.85,
+     "last": 46.3,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 13.2
+     "pnl_pct": 19.53
     },
     {
      "symbol": "CARL-B.CO",
      "qty": 0.33,
      "avg": 1018.5,
-     "last": 1013.0,
+     "last": 1021.5,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -0.54
+     "pnl_pct": 0.29
     },
     {
      "symbol": "CLOUD",
      "qty": 36.8,
      "avg": 12.7,
-     "last": 13.64,
+     "last": 13.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 7.4
+     "pnl_pct": 6.3
     },
     {
      "symbol": "CMBTO",
      "qty": 3.11,
      "avg": 158.71,
-     "last": 198.6,
+     "last": 201.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 25.14
+     "pnl_pct": 26.65
     },
     {
      "symbol": "COLO-B.CO",
      "qty": 0.69,
      "avg": 490.0,
-     "last": 470.1,
+     "last": 472.5,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -4.06
+     "pnl_pct": -3.57
     },
     {
      "symbol": "COSH",
@@ -370,100 +370,100 @@
      "symbol": "CRNA",
      "qty": 48.84,
      "avg": 9.4,
-     "last": 9.08,
+     "last": 9.27,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.4
+     "pnl_pct": -1.38
     },
     {
      "symbol": "DANSKE.CO",
      "qty": 0.91,
      "avg": 372.0,
-     "last": 356.0,
+     "last": 361.8,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -4.3
+     "pnl_pct": -2.74
     },
     {
      "symbol": "DDRIL",
      "qty": 215.8,
      "avg": 2.2,
-     "last": 3.07,
+     "last": 2.95,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 39.55
+     "pnl_pct": 34.09
     },
     {
      "symbol": "DELIA",
      "qty": 26.41,
      "avg": 18.2,
-     "last": 14.76,
+     "last": 14.3,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -18.9
+     "pnl_pct": -21.43
     },
     {
      "symbol": "DEMANT.CO",
      "qty": 0.91,
      "avg": 369.2,
-     "last": 404.2,
+     "last": 412.6,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 9.48
+     "pnl_pct": 11.76
     },
     {
      "symbol": "DFENS",
      "qty": 36.8,
      "avg": 12.9,
-     "last": 18.05,
+     "last": 17.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 39.92
+     "pnl_pct": 35.66
     },
     {
      "symbol": "DNB",
      "qty": 1.46,
      "avg": 326.1,
-     "last": 312.6,
+     "last": 316.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -4.14
+     "pnl_pct": -3.04
     },
     {
      "symbol": "DNO",
      "qty": 23.76,
      "avg": 20.34,
-     "last": 21.4,
+     "last": 21.48,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 5.21
+     "pnl_pct": 5.6
     },
     {
      "symbol": "DOFG",
      "qty": 3.84,
      "avg": 128.86,
-     "last": 148.1,
+     "last": 150.6,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 14.93
+     "pnl_pct": 16.87
     },
     {
      "symbol": "DSV.CO",
      "qty": 0.23,
      "avg": 1438.5,
-     "last": 1400.0,
+     "last": 1410.5,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -2.68
+     "pnl_pct": -1.95
     },
     {
      "symbol": "ELISA.HE",
      "qty": 1.32,
      "avg": 33.64,
-     "last": 35.34,
+     "last": 36.12,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 5.05
+     "pnl_pct": 7.37
     },
     {
      "symbol": "ELK",
@@ -478,190 +478,190 @@
      "symbol": "ELO",
      "qty": 13.35,
      "avg": 36.2,
-     "last": 38.1,
+     "last": 38.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 5.25
+     "pnl_pct": 7.46
     },
     {
      "symbol": "ELUX-B.ST",
      "qty": 15.38,
      "avg": 32.28,
-     "last": 27.61,
+     "last": 27.75,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -14.47
+     "pnl_pct": -14.03
     },
     {
      "symbol": "ENDUR",
      "qty": 3.67,
      "avg": 129.2,
-     "last": 161.4,
+     "last": 160.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 24.92
+     "pnl_pct": 24.15
     },
     {
      "symbol": "ENH",
      "qty": 73.66,
      "avg": 6.78,
-     "last": 6.51,
+     "last": 6.6,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.95
+     "pnl_pct": -2.63
     },
     {
      "symbol": "ENTRA",
      "qty": 4.67,
      "avg": 100.2,
-     "last": 104.4,
+     "last": 105.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.19
+     "pnl_pct": 5.19
     },
     {
      "symbol": "ENVIP",
      "qty": 11.21,
      "avg": 39.65,
-     "last": 29.35,
+     "last": 29.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -25.98
+     "pnl_pct": -26.36
     },
     {
      "symbol": "EPI-A.ST",
      "qty": 2.01,
      "avg": 251.7,
-     "last": 234.3,
+     "last": 235.7,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -6.91
+     "pnl_pct": -6.36
     },
     {
      "symbol": "EPR",
      "qty": 5.71,
      "avg": 83.0,
-     "last": 83.1,
+     "last": 83.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 0.12
+     "pnl_pct": 0.84
     },
     {
      "symbol": "EQNR",
      "qty": 1.25,
      "avg": 385.57,
-     "last": 381.2,
+     "last": 387.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -1.13
+     "pnl_pct": 0.58
     },
     {
      "symbol": "EQT.ST",
      "qty": 1.61,
      "avg": 313.16,
-     "last": 298.4,
+     "last": 296.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -4.71
+     "pnl_pct": -5.35
     },
     {
      "symbol": "ERIC-B.ST",
      "qty": 4.81,
      "avg": 104.75,
-     "last": 110.45,
+     "last": 109.65,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 5.44
+     "pnl_pct": 4.68
     },
     {
      "symbol": "ESSITY-B.ST",
      "qty": 1.7,
      "avg": 290.1,
-     "last": 289.1,
+     "last": 290.7,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -0.34
+     "pnl_pct": 0.21
     },
     {
      "symbol": "EVO.ST",
      "qty": 0.58,
      "avg": 852.4,
-     "last": 902.8,
+     "last": 903.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 5.91
+     "pnl_pct": 5.98
     },
     {
      "symbol": "FLS.CO",
      "qty": 0.59,
      "avg": 593.0,
-     "last": 481.8,
+     "last": 483.0,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -18.75
+     "pnl_pct": -18.55
     },
     {
      "symbol": "FORTUM.HE",
      "qty": 1.92,
      "avg": 23.43,
-     "last": 22.6,
+     "last": 22.54,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -3.54
+     "pnl_pct": -3.8
     },
     {
      "symbol": "FRO",
      "qty": 1.19,
      "avg": 421.97,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.29
+     "pnl_pct": 16.95
     },
     {
      "symbol": "GETI-B.ST",
      "qty": 1.83,
      "avg": 271.2,
-     "last": 293.4,
+     "last": 293.6,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 8.19
+     "pnl_pct": 8.26
     },
     {
      "symbol": "GJF",
      "qty": 1.72,
      "avg": 276.0,
-     "last": 286.2,
+     "last": 291.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.7
+     "pnl_pct": 5.51
     },
     {
      "symbol": "GMAB.CO",
      "qty": 0.09,
      "avg": 3600.0,
-     "last": 3696.0,
+     "last": 3693.0,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 2.67
+     "pnl_pct": 2.58
     },
     {
      "symbol": "GN.CO",
      "qty": 2.8,
      "avg": 119.55,
-     "last": 141.0,
+     "last": 142.9,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 17.94
+     "pnl_pct": 19.53
     },
     {
      "symbol": "GOD",
      "qty": 31.86,
      "avg": 14.9,
-     "last": 17.4,
+     "last": 17.75,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.78
+     "pnl_pct": 19.13
     },
     {
      "symbol": "HAFNI",
@@ -676,91 +676,91 @@
      "symbol": "HAUTO",
      "qty": 2.88,
      "avg": 171.65,
-     "last": 165.4,
+     "last": 166.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.64
+     "pnl_pct": -2.88
     },
     {
      "symbol": "HEX",
      "qty": 36.98,
      "avg": 12.9,
-     "last": 12.77,
+     "last": 12.58,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -1.01
+     "pnl_pct": -2.48
     },
     {
      "symbol": "HEXA-B.ST",
      "qty": 4.63,
      "avg": 107.45,
-     "last": 107.75,
+     "last": 107.1,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 0.28
+     "pnl_pct": -0.33
     },
     {
      "symbol": "HM-B.ST",
      "qty": 2.77,
      "avg": 178.15,
-     "last": 170.5,
+     "last": 172.65,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -4.29
+     "pnl_pct": -3.09
     },
     {
      "symbol": "HSHP",
      "qty": 3.25,
      "avg": 152.63,
-     "last": 165.0,
+     "last": 166.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 8.11
+     "pnl_pct": 9.29
     },
     {
      "symbol": "HUH1V.HE",
      "qty": 1.69,
      "avg": 26.6,
-     "last": 26.14,
+     "last": 26.5,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -1.73
+     "pnl_pct": -0.38
     },
     {
      "symbol": "HUNT",
      "qty": 30.67,
      "avg": 15.5,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 76.77
+     "pnl_pct": 89.68
     },
     {
      "symbol": "IDEX",
      "qty": 39.12,
      "avg": 12.9,
-     "last": 13.7,
+     "last": 12.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.2
+     "pnl_pct": -0.78
     },
     {
      "symbol": "INDU-C.ST",
      "qty": 0.92,
      "avg": 545.2,
-     "last": 534.8,
+     "last": 540.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -1.91
+     "pnl_pct": -0.88
     },
     {
      "symbol": "INVE-B.ST",
      "qty": 1.15,
      "avg": 433.2,
-     "last": 418.05,
+     "last": 420.8,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -3.5
+     "pnl_pct": -2.86
     },
     {
      "symbol": "ISS.CO",
@@ -775,226 +775,226 @@
      "symbol": "JYSK.CO",
      "qty": 0.29,
      "avg": 1155.0,
-     "last": 1066.0,
+     "last": 1080.0,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -7.71
+     "pnl_pct": -6.49
     },
     {
      "symbol": "KCC",
      "qty": 4.58,
      "avg": 103.6,
-     "last": 108.6,
+     "last": 111.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.83
+     "pnl_pct": 7.53
     },
     {
      "symbol": "KCR.HE",
      "qty": 1.52,
      "avg": 29.56,
-     "last": 30.4,
+     "last": 30.76,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 2.84
+     "pnl_pct": 4.06
     },
     {
      "symbol": "KEMIRA.HE",
      "qty": 2.87,
      "avg": 15.59,
-     "last": 15.72,
+     "last": 15.81,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 0.83
+     "pnl_pct": 1.41
     },
     {
      "symbol": "KESKOB.HE",
      "qty": 1.75,
      "avg": 25.62,
-     "last": 25.64,
+     "last": 25.98,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 0.08
+     "pnl_pct": 1.41
     },
     {
      "symbol": "KID",
      "qty": 3.25,
      "avg": 150.19,
-     "last": 151.2,
+     "last": 152.6,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 0.68
+     "pnl_pct": 1.61
     },
     {
      "symbol": "KINV-B.ST",
      "qty": 6.89,
      "avg": 71.84,
-     "last": 77.22,
+     "last": 77.62,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 7.49
+     "pnl_pct": 8.05
     },
     {
      "symbol": "KIT",
      "qty": 5.18,
      "avg": 92.4,
-     "last": 94.0,
+     "last": 93.25,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 1.73
+     "pnl_pct": 0.92
     },
     {
      "symbol": "KNEBV.HE",
      "qty": 0.78,
      "avg": 57.64,
-     "last": 59.58,
+     "last": 60.44,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 3.37
+     "pnl_pct": 4.86
     },
     {
      "symbol": "KOA",
      "qty": 231.59,
      "avg": 2.03,
-     "last": 2.1,
+     "last": 2.13,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.7
+     "pnl_pct": 5.19
     },
     {
      "symbol": "KOG",
      "qty": 1.34,
      "avg": 358.0,
-     "last": 395.3,
+     "last": 396.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 10.42
+     "pnl_pct": 10.87
     },
     {
      "symbol": "LIFCO-B.ST",
      "qty": 1.73,
      "avg": 287.2,
-     "last": 309.8,
+     "last": 311.0,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 7.87
+     "pnl_pct": 8.29
     },
     {
      "symbol": "LINK",
      "qty": 18.57,
      "avg": 25.5,
-     "last": 22.8,
+     "last": 22.96,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -10.59
+     "pnl_pct": -9.96
     },
     {
      "symbol": "LSG",
      "qty": 10.55,
      "avg": 44.44,
-     "last": 42.94,
+     "last": 43.66,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.38
+     "pnl_pct": -1.76
     },
     {
      "symbol": "MAERSK-B.CO",
      "qty": 0.02,
      "avg": 19345.0,
-     "last": 21550.0,
+     "last": 21620.0,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 11.4
+     "pnl_pct": 11.76
     },
     {
      "symbol": "MANTA.HE",
      "qty": 7.69,
      "avg": 5.89,
-     "last": 5.76,
+     "last": 5.8,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -2.04
+     "pnl_pct": -1.36
     },
     {
      "symbol": "MEDI",
      "qty": 1.51,
      "avg": 316.0,
-     "last": 343.0,
+     "last": 345.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 8.54
+     "pnl_pct": 9.18
     },
     {
      "symbol": "METSO.HE",
      "qty": 2.6,
      "avg": 17.44,
-     "last": 15.33,
+     "last": 15.28,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -12.1
+     "pnl_pct": -12.39
     },
     {
      "symbol": "MGN",
      "qty": 23.16,
      "avg": 20.65,
-     "last": 20.75,
+     "last": 21.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 0.48
+     "pnl_pct": 1.69
     },
     {
      "symbol": "MING",
      "qty": 2.13,
      "avg": 222.5,
-     "last": 217.3,
+     "last": 219.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.34
+     "pnl_pct": -1.35
     },
     {
      "symbol": "MORG",
      "qty": 4.2,
      "avg": 112.9,
-     "last": 110.28,
+     "last": 113.1,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.32
+     "pnl_pct": 0.18
     },
     {
      "symbol": "MORLD",
      "qty": 17.92,
      "avg": 26.85,
-     "last": 30.7,
+     "last": 30.85,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 14.34
+     "pnl_pct": 14.9
     },
     {
      "symbol": "MOWI",
      "qty": 2.13,
      "avg": 225.98,
-     "last": 217.8,
+     "last": 221.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.62
+     "pnl_pct": -1.85
     },
     {
      "symbol": "MPCC",
      "qty": 19.8,
      "avg": 24.51,
-     "last": 22.4,
+     "last": 22.74,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -8.61
+     "pnl_pct": -7.22
     },
     {
      "symbol": "MULTI",
      "qty": 3.57,
      "avg": 134.0,
-     "last": 136.4,
+     "last": 135.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 1.79
+     "pnl_pct": 1.04
     },
     {
      "symbol": "NAPA",
@@ -1009,163 +1009,163 @@
      "symbol": "NAS",
      "qty": 34.74,
      "avg": 13.62,
-     "last": 14.15,
+     "last": 14.26,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.93
+     "pnl_pct": 4.66
     },
     {
      "symbol": "NDA-FI.HE",
      "qty": 2.64,
      "avg": 17.07,
-     "last": 15.76,
+     "last": 15.85,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -7.67
+     "pnl_pct": -7.15
     },
     {
      "symbol": "NEL",
      "qty": 235.62,
      "avg": 2.04,
-     "last": 1.77,
+     "last": 1.74,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -13.24
+     "pnl_pct": -14.9
     },
     {
      "symbol": "NESTE.HE",
      "qty": 1.66,
      "avg": 27.07,
-     "last": 21.93,
+     "last": 22.12,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -18.99
+     "pnl_pct": -18.29
     },
     {
      "symbol": "NHY",
      "qty": 6.84,
      "avg": 70.26,
-     "last": 66.2,
+     "last": 66.56,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -5.78
+     "pnl_pct": -5.27
     },
     {
      "symbol": "NIBE-B.ST",
      "qty": 11.07,
      "avg": 43.65,
-     "last": 42.05,
+     "last": 41.68,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -3.67
+     "pnl_pct": -4.51
     },
     {
      "symbol": "NKR",
      "qty": 24.99,
      "avg": 19.0,
-     "last": 22.6,
+     "last": 23.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 18.95
+     "pnl_pct": 22.11
     },
     {
      "symbol": "NKT.CO",
      "qty": 0.39,
      "avg": 885.0,
-     "last": 769.0,
+     "last": 773.0,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -13.11
+     "pnl_pct": -12.66
     },
     {
      "symbol": "NOD",
      "qty": 2.61,
      "avg": 184.2,
-     "last": 192.9,
+     "last": 190.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.72
+     "pnl_pct": 3.42
     },
     {
      "symbol": "NOKIA.HE",
      "qty": 6.03,
      "avg": 7.63,
-     "last": 7.79,
+     "last": 7.61,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 2.12
+     "pnl_pct": -0.21
     },
     {
      "symbol": "NONG",
      "qty": 2.58,
      "avg": 184.0,
-     "last": 183.8,
+     "last": 184.96,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.11
+     "pnl_pct": 0.52
     },
     {
      "symbol": "NORAM",
      "qty": 10.87,
      "avg": 44.56,
-     "last": 43.55,
+     "last": 44.3,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.28
+     "pnl_pct": -0.59
     },
     {
      "symbol": "NORBT",
      "qty": 2.85,
      "avg": 171.4,
-     "last": 186.9,
+     "last": 187.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.05
+     "pnl_pct": 9.1
     },
     {
      "symbol": "NORCO",
      "qty": 13.24,
      "avg": 36.25,
-     "last": 38.05,
+     "last": 38.3,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.97
+     "pnl_pct": 5.66
     },
     {
      "symbol": "NOVO-B.CO",
      "qty": 1.24,
      "avg": 271.5,
-     "last": 269.6,
+     "last": 273.45,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -0.7
+     "pnl_pct": 0.72
     },
     {
      "symbol": "NRC",
      "qty": 52.29,
      "avg": 9.1,
-     "last": 9.82,
+     "last": 9.88,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 7.91
+     "pnl_pct": 8.57
     },
     {
      "symbol": "NSIS-B.CO",
      "qty": 0.76,
      "avg": 440.2,
-     "last": 467.8,
+     "last": 473.2,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 6.27
+     "pnl_pct": 7.5
     },
     {
      "symbol": "NSKOG",
      "qty": 13.15,
      "avg": 36.4,
-     "last": 41.9,
+     "last": 41.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.11
+     "pnl_pct": 14.56
     },
     {
      "symbol": "NTI",
@@ -1174,25 +1174,25 @@
      "last": 1.17,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 2.98
+     "pnl_pct": 2.63
     },
     {
      "symbol": "ODF",
      "qty": 4.04,
      "avg": 118.0,
-     "last": 131.2,
+     "last": 131.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 11.19
+     "pnl_pct": 11.02
     },
     {
      "symbol": "ODFB",
      "qty": 4.06,
      "avg": 118.6,
-     "last": 130.6,
+     "last": 129.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 10.12
+     "pnl_pct": 8.77
     },
     {
      "symbol": "ODL",
@@ -1207,37 +1207,37 @@
      "symbol": "OET",
      "qty": 0.67,
      "avg": 777.99,
-     "last": 836.0,
+     "last": 856.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 7.46
+     "pnl_pct": 10.03
     },
     {
      "symbol": "OKEA",
      "qty": 10.95,
      "avg": 45.6,
-     "last": 48.35,
+     "last": 49.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.03
+     "pnl_pct": 7.9
     },
     {
      "symbol": "ONCIN",
      "qty": 7.19,
      "avg": 63.8,
-     "last": 99.4,
+     "last": 99.6,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 55.8
+     "pnl_pct": 56.11
     },
     {
      "symbol": "ORK",
      "qty": 4.45,
      "avg": 106.0,
-     "last": 108.9,
+     "last": 109.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 2.74
+     "pnl_pct": 3.58
     },
     {
      "symbol": "ORNBV.HE",
@@ -1252,658 +1252,658 @@
      "symbol": "ORSTED.CO",
      "qty": 2.32,
      "avg": 145.75,
-     "last": 153.8,
+     "last": 155.15,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 5.52
+     "pnl_pct": 6.45
     },
     {
      "symbol": "OTEC",
      "qty": 27.29,
      "avg": 17.46,
-     "last": 17.72,
+     "last": 17.92,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 1.49
+     "pnl_pct": 2.63
     },
     {
      "symbol": "OTL",
      "qty": 7.94,
      "avg": 60.0,
-     "last": 61.6,
+     "last": 63.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 2.67
+     "pnl_pct": 5.0
     },
     {
      "symbol": "OUT1V.HE",
      "qty": 11.93,
      "avg": 3.76,
-     "last": 3.36,
+     "last": 3.4,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -10.64
+     "pnl_pct": -9.53
     },
     {
      "symbol": "PARB",
      "qty": 9.5,
      "avg": 50.4,
-     "last": 48.6,
+     "last": 49.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.57
+     "pnl_pct": -1.39
     },
     {
      "symbol": "PEN",
      "qty": 16.32,
      "avg": 29.59,
-     "last": 29.15,
+     "last": 29.55,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -1.48
+     "pnl_pct": -0.13
     },
     {
      "symbol": "PEXIP",
      "qty": 6.86,
      "avg": 69.7,
-     "last": 81.3,
+     "last": 82.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.64
+     "pnl_pct": 18.22
     },
     {
      "symbol": "PHO",
      "qty": 11.36,
      "avg": 42.0,
-     "last": 45.0,
+     "last": 45.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 7.14
+     "pnl_pct": 9.29
     },
     {
      "symbol": "PLSV",
      "qty": 9.91,
      "avg": 49.89,
-     "last": 51.8,
+     "last": 52.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.83
+     "pnl_pct": 5.04
     },
     {
      "symbol": "PLT",
      "qty": 42.24,
      "avg": 11.2,
-     "last": 14.28,
+     "last": 13.88,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 27.5
+     "pnl_pct": 23.93
     },
     {
      "symbol": "PNDORA.CO",
      "qty": 0.35,
      "avg": 955.6,
-     "last": 888.2,
+     "last": 903.2,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -7.05
+     "pnl_pct": -5.48
     },
     {
      "symbol": "PNOR",
      "qty": 45.04,
      "avg": 10.58,
-     "last": 11.28,
+     "last": 11.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.62
+     "pnl_pct": 10.59
     },
     {
      "symbol": "PROT",
      "qty": 0.99,
      "avg": 481.0,
-     "last": 515.0,
+     "last": 522.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 7.07
+     "pnl_pct": 8.52
     },
     {
      "symbol": "PRS",
      "qty": 111.06,
      "avg": 4.5,
-     "last": 4.37,
+     "last": 4.71,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.89
+     "pnl_pct": 4.67
     },
     {
      "symbol": "PUBLI",
      "qty": 27.1,
      "avg": 17.6,
-     "last": 18.31,
+     "last": 18.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.03
+     "pnl_pct": 4.55
     },
     {
      "symbol": "QTCOM.HE",
      "qty": 1.48,
      "avg": 30.3,
-     "last": 29.4,
+     "last": 29.0,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -2.97
+     "pnl_pct": -4.29
     },
     {
      "symbol": "RBREW.CO",
      "qty": 0.74,
      "avg": 450.2,
-     "last": 479.4,
+     "last": 481.6,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 6.49
+     "pnl_pct": 6.97
     },
     {
      "symbol": "REACH",
      "qty": 84.03,
      "avg": 5.7,
-     "last": 5.11,
+     "last": 5.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -10.35
+     "pnl_pct": -12.28
     },
     {
      "symbol": "ROCK-B.CO",
      "qty": 1.55,
      "avg": 215.8,
-     "last": 171.2,
+     "last": 171.0,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -20.67
+     "pnl_pct": -20.76
     },
     {
      "symbol": "SAAB-B.ST",
      "qty": 0.76,
      "avg": 659.8,
-     "last": 735.0,
+     "last": 740.7,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 11.4
+     "pnl_pct": 12.26
     },
     {
      "symbol": "SALM",
      "qty": 0.8,
      "avg": 593.0,
-     "last": 547.5,
+     "last": 555.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -7.67
+     "pnl_pct": -6.32
     },
     {
      "symbol": "SALME",
      "qty": 226.08,
      "avg": 2.12,
-     "last": 2.25,
+     "last": 2.3,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.12
+     "pnl_pct": 8.24
     },
     {
      "symbol": "SAMPO.HE",
      "qty": 4.5,
      "avg": 9.95,
-     "last": 10.3,
+     "last": 10.43,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 3.52
+     "pnl_pct": 4.82
     },
     {
      "symbol": "SAND.ST",
      "qty": 1.36,
      "avg": 371.6,
-     "last": 344.7,
+     "last": 344.5,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -7.24
+     "pnl_pct": -7.29
     },
     {
      "symbol": "SATS",
      "qty": 10.39,
      "avg": 45.85,
-     "last": 47.75,
+     "last": 48.25,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.14
+     "pnl_pct": 5.23
     },
     {
      "symbol": "SB1NO",
      "qty": 1.98,
      "avg": 239.5,
-     "last": 223.0,
+     "last": 224.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -6.89
+     "pnl_pct": -6.26
     },
     {
      "symbol": "SBNOR",
      "qty": 2.27,
      "avg": 208.5,
-     "last": 202.55,
+     "last": 203.55,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.85
+     "pnl_pct": -2.37
     },
     {
      "symbol": "SCA-B.ST",
      "qty": 4.15,
      "avg": 119.8,
-     "last": 103.05,
+     "last": 103.9,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -13.98
+     "pnl_pct": -13.27
     },
     {
      "symbol": "SCATC",
      "qty": 5.2,
      "avg": 91.75,
-     "last": 91.5,
+     "last": 92.1,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.27
+     "pnl_pct": 0.38
     },
     {
      "symbol": "SEA1",
      "qty": 18.88,
      "avg": 25.15,
-     "last": 27.55,
+     "last": 27.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.54
+     "pnl_pct": 10.93
     },
     {
      "symbol": "SEB-A.ST",
      "qty": 2.24,
      "avg": 222.7,
-     "last": 202.1,
+     "last": 203.9,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -9.25
+     "pnl_pct": -8.44
     },
     {
      "symbol": "SECU-B.ST",
      "qty": 3.15,
      "avg": 160.11,
-     "last": 165.7,
+     "last": 166.7,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 3.49
+     "pnl_pct": 4.11
     },
     {
      "symbol": "SHB-A.ST",
      "qty": 3.02,
      "avg": 165.05,
-     "last": 155.15,
+     "last": 157.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -6.0
+     "pnl_pct": -4.63
     },
     {
      "symbol": "SINCH.ST",
      "qty": 11.83,
      "avg": 42.05,
-     "last": 43.19,
+     "last": 42.95,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 2.71
+     "pnl_pct": 2.14
     },
     {
      "symbol": "SKA-B.ST",
      "qty": 1.64,
      "avg": 301.9,
-     "last": 322.3,
+     "last": 326.2,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 6.76
+     "pnl_pct": 8.05
     },
     {
      "symbol": "SKF-B.ST",
      "qty": 1.81,
      "avg": 278.3,
-     "last": 272.1,
+     "last": 272.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -2.23
+     "pnl_pct": -2.12
     },
     {
      "symbol": "SMOP",
      "qty": 8.92,
      "avg": 54.2,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 23.99
+     "pnl_pct": 24.35
     },
     {
      "symbol": "SNI",
      "qty": 1.52,
      "avg": 322.0,
-     "last": 340.0,
+     "last": 343.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 5.59
+     "pnl_pct": 6.68
     },
     {
      "symbol": "SNTIA",
      "qty": 5.49,
      "avg": 89.0,
-     "last": 104.6,
+     "last": 104.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 17.53
+     "pnl_pct": 17.75
     },
     {
      "symbol": "SOFF",
      "qty": 6.93,
      "avg": 66.7,
-     "last": 75.0,
+     "last": 77.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 12.44
+     "pnl_pct": 15.44
     },
     {
      "symbol": "SOMA",
      "qty": 17.08,
      "avg": 28.0,
-     "last": 31.15,
+     "last": 31.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 11.25
+     "pnl_pct": 13.21
     },
     {
      "symbol": "SPOL",
      "qty": 2.26,
      "avg": 210.0,
-     "last": 201.7,
+     "last": 203.95,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.95
+     "pnl_pct": -2.88
     },
     {
      "symbol": "STB",
      "qty": 2.3,
      "avg": 206.0,
-     "last": 203.0,
+     "last": 204.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -1.46
+     "pnl_pct": -0.78
     },
     {
      "symbol": "STERV.HE",
      "qty": 4.74,
      "avg": 9.44,
-     "last": 8.5,
+     "last": 8.52,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -9.96
+     "pnl_pct": -9.75
     },
     {
      "symbol": "SUBC",
      "qty": 1.51,
      "avg": 316.4,
-     "last": 392.2,
+     "last": 400.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 23.96
+     "pnl_pct": 26.68
     },
     {
      "symbol": "SWED-A.ST",
      "qty": 1.19,
      "avg": 420.0,
-     "last": 389.3,
+     "last": 393.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": -7.31
+     "pnl_pct": -6.33
     },
     {
      "symbol": "SWON",
      "qty": 4.52,
      "avg": 105.0,
-     "last": 97.3,
+     "last": 98.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -7.33
+     "pnl_pct": -6.67
     },
     {
      "symbol": "TEL",
      "qty": 3.51,
      "avg": 134.9,
-     "last": 136.7,
+     "last": 138.1,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 1.33
+     "pnl_pct": 2.37
     },
     {
      "symbol": "TEL2-B.ST",
      "qty": 3.06,
      "avg": 162.0,
-     "last": 167.95,
+     "last": 170.2,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 3.67
+     "pnl_pct": 5.06
     },
     {
      "symbol": "TELIA.ST",
      "qty": 10.17,
      "avg": 48.54,
-     "last": 51.94,
+     "last": 52.84,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 7.0
+     "pnl_pct": 8.86
     },
     {
      "symbol": "TGS",
      "qty": 3.53,
      "avg": 136.0,
-     "last": 146.5,
+     "last": 149.3,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 7.72
+     "pnl_pct": 9.78
     },
     {
      "symbol": "TIETO.HE",
      "qty": 2.47,
      "avg": 18.1,
-     "last": 18.73,
+     "last": 18.65,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 3.48
+     "pnl_pct": 3.04
     },
     {
      "symbol": "TOM",
      "qty": 4.71,
      "avg": 101.1,
-     "last": 81.6,
+     "last": 82.85,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -19.29
+     "pnl_pct": -18.05
     },
     {
      "symbol": "TREL-B.ST",
      "qty": 1.08,
      "avg": 463.6,
-     "last": 483.2,
+     "last": 486.4,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 4.23
+     "pnl_pct": 4.92
     },
     {
      "symbol": "TRMED",
      "qty": 113.85,
      "avg": 4.2,
-     "last": 3.19,
+     "last": 3.24,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -23.93
+     "pnl_pct": -22.74
     },
     {
      "symbol": "TRYG.CO",
      "qty": 2.05,
      "avg": 163.0,
-     "last": 172.4,
+     "last": 174.4,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": 5.77
+     "pnl_pct": 6.99
     },
     {
      "symbol": "UPM.HE",
      "qty": 2.06,
      "avg": 21.8,
-     "last": 20.65,
+     "last": 20.78,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -5.28
+     "pnl_pct": -4.68
     },
     {
      "symbol": "VALMT.HE",
      "qty": 1.56,
      "avg": 28.74,
-     "last": 28.4,
+     "last": 28.7,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": -1.18
+     "pnl_pct": -0.14
     },
     {
      "symbol": "VAR",
      "qty": 10.05,
      "avg": 48.96,
-     "last": 44.05,
+     "last": 44.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -10.03
+     "pnl_pct": -8.5
     },
     {
      "symbol": "VEI",
      "qty": 2.14,
      "avg": 221.5,
-     "last": 243.0,
+     "last": 245.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.71
+     "pnl_pct": 10.61
     },
     {
      "symbol": "VEND",
      "qty": 2.01,
      "avg": 236.0,
-     "last": 234.0,
+     "last": 235.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.85
+     "pnl_pct": -0.25
     },
     {
      "symbol": "VOLV-B.ST",
      "qty": 1.55,
      "avg": 322.8,
-     "last": 340.9,
+     "last": 348.0,
      "stop": 0.0,
      "currency": "SEK",
-     "pnl_pct": 5.61
+     "pnl_pct": 7.81
     },
     {
      "symbol": "VOW",
      "qty": 168.66,
      "avg": 2.82,
-     "last": 1.86,
+     "last": 2.14,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -33.9
+     "pnl_pct": -23.94
     },
     {
      "symbol": "VTURA",
      "qty": 14.05,
      "avg": 34.0,
-     "last": 32.2,
+     "last": 32.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -5.29
+     "pnl_pct": -3.53
     },
     {
      "symbol": "VWS.CO",
      "qty": 1.69,
      "avg": 187.5,
-     "last": 163.95,
+     "last": 166.3,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -12.56
+     "pnl_pct": -11.31
     },
     {
      "symbol": "WAWI",
      "qty": 2.99,
      "avg": 160.6,
-     "last": 168.5,
+     "last": 170.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.92
+     "pnl_pct": 6.41
     },
     {
      "symbol": "WRT1V.HE",
      "qty": 1.74,
      "avg": 26.21,
-     "last": 26.5,
+     "last": 26.4,
      "stop": 0.0,
      "currency": "EUR",
-     "pnl_pct": 1.11
+     "pnl_pct": 0.72
     },
     {
      "symbol": "WWI",
      "qty": 0.54,
      "avg": 882.0,
-     "last": 965.0,
+     "last": 967.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.41
+     "pnl_pct": 9.64
     },
     {
      "symbol": "WWIB",
      "qty": 0.55,
      "avg": 832.0,
-     "last": 940.0,
+     "last": 949.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 12.98
+     "pnl_pct": 14.06
     },
     {
      "symbol": "XPLRA",
      "qty": 19.3,
      "avg": 25.0,
-     "last": 26.35,
+     "last": 27.05,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 5.4
+     "pnl_pct": 8.2
     },
     {
      "symbol": "YAR",
      "qty": 1.18,
      "avg": 402.0,
-     "last": 396.0,
+     "last": 403.6,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -1.49
+     "pnl_pct": 0.4
     },
     {
      "symbol": "ZAP",
      "qty": 8.13,
      "avg": 58.3,
-     "last": 74.7,
+     "last": 74.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 28.13
+     "pnl_pct": 28.3
     },
     {
      "symbol": "ZEAL.CO",
      "qty": 1.34,
      "avg": 249.6,
-     "last": 230.1,
+     "last": 230.5,
      "stop": 0.0,
      "currency": "DKK",
-     "pnl_pct": -7.81
+     "pnl_pct": -7.65
     }
    ],
    "pending": [],
@@ -2209,13 +2209,17 @@
     [
      "2026-12-21",
      103037.47
+    ],
+    [
+     "2026-12-22",
+     103838.34
     ]
    ],
    "journal": null,
    "llm": null,
    "vs_benchmark_pct": null,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -2231,10 +2235,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 102181.65,
+   "last_date": "2026-12-22",
+   "equity": 102480.94,
    "cash": 80486.74,
-   "return_pct": 2.182,
+   "return_pct": 2.481,
    "max_drawdown_pct": -0.701,
    "fills": 13,
    "closed_trades": 4,
@@ -2246,46 +2250,46 @@
      "symbol": "DDRIL",
      "qty": 1083,
      "avg": 2.6,
-     "last": 3.07,
+     "last": 2.95,
      "stop": 2.63,
      "currency": "NOK",
-     "pnl_pct": 18.02
+     "pnl_pct": 13.4
     },
     {
      "symbol": "HUNT",
      "qty": 114,
      "avg": 22.51,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 24.23,
      "currency": "NOK",
-     "pnl_pct": 21.72
+     "pnl_pct": 30.6
     },
     {
      "symbol": "KID",
      "qty": 14,
      "avg": 150.68,
-     "last": 151.2,
+     "last": 152.6,
      "stop": 146.66,
      "currency": "NOK",
-     "pnl_pct": 0.35
+     "pnl_pct": 1.28
     },
     {
      "symbol": "MORLD",
      "qty": 251,
      "avg": 30.42,
-     "last": 30.7,
+     "last": 30.85,
      "stop": 28.8,
      "currency": "NOK",
-     "pnl_pct": 0.94
+     "pnl_pct": 1.43
     },
     {
      "symbol": "NKR",
      "qty": 240,
      "avg": 19.01,
-     "last": 22.6,
-     "stop": 21.4,
+     "last": 23.2,
+     "stop": 21.41,
      "currency": "NOK",
-     "pnl_pct": 18.89
+     "pnl_pct": 22.04
     }
    ],
    "pending": [],
@@ -2591,13 +2595,17 @@
     [
      "2026-12-21",
      102181.65
+    ],
+    [
+     "2026-12-22",
+     102480.94
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": -0.855,
+   "vs_benchmark_pct": -1.357,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -2613,10 +2621,10 @@
    "ask_only": false,
    "historical_excess": 0.085,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 120583.75,
+   "last_date": "2026-12-22",
+   "equity": 122919.73,
    "cash": 5730.09,
-   "return_pct": 20.584,
+   "return_pct": 22.92,
    "max_drawdown_pct": -4.497,
    "fills": 16,
    "closed_trades": 3,
@@ -2628,91 +2636,91 @@
      "symbol": "BWLPG",
      "qty": 45,
      "avg": 232.12,
-     "last": 230.0,
+     "last": 229.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.91
+     "pnl_pct": -1.0
     },
     {
      "symbol": "CRNA",
      "qty": 1282,
      "avg": 8.32,
-     "last": 9.08,
+     "last": 9.27,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.08
+     "pnl_pct": 11.36
     },
     {
      "symbol": "FRO",
      "qty": 23,
      "avg": 419.61,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.94
+     "pnl_pct": 17.61
     },
     {
      "symbol": "HAUTO",
      "qty": 56,
      "avg": 171.99,
-     "last": 165.4,
+     "last": 166.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.83
+     "pnl_pct": -3.07
     },
     {
      "symbol": "HUNT",
      "qty": 624,
      "avg": 15.51,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 76.69
+     "pnl_pct": 89.58
     },
     {
      "symbol": "OET",
      "qty": 12,
      "avg": 781.39,
-     "last": 836.0,
+     "last": 856.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.99
+     "pnl_pct": 9.55
     },
     {
      "symbol": "OKEA",
      "qty": 214,
      "avg": 45.52,
-     "last": 48.35,
+     "last": 49.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.21
+     "pnl_pct": 8.08
     },
     {
      "symbol": "SMOP",
      "qty": 186,
      "avg": 57.83,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.2
+     "pnl_pct": 16.55
     },
     {
      "symbol": "WAWI",
      "qty": 60,
      "avg": 160.68,
-     "last": 168.5,
+     "last": 170.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.87
+     "pnl_pct": 6.36
     },
     {
      "symbol": "ZAP",
      "qty": 165,
      "avg": 58.33,
-     "last": 74.7,
+     "last": 74.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 28.07
+     "pnl_pct": 28.24
     }
    ],
    "pending": [],
@@ -3018,13 +3026,17 @@
     [
      "2026-12-21",
      120583.75
+    ],
+    [
+     "2026-12-22",
+     122919.73
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 17.547,
+   "vs_benchmark_pct": 19.082,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -3040,10 +3052,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 120583.75,
+   "last_date": "2026-12-22",
+   "equity": 122919.73,
    "cash": 5730.09,
-   "return_pct": 20.584,
+   "return_pct": 22.92,
    "max_drawdown_pct": -4.497,
    "fills": 16,
    "closed_trades": 3,
@@ -3055,91 +3067,91 @@
      "symbol": "BWLPG",
      "qty": 45,
      "avg": 232.12,
-     "last": 230.0,
+     "last": 229.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.91
+     "pnl_pct": -1.0
     },
     {
      "symbol": "CRNA",
      "qty": 1282,
      "avg": 8.32,
-     "last": 9.08,
+     "last": 9.27,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.08
+     "pnl_pct": 11.36
     },
     {
      "symbol": "FRO",
      "qty": 23,
      "avg": 419.61,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.94
+     "pnl_pct": 17.61
     },
     {
      "symbol": "HAUTO",
      "qty": 56,
      "avg": 171.99,
-     "last": 165.4,
+     "last": 166.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.83
+     "pnl_pct": -3.07
     },
     {
      "symbol": "HUNT",
      "qty": 624,
      "avg": 15.51,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 76.69
+     "pnl_pct": 89.58
     },
     {
      "symbol": "OET",
      "qty": 12,
      "avg": 781.39,
-     "last": 836.0,
+     "last": 856.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.99
+     "pnl_pct": 9.55
     },
     {
      "symbol": "OKEA",
      "qty": 214,
      "avg": 45.52,
-     "last": 48.35,
+     "last": 49.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.21
+     "pnl_pct": 8.08
     },
     {
      "symbol": "SMOP",
      "qty": 186,
      "avg": 57.83,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.2
+     "pnl_pct": 16.55
     },
     {
      "symbol": "WAWI",
      "qty": 60,
      "avg": 160.68,
-     "last": 168.5,
+     "last": 170.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.87
+     "pnl_pct": 6.36
     },
     {
      "symbol": "ZAP",
      "qty": 165,
      "avg": 58.33,
-     "last": 74.7,
+     "last": 74.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 28.07
+     "pnl_pct": 28.24
     }
    ],
    "pending": [],
@@ -3445,13 +3457,17 @@
     [
      "2026-12-21",
      120583.75
+    ],
+    [
+     "2026-12-22",
+     122919.73
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 17.547,
+   "vs_benchmark_pct": 19.082,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -3467,10 +3483,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 119468.22,
+   "last_date": "2026-12-22",
+   "equity": 121564.2,
    "cash": 14646.56,
-   "return_pct": 19.468,
+   "return_pct": 21.564,
    "max_drawdown_pct": -4.496,
    "fills": 17,
    "closed_trades": 4,
@@ -3482,82 +3498,82 @@
      "symbol": "BWLPG",
      "qty": 45,
      "avg": 232.12,
-     "last": 230.0,
+     "last": 229.8,
      "stop": 198.24,
      "currency": "NOK",
-     "pnl_pct": -0.91
+     "pnl_pct": -1.0
     },
     {
      "symbol": "CRNA",
      "qty": 1282,
      "avg": 8.32,
-     "last": 9.08,
+     "last": 9.27,
      "stop": 7.5,
      "currency": "NOK",
-     "pnl_pct": 9.08
+     "pnl_pct": 11.36
     },
     {
      "symbol": "FRO",
      "qty": 23,
      "avg": 419.61,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 414.91,
      "currency": "NOK",
-     "pnl_pct": 15.94
+     "pnl_pct": 17.61
     },
     {
      "symbol": "HAUTO",
      "qty": 56,
      "avg": 171.99,
-     "last": 165.4,
+     "last": 166.7,
      "stop": 147.86,
      "currency": "NOK",
-     "pnl_pct": -3.83
+     "pnl_pct": -3.07
     },
     {
      "symbol": "HUNT",
      "qty": 624,
      "avg": 15.51,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 20.39,
      "currency": "NOK",
-     "pnl_pct": 76.69
+     "pnl_pct": 89.58
     },
     {
      "symbol": "OKEA",
      "qty": 214,
      "avg": 45.52,
-     "last": 48.35,
+     "last": 49.2,
      "stop": 42.37,
      "currency": "NOK",
-     "pnl_pct": 6.21
+     "pnl_pct": 8.08
     },
     {
      "symbol": "SMOP",
      "qty": 186,
      "avg": 57.83,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 51.48,
      "currency": "NOK",
-     "pnl_pct": 16.2
+     "pnl_pct": 16.55
     },
     {
      "symbol": "WAWI",
      "qty": 60,
      "avg": 160.68,
-     "last": 168.5,
+     "last": 170.9,
      "stop": 147.24,
      "currency": "NOK",
-     "pnl_pct": 4.87
+     "pnl_pct": 6.36
     },
     {
      "symbol": "ZAP",
      "qty": 165,
      "avg": 58.33,
-     "last": 74.7,
+     "last": 74.8,
      "stop": 54.09,
      "currency": "NOK",
-     "pnl_pct": 28.07
+     "pnl_pct": 28.24
     }
    ],
    "pending": [],
@@ -3863,13 +3879,17 @@
     [
      "2026-12-21",
      119468.22
+    ],
+    [
+     "2026-12-22",
+     121564.2
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 16.431,
+   "vs_benchmark_pct": 17.726,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -3885,10 +3905,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": "dot",
-   "last_date": "2026-12-21",
-   "equity": 116074.15,
+   "last_date": "2026-12-22",
+   "equity": 117848.81,
    "cash": 1615.1,
-   "return_pct": 16.074,
+   "return_pct": 17.849,
    "max_drawdown_pct": -3.965,
    "fills": 30,
    "closed_trades": 6,
@@ -3900,64 +3920,64 @@
      "symbol": "BNOR",
      "qty": 14,
      "avg": 523.26,
-     "last": 507.0,
+     "last": 512.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.11
+     "pnl_pct": -2.15
     },
     {
      "symbol": "BWLPG",
      "qty": 25,
      "avg": 206.7,
-     "last": 230.0,
+     "last": 229.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 11.27
+     "pnl_pct": 11.17
     },
     {
      "symbol": "CRNA",
      "qty": 875,
      "avg": 8.32,
-     "last": 9.08,
+     "last": 9.27,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.08
+     "pnl_pct": 11.36
     },
     {
      "symbol": "DNO",
      "qty": 352,
      "avg": 20.99,
-     "last": 21.4,
+     "last": 21.48,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 1.95
+     "pnl_pct": 2.33
     },
     {
      "symbol": "EQNR",
      "qty": 18,
      "avg": 400.0,
-     "last": 381.2,
+     "last": 387.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -4.7
+     "pnl_pct": -3.05
     },
     {
      "symbol": "FRO",
      "qty": 12,
      "avg": 419.61,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.94
+     "pnl_pct": 17.61
     },
     {
      "symbol": "GOD",
      "qty": 350,
      "avg": 14.91,
-     "last": 17.4,
+     "last": 17.75,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.72
+     "pnl_pct": 19.07
     },
     {
      "symbol": "HAFNI",
@@ -3972,91 +3992,91 @@
      "symbol": "HAUTO",
      "qty": 30,
      "avg": 171.99,
-     "last": 165.4,
+     "last": 166.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.83
+     "pnl_pct": -3.07
     },
     {
      "symbol": "HSHP",
      "qty": 34,
      "avg": 152.68,
-     "last": 165.0,
+     "last": 166.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 8.07
+     "pnl_pct": 9.25
     },
     {
      "symbol": "HUNT",
      "qty": 337,
      "avg": 15.51,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 76.69
+     "pnl_pct": 89.58
     },
     {
      "symbol": "NSKOG",
      "qty": 144,
      "avg": 36.42,
-     "last": 41.9,
+     "last": 41.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.05
+     "pnl_pct": 14.5
     },
     {
      "symbol": "OET",
      "qty": 6,
      "avg": 781.39,
-     "last": 836.0,
+     "last": 856.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.99
+     "pnl_pct": 9.55
     },
     {
      "symbol": "OKEA",
      "qty": 115,
      "avg": 45.52,
-     "last": 48.35,
+     "last": 49.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.21
+     "pnl_pct": 8.08
     },
     {
      "symbol": "SMOP",
      "qty": 98,
      "avg": 54.23,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 23.92
+     "pnl_pct": 24.29
     },
     {
      "symbol": "VAR",
      "qty": 162,
      "avg": 45.22,
-     "last": 44.05,
+     "last": 44.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.59
+     "pnl_pct": -0.93
     },
     {
      "symbol": "WAWI",
      "qty": 32,
      "avg": 160.68,
-     "last": 168.5,
+     "last": 170.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.87
+     "pnl_pct": 6.36
     },
     {
      "symbol": "ZAP",
      "qty": 89,
      "avg": 58.33,
-     "last": 74.7,
+     "last": 74.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 28.07
+     "pnl_pct": 28.24
     }
    ],
    "pending": [],
@@ -4362,13 +4382,17 @@
     [
      "2026-12-21",
      116074.15
+    ],
+    [
+     "2026-12-22",
+     117848.81
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 13.037,
+   "vs_benchmark_pct": 14.011,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -4384,66 +4408,81 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 99279.69,
-   "cash": 76181.3,
-   "return_pct": -0.72,
+   "last_date": "2026-12-22",
+   "equity": 99492.13,
+   "cash": 80201.98,
+   "return_pct": -0.508,
    "max_drawdown_pct": -1.638,
-   "fills": 55,
-   "closed_trades": 26,
-   "win_rate_pct": 65.4,
-   "fees": 550.0,
+   "fills": 58,
+   "closed_trades": 28,
+   "win_rate_pct": 67.9,
+   "fees": 580.0,
    "dividends": 0.0,
    "positions": [
     {
      "symbol": "AZN.ST",
      "qty": 4,
      "avg": 1856.43,
-     "last": 1831.5,
+     "last": 1835.0,
      "stop": 1737.36,
      "currency": "SEK",
-     "pnl_pct": -1.34
+     "pnl_pct": -1.15
     },
     {
-     "symbol": "KNEBV.HE",
-     "qty": 15,
-     "avg": 59.09,
-     "last": 59.58,
-     "stop": 55.79,
-     "currency": "EUR",
-     "pnl_pct": 0.83
-    },
-    {
-     "symbol": "PUBLI",
-     "qty": 363,
-     "avg": 18.51,
-     "last": 18.31,
-     "stop": 16.78,
-     "currency": "NOK",
-     "pnl_pct": -1.08
+     "symbol": "ESSITY-B.ST",
+     "qty": 45,
+     "avg": 289.74,
+     "last": 290.7,
+     "stop": 278.13,
+     "currency": "SEK",
+     "pnl_pct": 0.33
     }
    ],
    "pending": [
     {
-     "side": "SELL",
-     "qty": 363,
-     "symbol": "PUBLI",
-     "reason": "bounce: close above 5-day average"
-    },
-    {
-     "side": "SELL",
-     "qty": 15,
-     "symbol": "KNEBV.HE",
-     "reason": "bounce: close above 5-day average"
-    },
-    {
      "side": "BUY",
-     "qty": 45,
-     "symbol": "ESSITY-B.ST",
-     "reason": "dip in uptrend (RSI 10); sized by open-risk limit"
+     "qty": 269,
+     "symbol": "PLT",
+     "reason": "dip in uptrend (RSI 6); sized by risk per trade"
     }
    ],
    "last_fills": [
+    {
+     "date": "2026-12-22",
+     "symbol": "ESSITY-B.ST",
+     "side": "BUY",
+     "qty": 45,
+     "price": 289.7448,
+     "currency": "SEK",
+     "fx": 0.9446,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 10); sized by open-risk limit"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "KNEBV.HE",
+     "side": "SELL",
+     "qty": 15,
+     "price": 59.8301,
+     "currency": "EUR",
+     "fx": 10.62452,
+     "fee": 10,
+     "pnl": 108.02,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "PUBLI",
+     "side": "SELL",
+     "qty": 363,
+     "price": 18.8206,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 103.01,
+     "reason": "bounce: close above 5-day average"
+    },
     {
      "date": "2026-12-21",
      "symbol": "SHB-A.ST",
@@ -4587,42 +4626,6 @@
      "fee": 10,
      "pnl": 76.36,
      "reason": "bounce: close above 5-day average"
-    },
-    {
-     "date": "2026-12-11",
-     "symbol": "NSIS-B.CO",
-     "side": "BUY",
-     "qty": 5,
-     "price": 438.0189,
-     "currency": "DKK",
-     "fx": 1.4375,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "dip in uptrend (RSI 5); sized by open-risk limit"
-    },
-    {
-     "date": "2026-12-11",
-     "symbol": "HEXA-B.ST",
-     "side": "BUY",
-     "qty": 74,
-     "price": 104.7023,
-     "currency": "SEK",
-     "fx": 0.9536,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "dip in uptrend (RSI 4); sized by risk per trade"
-    },
-    {
-     "date": "2026-12-10",
-     "symbol": "ADDT-B.ST",
-     "side": "SELL",
-     "qty": 22,
-     "price": 340.2298,
-     "currency": "SEK",
-     "fx": 0.9471,
-     "fee": 10,
-     "pnl": 37.11,
-     "reason": "bounce: close above 5-day average"
     }
    ],
    "curve": [
@@ -4745,13 +4748,17 @@
     [
      "2026-12-21",
      99279.69
+    ],
+    [
+     "2026-12-22",
+     99492.13
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": -3.757,
+   "vs_benchmark_pct": -4.346,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -4767,10 +4774,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 102511.78,
+   "last_date": "2026-12-22",
+   "equity": 102593.88,
    "cash": 75373.78,
-   "return_pct": 2.512,
+   "return_pct": 2.594,
    "max_drawdown_pct": -0.779,
    "fills": 11,
    "closed_trades": 3,
@@ -4782,46 +4789,46 @@
      "symbol": "AFG",
      "qty": 25,
      "avg": 199.1,
-     "last": 224.0,
-     "stop": 214.8,
+     "last": 225.0,
+     "stop": 216.43,
      "currency": "NOK",
-     "pnl_pct": 12.51
+     "pnl_pct": 13.01
     },
     {
      "symbol": "IDEX",
      "qty": 178,
      "avg": 12.21,
-     "last": 13.7,
+     "last": 12.8,
      "stop": 11.17,
      "currency": "NOK",
-     "pnl_pct": 12.24
+     "pnl_pct": 4.87
     },
     {
      "symbol": "MEDI",
      "qty": 20,
      "avg": 325.16,
-     "last": 343.0,
+     "last": 345.0,
      "stop": 337.07,
      "currency": "NOK",
-     "pnl_pct": 5.49
+     "pnl_pct": 6.1
     },
     {
      "symbol": "MORLD",
      "qty": 222,
      "avg": 26.86,
-     "last": 30.7,
+     "last": 30.85,
      "stop": 28.8,
      "currency": "NOK",
-     "pnl_pct": 14.28
+     "pnl_pct": 14.84
     },
     {
      "symbol": "NKR",
      "qty": 240,
      "avg": 19.01,
-     "last": 22.6,
-     "stop": 21.4,
+     "last": 23.2,
+     "stop": 21.41,
      "currency": "NOK",
-     "pnl_pct": 18.89
+     "pnl_pct": 22.04
     }
    ],
    "pending": [],
@@ -5091,13 +5098,17 @@
     [
      "2026-12-21",
      102511.78
+    ],
+    [
+     "2026-12-22",
+     102593.88
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": -0.525,
+   "vs_benchmark_pct": -1.244,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -5113,10 +5124,10 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 101937.39,
+   "last_date": "2026-12-22",
+   "equity": 102168.29,
    "cash": 74319.19,
-   "return_pct": 1.937,
+   "return_pct": 2.168,
    "max_drawdown_pct": -0.892,
    "fills": 8,
    "closed_trades": 2,
@@ -5128,37 +5139,37 @@
      "symbol": "MEDI",
      "qty": 18,
      "avg": 316.16,
-     "last": 343.0,
+     "last": 345.0,
      "stop": 337.07,
      "currency": "NOK",
-     "pnl_pct": 8.49
+     "pnl_pct": 9.12
     },
     {
      "symbol": "MORLD",
      "qty": 222,
      "avg": 26.86,
-     "last": 30.7,
+     "last": 30.85,
      "stop": 28.8,
      "currency": "NOK",
-     "pnl_pct": 14.28
+     "pnl_pct": 14.84
     },
     {
      "symbol": "NKR",
      "qty": 240,
      "avg": 19.01,
-     "last": 22.6,
-     "stop": 21.4,
+     "last": 23.2,
+     "stop": 21.41,
      "currency": "NOK",
-     "pnl_pct": 18.89
+     "pnl_pct": 22.04
     },
     {
      "symbol": "SNTIA",
      "qty": 88,
      "avg": 101.65,
-     "last": 104.6,
-     "stop": 98.87,
+     "last": 104.8,
+     "stop": 99.03,
      "currency": "NOK",
-     "pnl_pct": 2.9
+     "pnl_pct": 3.1
     }
    ],
    "pending": [],
@@ -5380,36 +5391,40 @@
     [
      "2026-12-21",
      101937.39
+    ],
+    [
+     "2026-12-22",
+     102168.29
     ]
    ],
    "journal": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "lines": [
-     "MORLD (MORELD) +0.40: Sterk trend over 60 og 126 dager, og aksjen ligger nær 52-ukershøyden uten negative nyheter.",
-     "SNTIA (SENTIA) +0.40: Ny fase 2-kontrakt for badeanlegg i Falkenberg støtter oppgangen, og aksjen handler på 52-ukers høy.",
-     "ZAP (ZAPTEC) +0.35: Står på 52-ukershøyden med positiv momentum over 5, 20 og 126 dager og moderat volatilitet.",
-     "NKR (NEKKAR) +0.30: Kraftig oppgang på 59 % over 60 dager med moderat volatilitet, men aksjen har litt svekket seg siste uke.",
-     "SMOP (SMARTOPTICS GROUP) +0.30: Står på 52-ukershøyden med jevn oppgang over flere perioder og moderat volatilitet.",
-     "ENDUR (ENDÚR) +0.30: Stabil oppgang på 47 % over 60 dager, nær toppen og med lav volatilitet.",
-     "CMBTO (CMB.TECH) +0.30: Handler på 52-ukers høy med sterk 126-dagers avkastning på 51 % og moderat volatilitet.",
-     "GN.CO (GN STORE NORD) +0.30: Handler på 52-ukers høy med jevn oppgang på 62 % over 126 dager og moderat volatilitet.",
-     "MEDI (MEDISTIM) +0.25: Solid 60- og 126-dagers avkastning, men aksjen har falt 5 % fra toppen og er svak siste 5 dager.",
-     "DDRIL (DOLPHIN DRILLING) +0.10: Stor kursoppgang på 55 % siste 20 dager gjør inngang mindre attraktiv etter et kraftig løp.",
-     "HUNT (HUNTER GROUP) +0.10: Svært sterk langsiktig trend, men 18 % på 5 dager og høy volatilitet gjør inngang risikabel.",
-     "IDEX (IDEX BIOMETRICS) +0.00: Svært høy volatilitet (7 % daglig) og sterk oppgang etter emisjon, og utlånsmeldingen gir ingen klar retning.",
-     "DFENS (FJORD DEFENCE GR) +0.00: Kortsiktig oppgang er sterk, men aksjen er 11 % under toppen og 126-dagers avkastningen er svak.",
-     "BORR (BORR DRILLING) +0.00: Aksjen er 19 % under 52-ukers høy og 126-dagers utviklingen er svak, selv om den har steget siste måned.",
-     "APR (APPEAR) -0.40: Kursen er 50 % under 52-ukershøyden og har falt 42 % over 126 dager, så den kortsiktige oppgangen ser ut som en korreksjon i nedtrend."
+     "SNTIA (SENTIA) +0.40: Fase 2-kontrakt for badeanlegg i Falkenberg støtter oppgangen, og aksjen står på ny høy med god momentum.",
+     "NKR (NEKKAR) +0.30: Holdes på ny høy med sterk 60-dagers avkastning og moderat volatilitet.",
+     "SMOP (SMARTOPTICS GROUP) +0.30: Jevn trend over alle horisonter, kurs på 52-ukers høy og rimelig volatilitet.",
+     "CMBTO (CMB.TECH) +0.30: Står på ny høy med god momentum over 5 og 126 dager og relativt lav volatilitet.",
+     "GOD (GOODTECH) +0.30: Jevn trend med nær 60 % avkastning over 126 dager og ny høy, med lav volatilitet.",
+     "MORLD (MORELD) +0.25: Holdes og står nær 52-ukers høy med sterk trend over 126 dager, men uten nye nyheter.",
+     "ZAP (ZAPTEC) +0.25: Pent oppadgående momentum på tvers av perioder og kurs på 52-ukers høy med moderat volatilitet.",
+     "GN.CO (GN STORE NORD) +0.25: Stabil oppgang over 20, 60 og 126 dager og kurs på 52-ukers høy.",
+     "MEDI (MEDISTIM) +0.20: Holdes med jevn oppgang og moderat avstand til toppen, uten nye nyheter å vurdere.",
+     "SUBC (SUBSEA 7) +0.20: Positiv trend og nær 52-ukers høy, men avkastningen over 60 og 126 dager er moderat.",
+     "DFENS (FJORD DEFENCE GR) +0.00: Kraftig rallye på 20 dager, men 13,8 % under 52-ukers høy og svakere trend over 126 dager.",
+     "BORR (BORR DRILLING) +0.00: Kort rekyl fra toppen (16,6 %) og PDMR-transaksjon gir ingen klar retning, selv om 5-dagers avkastningen er sterk.",
+     "HUNT (HUNTER GROUP) -0.05: Ekstremt oppvarmet etter 44 % på 20 dager og 14,6 % på 5 dager, med svært høy volatilitet; overskuddsrisikoen er stor.",
+     "DDRIL (DOLPHIN DRILLING) -0.10: Kursen har steget 53 % på 20 dager og ligger 7,8 % under toppen, noe som tyder på overstrekning.",
+     "IDEX (IDEX BIOMETRICS) -0.10: Svært høy volatilitet og ekstrem 60-dagers avkastning gjør inngang mmindre attraktiv nå."
     ]
    },
    "llm": {
-    "calls": 31,
-    "cost_usd": 0.0939,
-    "tokens": 377484
+    "calls": 32,
+    "cost_usd": 0.0969,
+    "tokens": 389529
    },
-   "vs_benchmark_pct": -1.1,
+   "vs_benchmark_pct": -1.67,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -5425,10 +5440,10 @@
    "ask_only": false,
    "historical_excess": 0.083,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 110024.36,
+   "last_date": "2026-12-22",
+   "equity": 111631.01,
    "cash": 5912.16,
-   "return_pct": 10.024,
+   "return_pct": 11.631,
    "max_drawdown_pct": -3.101,
    "fills": 28,
    "closed_trades": 9,
@@ -5440,64 +5455,64 @@
      "symbol": "AFG",
      "qty": 48,
      "avg": 204.1,
-     "last": 224.0,
+     "last": 225.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.75
+     "pnl_pct": 10.24
     },
     {
      "symbol": "BWLPG",
      "qty": 42,
      "avg": 232.12,
-     "last": 230.0,
+     "last": 229.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.91
+     "pnl_pct": -1.0
     },
     {
      "symbol": "FRO",
      "qty": 20,
      "avg": 489.84,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.68
+     "pnl_pct": 0.75
     },
     {
      "symbol": "GOD",
      "qty": 643,
      "avg": 15.56,
-     "last": 17.4,
+     "last": 17.75,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 11.84
+     "pnl_pct": 14.09
     },
     {
      "symbol": "HSHP",
      "qty": 62,
      "avg": 159.08,
-     "last": 165.0,
+     "last": 166.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.72
+     "pnl_pct": 4.85
     },
     {
      "symbol": "HUNT",
      "qty": 434,
      "avg": 22.96,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 19.33
+     "pnl_pct": 28.04
     },
     {
      "symbol": "MOWI",
      "qty": 42,
      "avg": 226.11,
-     "last": 217.8,
+     "last": 221.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.68
+     "pnl_pct": -1.91
     },
     {
      "symbol": "ODL",
@@ -5512,19 +5527,19 @@
      "symbol": "SMOP",
      "qty": 172,
      "avg": 57.83,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.2
+     "pnl_pct": 16.55
     },
     {
      "symbol": "WWI",
      "qty": 10,
      "avg": 922.46,
-     "last": 965.0,
+     "last": 967.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.61
+     "pnl_pct": 4.83
     }
    ],
    "pending": [],
@@ -5830,13 +5845,17 @@
     [
      "2026-12-21",
      110024.36
+    ],
+    [
+     "2026-12-22",
+     111631.01
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 6.987,
+   "vs_benchmark_pct": 7.793,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -5852,10 +5871,10 @@
    "ask_only": true,
    "historical_excess": 0.083,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 108370.01,
+   "last_date": "2026-12-22",
+   "equity": 110364.81,
    "cash": 5494.31,
-   "return_pct": 8.37,
+   "return_pct": 10.365,
    "max_drawdown_pct": -2.732,
    "fills": 28,
    "closed_trades": 9,
@@ -5867,91 +5886,91 @@
      "symbol": "AFG",
      "qty": 47,
      "avg": 204.1,
-     "last": 224.0,
+     "last": 225.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.75
+     "pnl_pct": 10.24
     },
     {
      "symbol": "CMBTO",
      "qty": 53,
      "avg": 181.69,
-     "last": 198.6,
+     "last": 201.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.31
+     "pnl_pct": 10.63
     },
     {
      "symbol": "FRO",
      "qty": 19,
      "avg": 489.84,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.68
+     "pnl_pct": 0.75
     },
     {
      "symbol": "GJF",
      "qty": 34,
      "avg": 288.34,
-     "last": 286.2,
+     "last": 291.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -0.74
+     "pnl_pct": 0.99
     },
     {
      "symbol": "GOD",
      "qty": 636,
      "avg": 15.56,
-     "last": 17.4,
+     "last": 17.75,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 11.84
+     "pnl_pct": 14.09
     },
     {
      "symbol": "HUNT",
      "qty": 429,
      "avg": 22.96,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 19.33
+     "pnl_pct": 28.04
     },
     {
      "symbol": "MOWI",
      "qty": 42,
      "avg": 226.11,
-     "last": 217.8,
+     "last": 221.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.68
+     "pnl_pct": -1.91
     },
     {
      "symbol": "SMOP",
      "qty": 170,
      "avg": 57.83,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.2
+     "pnl_pct": 16.55
     },
     {
      "symbol": "SUBC",
      "qty": 25,
      "avg": 380.19,
-     "last": 392.2,
+     "last": 400.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 3.16
+     "pnl_pct": 5.42
     },
     {
      "symbol": "WWI",
      "qty": 10,
      "avg": 922.46,
-     "last": 965.0,
+     "last": 967.0,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.61
+     "pnl_pct": 4.83
     }
    ],
    "pending": [],
@@ -6257,13 +6276,17 @@
     [
      "2026-12-21",
      108370.01
+    ],
+    [
+     "2026-12-22",
+     110364.81
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 5.333,
+   "vs_benchmark_pct": 6.527,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -6279,10 +6302,10 @@
    "ask_only": true,
    "historical_excess": 0.085,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 122139.02,
+   "last_date": "2026-12-22",
+   "equity": 124371.57,
    "cash": 5812.27,
-   "return_pct": 22.139,
+   "return_pct": 24.372,
    "max_drawdown_pct": -3.405,
    "fills": 16,
    "closed_trades": 3,
@@ -6294,91 +6317,91 @@
      "symbol": "CRNA",
      "qty": 1290,
      "avg": 8.32,
-     "last": 9.08,
+     "last": 9.27,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 9.08
+     "pnl_pct": 11.36
     },
     {
      "symbol": "FRO",
      "qty": 23,
      "avg": 419.61,
-     "last": 486.5,
+     "last": 493.5,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.94
+     "pnl_pct": 17.61
     },
     {
      "symbol": "HAUTO",
      "qty": 56,
      "avg": 171.99,
-     "last": 165.4,
+     "last": 166.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -3.83
+     "pnl_pct": -3.07
     },
     {
      "symbol": "HUNT",
      "qty": 624,
      "avg": 15.51,
-     "last": 27.4,
+     "last": 29.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 76.69
+     "pnl_pct": 89.58
     },
     {
      "symbol": "NSKOG",
      "qty": 267,
      "avg": 36.42,
-     "last": 41.9,
+     "last": 41.7,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 15.05
+     "pnl_pct": 14.5
     },
     {
      "symbol": "OKEA",
      "qty": 214,
      "avg": 45.52,
-     "last": 48.35,
+     "last": 49.2,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 6.21
+     "pnl_pct": 8.08
     },
     {
      "symbol": "SMOP",
      "qty": 187,
      "avg": 57.83,
-     "last": 67.2,
+     "last": 67.4,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 16.2
+     "pnl_pct": 16.55
     },
     {
      "symbol": "VAR",
      "qty": 239,
      "avg": 45.22,
-     "last": 44.05,
+     "last": 44.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": -2.59
+     "pnl_pct": -0.93
     },
     {
      "symbol": "WAWI",
      "qty": 60,
      "avg": 160.68,
-     "last": 168.5,
+     "last": 170.9,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 4.87
+     "pnl_pct": 6.36
     },
     {
      "symbol": "ZAP",
      "qty": 165,
      "avg": 58.33,
-     "last": 74.7,
+     "last": 74.8,
      "stop": 0.0,
      "currency": "NOK",
-     "pnl_pct": 28.07
+     "pnl_pct": 28.24
     }
    ],
    "pending": [],
@@ -6684,13 +6707,17 @@
     [
      "2026-12-21",
      122139.02
+    ],
+    [
+     "2026-12-22",
+     124371.57
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": 19.102,
+   "vs_benchmark_pct": 20.534,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -6706,50 +6733,170 @@
    "ask_only": false,
    "historical_excess": null,
    "line_style": null,
-   "last_date": "2026-12-21",
-   "equity": 92351.67,
-   "cash": 92351.67,
-   "return_pct": -7.648,
+   "last_date": "2026-12-22",
+   "equity": 92172.67,
+   "cash": 92172.67,
+   "return_pct": -7.827,
    "max_drawdown_pct": -9.933,
-   "fills": 290,
-   "closed_trades": 145,
-   "win_rate_pct": 46.9,
-   "fees": 2900.0,
+   "fills": 300,
+   "closed_trades": 150,
+   "win_rate_pct": 46.7,
+   "fees": 3000.0,
    "dividends": 0.0,
    "positions": [],
    "pending": [
     {
      "side": "BUY",
-     "qty": 638,
+     "qty": 35,
+     "symbol": "FRO",
+     "reason": "day trade: uptrend"
+    },
+    {
+     "side": "BUY",
+     "qty": 593,
      "symbol": "HUNT",
      "reason": "day trade: uptrend"
     },
     {
      "side": "BUY",
-     "qty": 969,
-     "symbol": "DFENS",
+     "qty": 349,
+     "symbol": "BORR",
      "reason": "day trade: uptrend"
     },
     {
      "side": "BUY",
-     "qty": 1276,
-     "symbol": "IDEX",
+     "qty": 20,
+     "symbol": "OET",
      "reason": "day trade: uptrend"
     },
     {
      "side": "BUY",
-     "qty": 980,
-     "symbol": "AUTO",
-     "reason": "day trade: uptrend"
-    },
-    {
-     "side": "BUY",
-     "qty": 260,
-     "symbol": "SMOP",
+     "qty": 116,
+     "symbol": "TGS",
      "reason": "day trade: uptrend"
     }
    ],
    "last_fills": [
+    {
+     "date": "2026-12-22",
+     "symbol": "SMOP",
+     "side": "SELL",
+     "qty": 260,
+     "price": 67.3663,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 24.5,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "AUTO",
+     "side": "SELL",
+     "qty": 980,
+     "price": 17.7811,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": -66.65,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "IDEX",
+     "side": "SELL",
+     "qty": 1276,
+     "price": 12.7936,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": -856.15,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "DFENS",
+     "side": "SELL",
+     "qty": 969,
+     "price": 17.4913,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": -414.75,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "HUNT",
+     "side": "SELL",
+     "qty": 638,
+     "price": 29.3853,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 1184.05,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 260,
+     "price": 67.2336,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "AUTO",
+     "side": "BUY",
+     "qty": 980,
+     "price": 17.8389,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 1276,
+     "price": 13.4567,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "DFENS",
+     "side": "BUY",
+     "qty": 969,
+     "price": 17.9089,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 638,
+     "price": 27.5137,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
     {
      "date": "2026-12-21",
      "symbol": "ZAP",
@@ -6808,126 +6955,6 @@
      "fx": 1.0,
      "fee": 10,
      "pnl": -407.96,
-     "reason": "flat at close"
-    },
-    {
-     "date": "2026-12-21",
-     "symbol": "ZAP",
-     "side": "BUY",
-     "qty": 238,
-     "price": 74.4372,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "day trade: uptrend"
-    },
-    {
-     "date": "2026-12-21",
-     "symbol": "XPLRA",
-     "side": "BUY",
-     "qty": 610,
-     "price": 29.1146,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "day trade: uptrend"
-    },
-    {
-     "date": "2026-12-21",
-     "symbol": "DFENS",
-     "side": "BUY",
-     "qty": 1048,
-     "price": 17.1086,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "day trade: uptrend"
-    },
-    {
-     "date": "2026-12-21",
-     "symbol": "HUNT",
-     "side": "BUY",
-     "qty": 635,
-     "price": 27.8139,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "day trade: uptrend"
-    },
-    {
-     "date": "2026-12-21",
-     "symbol": "IDEX",
-     "side": "BUY",
-     "qty": 1268,
-     "price": 14.007,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": 0.0,
-     "reason": "day trade: uptrend"
-    },
-    {
-     "date": "2026-12-18",
-     "symbol": "DDRIL",
-     "side": "SELL",
-     "qty": 6031,
-     "price": 3.0785,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": 574.83,
-     "reason": "flat at close"
-    },
-    {
-     "date": "2026-12-18",
-     "symbol": "BORR",
-     "side": "SELL",
-     "qty": 370,
-     "price": 46.6267,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": -47.62,
-     "reason": "flat at close"
-    },
-    {
-     "date": "2026-12-18",
-     "symbol": "DFENS",
-     "side": "SELL",
-     "qty": 1051,
-     "price": 16.9415,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": -185.54,
-     "reason": "flat at close"
-    },
-    {
-     "date": "2026-12-18",
-     "symbol": "IDEX",
-     "side": "SELL",
-     "qty": 1283,
-     "price": 13.993,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": -220.51,
-     "reason": "flat at close"
-    },
-    {
-     "date": "2026-12-18",
-     "symbol": "HUNT",
-     "side": "SELL",
-     "qty": 613,
-     "price": 27.936,
-     "currency": "NOK",
-     "fx": 1.0,
-     "fee": 10,
-     "pnl": -1161.75,
      "reason": "flat at close"
     }
    ],
@@ -7051,13 +7078,17 @@
     [
      "2026-12-21",
      92351.67
+    ],
+    [
+     "2026-12-22",
+     92172.67
     ]
    ],
    "journal": null,
    "llm": null,
-   "vs_benchmark_pct": -10.685,
+   "vs_benchmark_pct": -11.665,
    "error": null,
-   "days": 29,
+   "days": 30,
    "t_vs_benchmark": null,
    "tracking_error_pct": null,
    "excess_annual_pct": null,
@@ -7071,7 +7102,7 @@
  },
  "index": {
   "name": "OSEBX",
-  "return_pct": 1.904,
+  "return_pct": 3.058,
   "curve": [
    [
     "2026-11-10",
@@ -7192,15 +7223,16 @@
    [
     "2026-12-21",
     1.904
+   ],
+   [
+    "2026-12-22",
+    3.058
    ]
   ]
  },
  "data_check": {
-  "date": "2026-12-21",
-  "compared": 252,
-  "mismatched": [
-   "2020",
-   "PROXI"
-  ]
+  "date": "2026-12-22",
+  "compared": 250,
+  "mismatched": []
  }
 }

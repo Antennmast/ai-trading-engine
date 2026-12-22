@@ -539,3 +539,21 @@
 - **DFENS** (FJORD DEFENCE GR) +0.00: Kortsiktig oppgang er sterk, men aksjen er 11 % under toppen og 126-dagers avkastningen er svak.
 - **BORR** (BORR DRILLING) +0.00: Aksjen er 19 % under 52-ukers høy og 126-dagers utviklingen er svak, selv om den har steget siste måned.
 - **APR** (APPEAR) -0.40: Kursen er 50 % under 52-ukershøyden og har falt 42 % over 126 dager, så den kortsiktige oppgangen ser ut som en korreksjon i nedtrend.
+
+## 2026-12-22
+
+- **SNTIA** (SENTIA) +0.40: Fase 2-kontrakt for badeanlegg i Falkenberg støtter oppgangen, og aksjen står på ny høy med god momentum.
+- **NKR** (NEKKAR) +0.30: Holdes på ny høy med sterk 60-dagers avkastning og moderat volatilitet.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Jevn trend over alle horisonter, kurs på 52-ukers høy og rimelig volatilitet.
+- **CMBTO** (CMB.TECH) +0.30: Står på ny høy med god momentum over 5 og 126 dager og relativt lav volatilitet.
+- **GOD** (GOODTECH) +0.30: Jevn trend med nær 60 % avkastning over 126 dager og ny høy, med lav volatilitet.
+- **MORLD** (MORELD) +0.25: Holdes og står nær 52-ukers høy med sterk trend over 126 dager, men uten nye nyheter.
+- **ZAP** (ZAPTEC) +0.25: Pent oppadgående momentum på tvers av perioder og kurs på 52-ukers høy med moderat volatilitet.
+- **GN.CO** (GN STORE NORD) +0.25: Stabil oppgang over 20, 60 og 126 dager og kurs på 52-ukers høy.
+- **MEDI** (MEDISTIM) +0.20: Holdes med jevn oppgang og moderat avstand til toppen, uten nye nyheter å vurdere.
+- **SUBC** (SUBSEA 7) +0.20: Positiv trend og nær 52-ukers høy, men avkastningen over 60 og 126 dager er moderat.
+- **DFENS** (FJORD DEFENCE GR) +0.00: Kraftig rallye på 20 dager, men 13,8 % under 52-ukers høy og svakere trend over 126 dager.
+- **BORR** (BORR DRILLING) +0.00: Kort rekyl fra toppen (16,6 %) og PDMR-transaksjon gir ingen klar retning, selv om 5-dagers avkastningen er sterk.
+- **HUNT** (HUNTER GROUP) -0.05: Ekstremt oppvarmet etter 44 % på 20 dager og 14,6 % på 5 dager, med svært høy volatilitet; overskuddsrisikoen er stor.
+- **DDRIL** (DOLPHIN DRILLING) -0.10: Kursen har steget 53 % på 20 dager og ligger 7,8 % under toppen, noe som tyder på overstrekning.
+- **IDEX** (IDEX BIOMETRICS) -0.10: Svært høy volatilitet og ekstrem 60-dagers avkastning gjør inngang mmindre attraktiv nå.

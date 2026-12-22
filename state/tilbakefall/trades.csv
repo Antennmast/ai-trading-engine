@@ -54,3 +54,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-18,PUBLI,BUY,363,18.5092,NOK,1.0,10,0.0,dip in uptrend (RSI 2); sized by open-risk limit
 2026-12-21,ASSA-B.ST,SELL,29,391.3043,SEK,0.9469,10,36.94,bounce: close above 5-day average
 2026-12-21,SHB-A.ST,SELL,76,155.3223,SEK,0.9469,10,65.22,bounce: close above 5-day average
+2026-12-22,PUBLI,SELL,363,18.8206,NOK,1.0,10,103.01,bounce: close above 5-day average
+2026-12-22,KNEBV.HE,SELL,15,59.8301,EUR,10.62452,10,108.02,bounce: close above 5-day average
+2026-12-22,ESSITY-B.ST,BUY,45,289.7448,SEK,0.9446,10,0.0,dip in uptrend (RSI 10); sized by open-risk limit
