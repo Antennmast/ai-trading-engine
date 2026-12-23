@@ -160,3 +160,28 @@ def test_day_with_an_incomplete_market_is_postponed():
     assert max(df.index[-1] for df in cut.values()) == date(2025, 1, 9) and "NOK" in why
     same, why = drop_incomplete_day(bars, ccy, set(bars), today=date(2025, 1, 11))
     assert max(df.index[-1] for df in same.values()) == last and why == ""      # next day: accept
+
+
+def test_equal_slots_invests_like_momentum_and_keeps_the_rules():
+    from app.strategy import EqualSlots, TrendStrategy
+    bars = {f"S{i:02d}": make_bars([100 * (1.003 + i / 1e4) ** k for k in range(120)]) for i in range(14)}
+    day = list(bars["S00"].index)[-6]
+    small, full = Portfolio(cash=100_000), Portfolio(cash=100_000)
+    go(small, bars, TrendStrategy(), start=day, costs=Costs())
+    rows = go(full, bars, EqualSlots(TrendStrategy()), start=day, costs=Costs())
+    assert len(full.positions) == 10 and rows[-1]["positions_value"] / rows[-1]["equity"] > 0.9
+    assert all(p.stop > 0 for p in full.positions.values())           # stops still in force
+    assert len(small.positions) <= 5
+
+
+def test_return_at_equal_risk_scales_with_volatility():
+    from app.report import risk_adjust
+    moves = [0.01, -0.005, 0.012, -0.004] * 8
+    def curve(k):
+        v, out = 100.0, [["d", 100.0], ["d", 100.0]]
+        for m in moves:
+            v *= 1 + k * m
+            out.append(["d", v])
+        return {"curve": out, "return_pct": (v / 100 - 1) * 100}
+    ref, quarter = curve(1), curve(0.25)
+    assert risk_adjust(quarter, ref)["return_same_risk_pct"] == pytest.approx(ref["return_pct"], rel=0.06)

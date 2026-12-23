@@ -87,7 +87,7 @@ select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid 
     <div class="scroll">
       <table>
         <thead><tr><th>#</th><th>Modell</th><th class="num">Verdi</th><th class="num">Avkastning</th>
-          <th class="num">Mot referanse</th><th class="num">Største fall</th><th class="num">Snitt investert</th><th class="num">Handler</th><th class="num">Kurtasje</th></tr></thead>
+          <th class="num" title="Omregnet til samme kurssvingninger som referansen">Ved lik risiko</th><th class="num">Mot referanse</th><th class="num">Største fall</th><th class="num">Snitt investert</th><th class="num">Handler</th><th class="num">Kurtasje</th></tr></thead>
         <tbody id="rank"></tbody>
       </table>
     </div>
@@ -158,6 +158,7 @@ function render(d) {
       el("td", {}, el("span", { class: "name" }, key(m), el("span", { text: m.name }))),
       el("td", { class: "num", text: nok.format(m.equity) }),
       el("td", { class: "num", text: pct(m.return_pct) }),
+      el("td", { class: "num", text: m.return_same_risk_pct == null ? "–" : pct(m.return_same_risk_pct) }),
       el("td", { class: "num", text: pct(m.vs_benchmark_pct) }),
       el("td", { class: "num", text: pct(m.max_drawdown_pct) }),
       el("td", { class: "num", text: m.avg_invested_pct == null ? "–" : Math.round(m.avg_invested_pct) + " %" }),
@@ -173,8 +174,8 @@ function render(d) {
     el("td", { class: "num", text: "" }),
     el("td", {}, el("span", { class: "name" }, key(idx), el("span", { text: idx.name }))),
     el("td", { class: "num", text: "–" }), el("td", { class: "num", text: pct(idx.return_pct) }),
-    el("td", { class: "num", text: "–" }), el("td", { class: "num", text: "–" }),
-    el("td", { class: "num", text: "–" }), el("td", { class: "num", text: "–" })));
+    el("td", { class: "num", text: "–" }), el("td", { class: "num", text: "–" }), el("td", { class: "num", text: "–" }),
+    el("td", { class: "num", text: "–" }), el("td", { class: "num", text: "–" }), el("td", { class: "num", text: "–" })));
 
   // ---- detail picker ----
   const pick = document.getElementById("pick");

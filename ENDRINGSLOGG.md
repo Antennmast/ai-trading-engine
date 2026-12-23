@@ -136,3 +136,17 @@ Ny avspilling fra 10. november ga samme handler i alle momentummodellene som de 
 - Én modell som feiler stopper ikke lenger de andre.
 - ASK-modellene betaler 0,25 % valutapåslag på utenlandske aksjer (ingen slike kjøp hittil).
 - Rapporten viser hvor stor del av pengene hver modell i snitt har hatt i aksjer.
+
+## 2026-12-23 – modeller med lik risiko, og ny versjon av aksjescore
+
+- Fire nye modeller: Trend 10, Tilbakefall 10, Sentiment 10 og Språkmodell 10. De har samme regler
+  for kjøp, salg og stop som originalene, men fordeler pengene på opptil ti like store plasser
+  (9,7 % hver, som Momentum) i stedet for noen få små posisjoner. Avspilt fra 10. november.
+  Originalene er uendret, så testen fortsetter uten brudd.
+- Ny kolonne «Ved lik risiko»: avkastningen omregnet til samme kurssvingninger som referansen.
+- Språkmodellen vurderer bare aksjer som originalen eier eller kan kjøpe. Språkmodell 10 bruker
+  de samme vurderingene, og beholder andre aksjer til trenden eller stoppen sier selg.
+- Aksjescore er oppgradert til v1.6: innsideinformasjon og kvartalsrapporter ble tidligere kastet
+  på grunn av feil kategori-ID-er, og nye meldinger telte dobbelt. Scorene fra og med
+  23. desember bygger derfor på et bedre nyhetsgrunnlag enn de før. Gjelder Sentiment, Score
+  topp 10 og variantene. Scorer som alt er brukt, er ikke endret.

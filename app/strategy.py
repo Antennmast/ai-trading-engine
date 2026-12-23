@@ -6,7 +6,7 @@ lets a score bypass the risk limits.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field, replace
 from datetime import date as Date
 from typing import Optional
 
@@ -369,4 +369,30 @@ class ScoreRotation:
             if s not in ctx.pf.positions:
                 out[s] = Signal("BUY", weight=0.97 / self.top_n, score=scored[s],
                                 reason=f"top {self.top_n} score ({50 + 50 * scored[s]:.0f})")
+        return out
+
+
+@dataclass
+class EqualSlots:
+    """The same signals as `base`, but with the money spread over `slots` equal positions.
+
+    The risk-sized models hold four or five small positions and mostly cash, so their returns
+    cannot be compared with models that are always invested. Here every buy gets the same
+    share of the portfolio as in Momentum (0.97 / 10). Entry, exit and stop rules are unchanged.
+    """
+    base: object = field(default_factory=TrendStrategy)
+    slots: int = 10
+    intraday = False
+
+    def signals(self, ctx: Context) -> dict[str, Signal]:
+        sigs = self.base.signals(ctx)
+        held = ctx.pf.positions
+        leaving = {o.symbol for o in ctx.pf.pending if o.side == "SELL"}
+        leaving |= {s for s, sig in sigs.items() if sig.action == "SELL" and s in held}
+        waiting = sum(o.side == "BUY" for o in ctx.pf.pending)
+        free = max(self.slots - len([s for s in held if s not in leaving]) - waiting, 0)
+        buys = sorted((s for s, sig in sigs.items() if sig.action == "BUY" and s not in held),
+                      key=lambda s: -sigs[s].score)[:free]
+        out = {s: sig for s, sig in sigs.items() if sig.action != "BUY" or s in held}
+        out.update({s: replace(sigs[s], weight=0.97 / self.slots) for s in buys})
         return out

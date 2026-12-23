@@ -40,7 +40,8 @@ def export_scores(db_path, universe_csv, out_csv, days: int = 30) -> int:
     con = sqlite3.connect(f"file:{Path(db_path).resolve()}?mode=ro", uri=True)
     try:
         cols = {r[1] for r in con.execute("PRAGMA table_info(daily_scores)")}
-        created = "created_at" if "created_at" in cols else "NULL"
+        created = ("COALESCE(updated_at, created_at)" if {"updated_at", "created_at"} <= cols
+                   else "created_at" if "created_at" in cols else "NULL")
         rows = pd.read_sql_query(
             f"SELECT ticker, score_date AS date, total, {created} AS created FROM daily_scores "
             "WHERE score_date >= date('now', ?) ORDER BY score_date, ticker",

@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Optional
 
-from app.strategy import (BuyAndHold, MeanReversion, MomentumRotation, MomentumWithBrake,
+from app.strategy import (BuyAndHold, EqualSlots, MeanReversion, MomentumRotation, MomentumWithBrake,
                           MomentumWithStop, OpenToClose, ScoreRotation, TrendStrategy)
 
 
@@ -49,6 +49,21 @@ MODELS = [
           TrendStrategy(require_score=True), scores_file="signals/scores.csv"),
     Model("sprakmodell", "Språkmodell", "Trend, men en språkmodell (Claude Haiku) avgjør hvilke aksjer som kjøpes. Skriver dagbok.",
           TrendStrategy(require_score=True), scores_file="signals/llm_scores.csv"),
+    # The same four rules as above, but fully invested in ten equal positions, so that the
+    # result can be compared with Momentum and the benchmark (added 2026-12-23).
+    Model("trend10", "Trend 10", "Som Trend, men alltid opptil 10 like store plasser, så nesten alle pengene er i aksjer.",
+          EqualSlots(TrendStrategy()), use_halt=False, variant_of="trend", line_style="dot"),
+    Model("tilbakefall10", "Tilbakefall 10",
+          "Som Tilbakefall, men opptil 10 like store plasser, så nesten alle pengene kan være i aksjer.",
+          EqualSlots(MeanReversion()), use_halt=False, variant_of="tilbakefall", line_style="dot"),
+    Model("sentiment10", "Sentiment 10",
+          "Som Sentiment, men opptil 10 like store plasser, så nesten alle pengene er i aksjer.",
+          EqualSlots(TrendStrategy(require_score=True)), scores_file="signals/scores.csv",
+          use_halt=False, variant_of="sentiment", line_style="dot"),
+    Model("sprakmodell10", "Språkmodell 10",
+          "Som Språkmodell, men opptil 10 like store plasser, så nesten alle pengene kan være i aksjer.",
+          EqualSlots(TrendStrategy(require_score=True)), scores_file="signals/llm_scores.csv",
+          use_halt=False, variant_of="sprakmodell", line_style="dot"),
     Model("scoretopp", "Score topp 10", "Holder de 10 aksjene med høyest aksjescore, bytter månedlig.",
           ScoreRotation(), scores_file="signals/scores.csv", use_halt=False, historical_excess=0.083),
     Model("scoretopp_ask", "Score topp 10 ASK",

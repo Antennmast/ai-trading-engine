@@ -160,6 +160,27 @@ def excess_stats(model: dict, bench: dict | None, historical_excess: float | Non
     return out
 
 
+MIN_DAYS_FOR_RISK = 20
+
+
+def risk_adjust(model: dict, bench: dict | None) -> dict:
+    """Return at the benchmark's risk level (the idea behind Modigliani's M2).
+
+    A model that moves twice as much as the market gets half its return; one that is mostly
+    in cash is scaled up. Cash earns nothing in this simulation, so no interest rate is used.
+    """
+    out = {"volatility_pct": None, "return_same_risk_pct": None}
+    if bench is None or len(model["curve"]) <= MIN_DAYS_FOR_RISK:
+        return out
+    def vol(m):
+        return float(pd.Series([v for _, v in m["curve"]], dtype=float).pct_change().iloc[2:].std())
+    mine, ref = vol(model), vol(bench)
+    if not mine or not ref or mine != mine or ref != ref:
+        return out
+    return {"volatility_pct": round(mine * TRADING_DAYS ** 0.5 * 100, 1),
+            "return_same_risk_pct": round(model["return_pct"] * ref / mine, 2)}
+
+
 def _pct0(v) -> str:
     return "–" if v is None else f"{v:.0f} %"
 
@@ -179,6 +200,7 @@ def write_outputs(summaries: list[dict], state_dir: Path, docs_dir: Path,
     for m in summaries:
         m["vs_benchmark_pct"] = None if ref is None or m["benchmark"] else round(m["return_pct"] - ref, 3)
         m["error"] = errors.get(m["key"])
+        m.update(risk_adjust(m, bench))
         m.update(excess_stats(m, bench, m.get("historical_excess")))
     payload = {
         "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
@@ -196,15 +218,17 @@ def write_outputs(summaries: list[dict], state_dir: Path, docs_dir: Path,
     lines = ["# Lekepenger: modelltesten", "",
              f"Siste børsdag behandlet: **{payload['last_date']}** · startkapital "
              f"{starting_cash:,.0f} {base} per modell".replace(",", " "), "",
-             "| # | Modell | Verdi | Avkastning | Mot referanse | Største fall | Snitt investert | Handler | Kurtasje |",
-             "|---:|---|---:|---:|---:|---:|---:|---:|---:|"]
+             "| # | Modell | Verdi | Avkastning | Ved lik risiko | Mot referanse | Største fall | Snitt investert | Handler | Kurtasje |",
+             "|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for i, m in enumerate(ranked, 1):
+        same = "–" if m["return_same_risk_pct"] is None else f"{m['return_same_risk_pct']:+.1f} %"
         vs = "–" if m["vs_benchmark_pct"] is None else f"{m['vs_benchmark_pct']:+.2f} %"
-        lines.append(f"| {i} | {m['name']} | {m['equity']:,.0f} | {m['return_pct']:+.2f} % | {vs} "
+        lines.append(f"| {i} | {m['name']} | {m['equity']:,.0f} | {m['return_pct']:+.2f} % | {same} | {vs} "
                      f"| {m['max_drawdown_pct']:.2f} % | {_pct0(m.get('avg_invested_pct'))} | {m['fills']} | {m['fees']:,.0f} |".replace(",", " "))
     if payload["index"]:
         lines += ["", f"{payload['index']['name']} (indeks, med utbytte) i samme periode: "
                       f"**{payload['index']['return_pct']:+.2f} %**"]
+    lines += ["", "«Ved lik risiko» er avkastningen omregnet til samme kurssvingninger som referansen."]
     for m in summaries:
         lines += ["", f"## {m['name']}", "", m["blurb"], ""]
         if m["error"]:
