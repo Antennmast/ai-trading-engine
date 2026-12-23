@@ -119,3 +119,20 @@ Våre modeller holder 10 aksjer og har derfor større avvik fra referansen.
   potten reduserte ledige kontanter uten flere handler.
 - Lagt til etter start. 11. november–9. desember er regnet ut i ettertid med tidsriktig
   aksjeliste; ekte fremtidstest fra 11. desember.
+
+## 2026-12-23 – kodegjennomgang
+
+Hele koden er gjennomgått. Handelsreglene er ikke endret, bare feil i hvordan de ble utført.
+Ny avspilling fra 10. november ga samme handler i alle momentummodellene som de bokførte.
+
+- Månedsbyttet venter til alle hjemmemarkedene er åpne. (1. mai er København åpen og Oslo stengt;
+  da ble bare danske aksjer rangert.)
+- Momentum med brems: en helt bremset portefølje venter til neste måned, som beskrevet.
+- Score topp 10 prøver igjen neste dag hvis scorene mangler ved månedsskiftet, ikke neste måned.
+- Splitt og forsinkede utbytter håndteres riktig når flere dager bokføres samtidig.
+- Salgsordrer utløper ikke. Regelen om minst 2 000 kr per kjøp gjelder nå også restkjøp.
+- Språkmodellen ser ikke nyheter fra etter åpningen. Scorer skrevet etter åpningen brukes ikke.
+- En dag der et marked mangler mer enn 20 % av kursene bokføres ikke samme kveld.
+- Én modell som feiler stopper ikke lenger de andre.
+- ASK-modellene betaler 0,25 % valutapåslag på utenlandske aksjer (ingen slike kjøp hittil).
+- Rapporten viser hvor stor del av pengene hver modell i snitt har hatt i aksjer.

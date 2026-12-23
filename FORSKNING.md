@@ -213,3 +213,17 @@ Det at bare 27 aksjer falt ut endret banen mye (2017: −10 % mot +2 %), så for
 | OSEBX (fra mars 2013, 925 000 innbetalt) | 2 378 419 | 11,6 %/år | mai 2021 |
 
 ASK etter skatt ved fullt uttak: 4 319 234. Samme forbehold som over (overlevelsesskjevhet, fast valuta).
+
+### 9d. Rettet 15-årstest (2026-12-23) – erstatter tallene i 9, 9b og 9c
+
+I 13 av månedene var et hjemmemarked stengt første handelsdag (oftest 1. mai), og testen rangerte
+da bare de åpne markedene. Det er rettet. ASK-varianten betaler nå også 0,25 % valutapåslag.
+
+| Variant | Før | Rettet |
+|---|---|---|
+| Momentum 15, Norden | 3 383 942 | 3 214 947 (25,9 %/år) |
+| Momentum 15, ASK | 1 939 600 | 1 543 944 (19,9 %/år), 997 556 etter skatt |
+| Momentum 15, ASK + 5 000 kr/mnd | 6 339 822 | 5 579 094 (18,7 %/år), 3 846 365 etter skatt |
+
+Med 5 000 kr/mnd passeres 1 mill. i april 2018, ikke november 2016. Små endringer flytter
+resultatet mye, så tallene er svært usikre. Overlevelsesskjevheten gjelder fortsatt.
