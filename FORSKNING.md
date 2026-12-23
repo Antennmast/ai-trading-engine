@@ -227,3 +227,10 @@ da bare de åpne markedene. Det er rettet. ASK-varianten betaler nå også 0,25 
 
 Med 5 000 kr/mnd passeres 1 mill. i april 2018, ikke november 2016. Små endringer flytter
 resultatet mye, så tallene er svært usikre. Overlevelsesskjevheten gjelder fortsatt.
+
+## 10. Aksjescorens backtest kjørt på nytt (2026-12-23)
+
+Handler nå dagen etter signalet, ikke på samme sluttkurs. Topp 30, 2018–2026, 30 bp: teknisk score
++6,7 %/år mot lik vekt (t = 1,5, ikke tydelig), før +8,3 % (t = 2,2). Ren momentum 12–1: +8,5 %/år
+(t = 2,0). Måledagene er også forskjøvet, så hele endringen skyldes ikke rettelsen. RSI og OBV har ingen
+målbar effekt (t = 0,7 og −1,0). Nyhetsdelen (25 av 100 poeng) kan ikke backtestes.

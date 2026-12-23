@@ -21,7 +21,7 @@ class Model:
     ask_only: bool = False       # only shares allowed on a Norwegian aksjesparekonto (ASK)
     variant_of: Optional[str] = None
     # Annual excess return over the equal-weight benchmark found in aksjescore's backtest
-    # (2018-2026, top 30, 30 bp costs). Used to test whether the live result still fits.
+    # (2018-2026, top 30, 30 bp costs, traded the day after the signal; rerun 2026-12-23). Used to test whether the live result still fits.
     historical_excess: Optional[float] = None
     line_style: Optional[str] = None   # dashboard: "dot" draws the line dotted
 
@@ -65,11 +65,11 @@ MODELS = [
           EqualSlots(TrendStrategy(require_score=True)), scores_file="signals/llm_scores.csv",
           use_halt=False, variant_of="sprakmodell", line_style="dot"),
     Model("scoretopp", "Score topp 10", "Holder de 10 aksjene med høyest aksjescore, bytter månedlig.",
-          ScoreRotation(), scores_file="signals/scores.csv", use_halt=False, historical_excess=0.083),
+          ScoreRotation(), scores_file="signals/scores.csv", use_halt=False, historical_excess=0.067),
     Model("scoretopp_ask", "Score topp 10 ASK",
           "Som Score topp 10, men bare aksjer som kan eies på aksjesparekonto, og med kurtasje som hos norsk megler.",
           ScoreRotation(), scores_file="signals/scores.csv", use_halt=False, ask_only=True,
-          variant_of="scoretopp", historical_excess=0.083),
+          variant_of="scoretopp", historical_excess=0.067),
     Model("momentum_ask", "Momentum ASK",
           "Som Momentum, men bare aksjer som kan eies på aksjesparekonto, og med kurtasje som hos norsk megler.",
           MomentumRotation(), use_halt=False, ask_only=True, variant_of="momentum", historical_excess=0.085),
