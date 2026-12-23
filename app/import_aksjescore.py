@@ -15,25 +15,53 @@ from pathlib import Path
 import pandas as pd
 
 
+def next_open(day: str):
+    """09:00 Oslo time on the next weekday: when orders decided on `day` are filled."""
+    from datetime import datetime, time, timedelta
+    from zoneinfo import ZoneInfo
+    d = datetime.fromisoformat(day).date() + timedelta(days=1)
+    while d.weekday() >= 5:
+        d += timedelta(days=1)
+    return datetime.combine(d, time(9, 0), ZoneInfo("Europe/Oslo"))
+
+
+def known_before_open(day: str, stamp) -> bool:
+    """True if something stamped `stamp` (UTC) was known before the orders of `day` were filled."""
+    if not stamp:
+        return True
+    ts = pd.to_datetime(str(stamp), utc=True, errors="coerce")
+    return True if pd.isna(ts) else ts < pd.Timestamp(next_open(str(day)[:10]))
+
+
 def export_scores(db_path, universe_csv, out_csv, days: int = 30) -> int:
     uni = pd.read_csv(universe_csv, dtype={"symbol": str})
     uni = uni[uni["enabled"].astype(str).str.lower() == "true"]
     by_ticker = dict(zip(uni["yahoo_ticker"], uni["symbol"]))
     con = sqlite3.connect(f"file:{Path(db_path).resolve()}?mode=ro", uri=True)
     try:
+        cols = {r[1] for r in con.execute("PRAGMA table_info(daily_scores)")}
+        created = "created_at" if "created_at" in cols else "NULL"
         rows = pd.read_sql_query(
-            "SELECT ticker, score_date AS date, total FROM daily_scores "
+            f"SELECT ticker, score_date AS date, total, {created} AS created FROM daily_scores "
             "WHERE score_date >= date('now', ?) ORDER BY score_date, ticker",
             con, params=(f"-{int(days)} days",))
     finally:
         con.close()
     rows = rows[rows["ticker"].isin(by_ticker) & rows["total"].between(0, 100)]
+    # A score written after the next open cannot have been used for that day's orders.
+    rows = rows[[known_before_open(d, c) for d, c in zip(rows["date"], rows["created"])]]
     out = pd.DataFrame({
         "symbol": rows["ticker"].map(by_ticker),
         "date": rows["date"],
         "score": ((rows["total"] - 50) / 50).round(4),
     })
     Path(out_csv).parent.mkdir(parents=True, exist_ok=True)
+    # Keep what was exported before: scores are a record of what was known at the time, and a
+    # model added later is replayed from the start of the test.
+    if Path(out_csv).exists() and Path(out_csv).stat().st_size:
+        old = pd.read_csv(out_csv, dtype={"symbol": str, "date": str})
+        out = pd.concat([old, out]).drop_duplicates(["symbol", "date"], keep="first")
+    out = out.sort_values(["date", "symbol"])
     out.to_csv(out_csv, index=False)
     return len(out)
 

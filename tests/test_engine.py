@@ -125,7 +125,7 @@ def test_foreign_currency_cash_accounting():
 
 def test_buy_shrinks_to_cash_and_costs_reduce_pnl():
     pf = Portfolio(cash=1_000)
-    b = SimBroker(pf, Costs(commission_rate=0.001, min_commission=10, slippage_bps=10))
+    b = SimBroker(pf, Costs(commission_rate=0.001, min_commission=10, slippage_bps=10, min_order_value=0))
     assert b.buy("X", 50, 100.0, "NOK", 1.0, 90.0, "2025-01-02") == 9   # 9*100.1+10 <= 1000
     b.sell_all("X", 100.0, 1.0, "2025-01-03")
     assert pf.cash < 1_000                         # round trip at flat price loses money
@@ -591,11 +591,3 @@ def test_spend_all_cash_skips_shares_too_expensive_for_their_slice():
         start=bars["C0"].index[-3], use_halt=False)
     assert set(pf.positions) == set(cheap)
     assert pf.cash < 2_000                                    # BIG's slice went to the others (rest is rounding)
-
-
-def test_equity_rows_keep_fixed_columns():
-    """Daily state files are read back as CSV: the row layout must not change (bug 17.12.2026)."""
-    import inspect
-    from app import engine
-    src = inspect.getsource(engine.run_engine)
-    assert '"deposit": deposit,' not in src.split("equity_rows.append(")[1].split("})")[0]

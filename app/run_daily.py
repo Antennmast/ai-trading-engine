@@ -8,13 +8,16 @@
 from __future__ import annotations
 
 import argparse
+import os
 import traceback
 from datetime import date as Date, datetime
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
-from app.data.providers import (MARKET_TZ, CsvProvider, YahooProvider, equal_weight_index,
+from app.data.providers import (MARKET_TZ, CsvProvider, YahooProvider, drop_incomplete_day,
+                                equal_weight_index,
                                 last_completed_bar_date, liquid_symbols)
 from app.engine import Instrument, run_engine
 from app.import_aksjescore import compare_closes
@@ -27,7 +30,21 @@ from app.sim_broker import Costs, SimBroker
 from app.strategy import ScoreBook
 
 
-MAX_BOOKED_AGE_DAYS = 3     # Friday's close is 3 days old on Monday; more means a missed day
+MAX_BOOKED_WEEKDAYS = 3     # weekdays since the last booked day; Easter and Christmas give up to 3
+
+
+def finish(problem: str) -> None:
+    """Report a problem found AFTER the healthy models were booked.
+
+    In GitHub Actions the state must be committed first and the run failed afterwards (the
+    workflow does that), so one broken model does not stop the other twelve.
+    """
+    out = os.getenv("GITHUB_OUTPUT")
+    if not out:
+        raise SystemExit(problem)
+    print(f"[problem] {problem}")
+    with open(out, "a") as fh:
+        fh.write("problem=" + " ".join(problem.split()) + "\n")
 
 
 def load_universe(path: Path):
@@ -105,6 +122,13 @@ def main() -> None:
     print(f"[universe] {len(tradable)} of {len(instruments)} instruments pass the liquidity filter")
     if not tradable:
         raise SystemExit("No instrument passes the liquidity filter; state left untouched.")
+    if args.provider == "yahoo" and not args.backtest:
+        bars, why = drop_incomplete_day(bars, {s: i.currency for s, i in instruments.items()},
+                                        tradable, datetime.now(MARKET_TZ).date())
+        if why:
+            print(f"[data] postponed {why}; a later run will book it")
+            tradable = liquid_symbols(bars, {s: fx[i.currency] for s, i in instruments.items()},
+                                      min_turnover=cfg.min_turnover, min_price=cfg.min_price)
     free = Costs(commission_rate=0, min_commission=0, slippage_bps=0)
     tradable_ask = tradable & ask_ok
     foreign_tax = {c: cfg.ask_foreign_dividend_withholding
@@ -166,6 +190,9 @@ def main() -> None:
         print(f"[check] {check['date']}: {check['compared'] - len(check['mismatched'])} of "
               f"{check['compared']} closes agree with aksjescore"
               + (f"; differ: {check['mismatched'][:8]}" if check["mismatched"] else ""))
+        if check["compared"] >= 50 and len(check["mismatched"]) > 0.1 * check["compared"]:
+            raise SystemExit(f"Data check failed: {len(check['mismatched'])} of {check['compared']} closes "
+                             f"differ from aksjescore on {check['date']}; state left untouched.")
 
     # The language-model agent scores candidates before the models run (once per bar date).
     llm_model = next((m for m in models if m.key == "sprakmodell"), None)
@@ -208,10 +235,17 @@ def main() -> None:
                                   market=markets, dividend_tax=m_tax, start=replay_from,
                                   apply_splits=replay_from is None)
                 if rows:
-                    # portfolio.json is written last: if a step fails the next run redoes the day
-                    append_csv(d / "trades.csv", broker.trades)
-                    append_csv(d / "equity.csv", rows)
-                    pf.save(d / "portfolio.json")
+                    # All three files or none: the other models are committed even if this fails.
+                    files = [d / "trades.csv", d / "equity.csv"]
+                    before = {f: f.read_bytes() if f.exists() else None for f in files}
+                    try:
+                        append_csv(files[0], broker.trades)
+                        append_csv(files[1], rows)
+                        pf.save(d / "portfolio.json")
+                    except Exception:
+                        for f, content in before.items():
+                            f.unlink(missing_ok=True) if content is None else f.write_bytes(content)
+                        raise
                 print(f"[{m.key}] {len(rows)} new bar(s), {len(broker.trades)} fill(s)")
             except Exception as exc:                # one broken model must not stop the others
                 traceback.print_exc()
@@ -223,18 +257,15 @@ def main() -> None:
                         {"total": len(instruments), "tradable": len(tradable)},
                         index=(cfg.index_name, index_close), data_check=check)[:1500])
     if errors:
-        raise SystemExit(f"Models failed: {', '.join(errors)}")
+        return finish(f"Models failed: {', '.join(errors)}")
     # Quiet failures: a run that books nothing still "succeeds", so check the outcome.
     booked = [m["last_date"] for m in summaries if m["last_date"]]
     if args.provider == "yahoo" and booked:
         today = datetime.now(MARKET_TZ).date()
-        age = (today - Date.fromisoformat(min(booked))).days
-        if age > MAX_BOOKED_AGE_DAYS:
-            raise SystemExit(f"Stale: a model was last booked {min(booked)}, {age} days ago. "
-                             "Prices are not arriving (or the exchanges have had a long holiday).")
-    if check and check["compared"] >= 50 and len(check["mismatched"]) > 0.1 * check["compared"]:
-        raise SystemExit(f"Data check failed: {len(check['mismatched'])} of {check['compared']} closes "
-                         f"differ from aksjescore on {check['date']}.")
+        age = int(np.busday_count(min(booked), today))
+        if age > MAX_BOOKED_WEEKDAYS:
+            finish(f"Stale: a model was last booked {min(booked)}, {age} weekdays ago. "
+                   "Prices are not arriving (or the exchanges have had a long holiday).")
 
 
 if __name__ == "__main__":

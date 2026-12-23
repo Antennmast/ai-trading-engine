@@ -122,6 +122,15 @@ def parse_chart(payload: dict, closes_only: bool = False, now_ts: float | None =
     splits = {day(e["date"]): float(e["numerator"]) / float(e["denominator"])
               for e in (events.get("splits") or {}).values()
               if e.get("numerator") and e.get("denominator")}
+    def attach(events_by_day: dict, days: list, merge) -> dict:
+        """Move an event whose own day has no usable bar to the next day that has one."""
+        out: dict = {}
+        for d0, value in sorted(events_by_day.items()):
+            nxt = next((d for d in days if d >= d0), None)
+            if nxt is not None and days[0] <= d0:
+                out[nxt] = merge(out[nxt], value) if nxt in out else value
+        return out
+
     rows, index = [], []
     cols = [quote.get(k) or [None] * len(stamps) for k in ("open", "high", "low", "close", "volume")]
     for ts, o, h, l, c, v in zip(stamps, *cols):
@@ -134,7 +143,12 @@ def parse_chart(payload: dict, closes_only: bool = False, now_ts: float | None =
         d = day(ts)
         index.append(d)
         rows.append({"open": float(o), "high": float(h), "low": float(l), "close": float(c),
-                     "volume": float(v or 0), "dividends": divs.get(d, 0.0), "splits": splits.get(d, 0.0)})
+                     "volume": float(v or 0), "dividends": 0.0, "splits": 0.0})
+    if index:
+        days = sorted(set(index))
+        divs, splits = attach(divs, days, lambda a, b: a + b), attach(splits, days, lambda a, b: a * b)
+        for d, row in zip(index, rows):
+            row["dividends"], row["splits"] = divs.get(d, 0.0), splits.get(d, 0.0)
     df = pd.DataFrame(rows, index=index, columns=COLUMNS + ["dividends", "splits"])
     return df[~pd.Index(df.index).duplicated(keep="last")].sort_index()
 
@@ -234,6 +248,30 @@ def liquid_symbols(bars: dict[str, pd.DataFrame], fx_by_symbol: dict[str, float]
         if turnover >= min_turnover and float(tail["close"].iloc[-1]) >= min_price:
             ok.add(sym)
     return ok
+
+
+def drop_incomplete_day(bars: dict[str, pd.DataFrame], currency: dict[str, str], symbols: set[str],
+                        today: Date, min_share: float = 0.8) -> tuple[dict[str, pd.DataFrame], str]:
+    """Postpone today's bars if any home market is missing many of them.
+
+    A day is booked once and never redone, so booking it on half the prices would skip stops
+    and signals for good. Later runs the same evening try again; from the next day on the
+    data is accepted as it is (a market may have been closed for a holiday).
+    Returns (bars, reason); reason is "" when nothing was dropped.
+    """
+    newest = max((df.index[-1] for df in bars.values()), default=None)
+    if newest is None or newest < today:
+        return bars, ""
+    short = []
+    for ccy in sorted({currency[s] for s in symbols if s in bars}):
+        mine = [s for s in symbols if s in bars and currency[s] == ccy]
+        have = sum(bars[s].index[-1] == newest for s in mine)
+        if len(mine) >= 5 and have < min_share * len(mine):
+            short.append(f"{ccy} {have}/{len(mine)}")
+    if not short:
+        return bars, ""
+    cut = {s: (df.iloc[:-1] if df.index[-1] == newest else df) for s, df in bars.items()}
+    return {s: df for s, df in cut.items() if len(df)}, f"{newest}: only " + ", ".join(short) + " have a price"
 
 
 def equal_weight_index(bars: dict[str, pd.DataFrame], symbols) -> pd.Series | None:

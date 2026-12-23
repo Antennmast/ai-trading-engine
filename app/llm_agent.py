@@ -17,9 +17,10 @@ from pathlib import Path
 import pandas as pd
 
 from app.data.providers import total_return_view
+from app.import_aksjescore import known_before_open
 from app.strategy import TrendStrategy
 
-SYSTEM = """You are the analyst in a play-money trading experiment on Oslo Børs shares.
+SYSTEM = """You are the analyst in a play-money trading experiment on Nordic shares.
 Each share below is already in an uptrend. A separate rule engine sizes positions and sets
 stops; your only job is to say how attractive each share looks for a holding period of a
 few days to a few weeks.
@@ -64,7 +65,10 @@ def pick_candidates(bars, tradable, held, asof: Date, max_n: int) -> list[str]:
 
 
 def recent_headlines(db_path, tickers: dict[str, str], asof: Date, days: int = 7, per: int = 4) -> dict:
-    """Optional news titles from an aksjescore database: symbol -> [titles]."""
+    """Optional news titles from an aksjescore database: symbol -> [titles].
+
+    A late run can happen after the next open, so headlines from after it are left out.
+    """
     if not db_path or not Path(db_path).exists():
         return {}
     by_ticker = {t: s for s, t in tickers.items()}
@@ -79,8 +83,10 @@ def recent_headlines(db_path, tickers: dict[str, str], asof: Date, days: int = 7
         con.close()
     except sqlite3.Error:
         return {}
-    for ticker, title, _ in rows:
+    for ticker, title, stamp in rows:
         sym = by_ticker.get(ticker)
+        if sym and not known_before_open(asof.isoformat(), stamp):
+            continue
         if sym and len(out.setdefault(sym, [])) < per:
             out[sym].append(str(title)[:160])
     return out

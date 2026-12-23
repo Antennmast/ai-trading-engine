@@ -39,6 +39,8 @@ class Portfolio:
     last_equity: Optional[float] = None       # equity at close of last_date
     last_prices: dict[str, float] = field(default_factory=dict)  # local ccy
     last_price_dates: dict[str, str] = field(default_factory=dict)
+    # Last day a monthly model could have rebalanced: all home markets open, scores available.
+    last_full_date: Optional[str] = None
 
     # ---- persistence -------------------------------------------------
     @classmethod
@@ -55,6 +57,7 @@ class Portfolio:
             last_equity=raw.get("last_equity"),
             last_prices=raw.get("last_prices", {}),
             last_price_dates=raw.get("last_price_dates", {}),
+            last_full_date=raw.get("last_full_date"),
         )
 
     def save(self, path: Path) -> None:

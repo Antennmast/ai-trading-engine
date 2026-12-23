@@ -87,7 +87,7 @@ select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid 
     <div class="scroll">
       <table>
         <thead><tr><th>#</th><th>Modell</th><th class="num">Verdi</th><th class="num">Avkastning</th>
-          <th class="num">Mot referanse</th><th class="num">Største fall</th><th class="num">Handler</th><th class="num">Kurtasje</th></tr></thead>
+          <th class="num">Mot referanse</th><th class="num">Største fall</th><th class="num">Snitt investert</th><th class="num">Handler</th><th class="num">Kurtasje</th></tr></thead>
         <tbody id="rank"></tbody>
       </table>
     </div>
@@ -160,6 +160,7 @@ function render(d) {
       el("td", { class: "num", text: pct(m.return_pct) }),
       el("td", { class: "num", text: pct(m.vs_benchmark_pct) }),
       el("td", { class: "num", text: pct(m.max_drawdown_pct) }),
+      el("td", { class: "num", text: m.avg_invested_pct == null ? "–" : Math.round(m.avg_invested_pct) + " %" }),
       el("td", { class: "num", text: String(m.fills) }),
       el("td", { class: "num", text: nok.format(m.fees) }));
     const go = () => { pick.value = m.key; showDetail(m, d); document.getElementById("detail").scrollIntoView({ behavior: "smooth" }); };

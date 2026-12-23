@@ -78,6 +78,7 @@ jobs:
         if: github.event_name != 'push' && steps.aksjescore.outcome == 'success'
         run: python -m app.import_aksjescore _aksjescore/pipeline/aksjescore.db
       - name: Advance simulated portfolio
+        id: advance
         if: github.event_name != 'push'
         run: python -m app.run_daily --provider yahoo
       - name: Commit state
@@ -116,16 +117,25 @@ jobs:
       - name: Show report
         if: github.event_name != 'push'
         run: cat state/REPORT.md >> "$GITHUB_STEP_SUMMARY" || true
+      # A broken model or stale prices: the healthy models are saved above, now fail the run.
+      - name: Fail if the run reported a problem
+        if: github.event_name != 'push' && steps.advance.outputs.problem != ''
+        env:
+          PROBLEM: ${{ steps.advance.outputs.problem }}
+        run: |
+          echo "$PROBLEM"
+          exit 1
       # Alert: a failed scheduled or manual run opens (or updates) an issue, which GitHub
       # e-mails to the repository owner.
       - name: Alert on failure
         if: failure() && github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
+          PROBLEM: ${{ steps.advance.outputs.problem }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           title="Daglig kjøring feilet"
-          body="Den daglige kjøringen feilet $(date -u +%F). Porteføljene er ikke oppdatert. Logg: $RUN_URL"
+          body="Den daglige kjøringen feilet $(date -u +%F). ${PROBLEM:-Porteføljene er ikke oppdatert.} Logg: $RUN_URL"
           number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title $title" --json number --jq '.[0].number')
           if [ -n "$number" ]; then
             gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "$body"

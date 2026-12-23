@@ -12,9 +12,14 @@ class Costs:
     min_commission: float = 10.0        # base currency per order
     slippage_bps: float = 5.0           # adverse price move on every fill
     min_order_value: float = 2000.0     # smaller buys are skipped: the minimum fee would eat them
+    fx_spread: float = 0.0              # broker's currency-exchange charge on shares not in base currency
 
     def commission(self, value_base: float) -> float:
         return max(value_base * self.commission_rate, self.min_commission)
+
+    def fee(self, value_base: float, foreign: bool) -> float:
+        """Commission plus, for foreign shares, the currency-exchange charge."""
+        return self.commission(value_base) + (value_base * self.fx_spread if foreign else 0.0)
 
 
 class SimBroker:
@@ -26,18 +31,22 @@ class SimBroker:
     def buy(self, symbol, qty, price, currency, fx, stop, date, reason="") -> int:
         """Buy up to qty at price (local ccy). Shrinks qty to fit cash. Returns filled qty."""
         px = price * (1 + self.costs.slippage_bps / 1e4)
+        foreign = currency != self.pf.base_currency
         if float(qty).is_integer():
             while qty > 0:
                 value = qty * px * fx
-                fee = self.costs.commission(value)
+                fee = self.costs.fee(value, foreign)
                 if value + fee <= self.pf.cash:
                     break
                 qty -= 1
+            # Too little cash left for a sensible order (the minimum fee would eat it).
+            if qty > 0 and self.costs.min_commission > 0 and value < self.costs.min_order_value:
+                return 0
         else:                                   # fractional shares (benchmark only)
-            fee = self.costs.commission(qty * px * fx)
+            fee = self.costs.fee(qty * px * fx, foreign)
             qty = round(min(qty, max(self.pf.cash - fee, 0.0) / (px * fx)), 4)
             value = qty * px * fx
-            fee = self.costs.commission(value)
+            fee = self.costs.fee(value, foreign)
             if value + fee > self.pf.cash:
                 qty = 0
         if qty <= 0:
@@ -61,7 +70,7 @@ class SimBroker:
             return 0
         px = price * (1 - self.costs.slippage_bps / 1e4)
         value = pos.qty * px * fx
-        fee = self.costs.commission(value)
+        fee = self.costs.fee(value, pos.currency != self.pf.base_currency)
         self.pf.cash += value - fee
         pnl = (px - pos.avg_price) * pos.qty * fx - fee   # entry fee already paid from cash
         self._log(date, symbol, "SELL", pos.qty, px, pos.currency, fx, fee, pnl, reason)

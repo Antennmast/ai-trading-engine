@@ -126,6 +126,7 @@ class Context:
     universe_size: int = 0
     market: object = None               # index closes up to `day`: one Series, or {currency: Series}
     currency: dict = None               # symbol -> currency (home market)
+    deferred: bool = False              # a monthly strategy sets this to try again the next day
 
 
 def rsi(close: pd.Series, n: int = 2) -> float:
@@ -166,6 +167,7 @@ class MomentumRotation:
     top_n: int = 10
     spend_all_cash: bool = False     # True: new buys share the whole pot (cash + sells + dividends)
     intraday = False
+    monthly = True                   # only decides on days when all home markets are open
 
     def active(self, day, prev_day, pf) -> bool:
         """Days on which signals() can return anything; lets the engine skip the rest."""
@@ -204,6 +206,10 @@ class MomentumWithBrake(MomentumRotation):
     sma: int = 200
     band: float = 0.01
 
+    def active(self, day, prev_day, pf) -> bool:
+        # A fully braked portfolio is empty, but must still wait for the next month.
+        return prev_day is None or prev_day.month != day.month
+
     def _state(self, series) -> tuple[bool, bool]:
         """(braked, clearly_above) for one index series."""
         if series is None or len(series) < self.sma:
@@ -212,12 +218,10 @@ class MomentumWithBrake(MomentumRotation):
         return level < avg, level >= avg * (1 + self.band)
 
     def signals(self, ctx: Context) -> dict[str, Signal]:
+        if not self.active(ctx.day, ctx.prev_day, ctx.pf):
+            return {}
         if ctx.market is None:
             return super().signals(ctx)
-        new_month = ctx.prev_day is not None and ctx.prev_day.month != ctx.day.month
-        empty = not ctx.pf.positions and not ctx.pf.pending
-        if not (new_month or empty):
-            return {}
         ccy = ctx.currency or {}
         per_market = ctx.market if isinstance(ctx.market, dict) else None
 
@@ -346,6 +350,7 @@ class ScoreRotation:
     """
     top_n: int = 10
     intraday = False
+    monthly = True
 
     def signals(self, ctx: Context) -> dict[str, Signal]:
         new_month = ctx.prev_day is not None and ctx.prev_day.month != ctx.day.month
@@ -354,7 +359,8 @@ class ScoreRotation:
             return {}
         scored = {s: ctx.scores.get(s, ctx.day) for s in ctx.hist}
         scored = {s: v for s, v in scored.items() if v is not None}
-        if len(scored) < self.top_n:            # no fresh scores: do nothing rather than guess
+        if len(scored) < self.top_n:            # no fresh scores: wait rather than guess
+            ctx.deferred = True                 # and try again tomorrow, not next month
             return {}
         winners = sorted(scored, key=scored.get, reverse=True)[: self.top_n]
         out = {s: Signal("SELL", reason="dropped out of top scores")

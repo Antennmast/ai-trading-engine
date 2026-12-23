@@ -11,6 +11,7 @@ and a date is processed at most once, so re-running the job is harmless.
 """
 from __future__ import annotations
 
+from collections import Counter
 from dataclasses import dataclass
 from datetime import date as Date
 from typing import Optional
@@ -23,7 +24,7 @@ from app.risk import RiskLimits, daily_loss_breached, size_position
 from app.sim_broker import SimBroker
 from app.strategy import Context, ScoreBook, TrendStrategy
 
-ORDER_TTL_DAYS = 5      # queued orders expire if the symbol does not trade
+ORDER_TTL_DAYS = 5      # queued buys expire if the symbol does not trade (sells never do)
 STALE_DAYS = 10         # a held share without prices this long is closed at its last price
 
 
@@ -35,6 +36,28 @@ class Instrument:
 
 def _d(s: str) -> Date:
     return Date.fromisoformat(s)
+
+
+def open_market_days(bars: dict[str, pd.DataFrame], instruments: dict[str, Instrument],
+                     all_dates: list[Date]) -> set[Date]:
+    """Days when every home market traded.
+
+    On 1 May, for example, Copenhagen is open and Oslo closed. A monthly re-rank on such a
+    day would only see the open market's shares and fill the portfolio with them. A market
+    counts as open when at least half as many of its shares have a bar as on its best day
+    in the last ten. Markets with fewer than five shares are ignored.
+    """
+    counts: dict[str, Counter] = {}
+    for sym, df in bars.items():
+        if sym in instruments:
+            counts.setdefault(instruments[sym].currency, Counter()).update(df.index)
+    full = set()
+    for i, day in enumerate(all_dates):
+        recent = all_dates[max(i - 10, 0):i + 1]
+        if all(c[day] >= 0.5 * best for c in counts.values()
+               if (best := max(c[d] for d in recent)) >= 5):
+            full.add(day)
+    return full
 
 
 def run_engine(
@@ -70,6 +93,26 @@ def run_engine(
         dates = all_dates[-1:]              # first live run: start from the latest bar
 
     prev_day = _d(pf.last_date) if pf.last_date else None
+    # Monthly models compare months between days on which they could actually decide.
+    monthly = getattr(strategy, "monthly", False)
+    full_days = open_market_days(bars, instruments, all_dates) if monthly else set()
+    prev_full = _d(pf.last_full_date) if pf.last_full_date else prev_day
+
+    def last_seen(sym) -> Date:
+        """Newest day whose bar has already been processed for a held share."""
+        return _d(pf.last_price_dates.get(sym) or pf.positions[sym].entry_date)
+
+    # Yahoo's prices are already adjusted for every split up to now, including those on later
+    # days in this batch, so the holdings are converted before the first day is processed.
+    if apply_splits and dates:
+        for sym in set(pf.positions) | {o.symbol for o in pf.pending}:
+            df = bars.get(sym)
+            if df is None or "splits" not in df.columns:
+                continue
+            since = last_seen(sym) if sym in pf.positions else prev_day
+            for d, ratio in df.loc[df["splits"] > 0, "splits"].items():
+                if (since is None or d > since) and d <= dates[-1]:
+                    broker.split(sym, float(ratio))
     equity_rows: list[dict] = []
     tradable_fn = tradable if callable(tradable) else (lambda _day: tradable)
     for day in dates:
@@ -81,10 +124,16 @@ def run_engine(
 
         # 0. corporate actions on this date, before anything trades -----------
         for sym, bar in today.items():
-            ratio = float(bar.get("splits", 0) or 0)
-            if apply_splits and ratio > 0 and ratio != 1:
-                broker.split(sym, ratio)
             div = float(bar.get("dividends", 0) or 0)
+            if sym in pf.positions and "dividends" in bars[sym].columns:
+                # Include ex-dates on bars that Yahoo delivered after that day was booked.
+                since = last_seen(sym)
+                recent = bars[sym]["dividends"].loc[:day].iloc[-30:]
+                div = float(sum(v for d, v in recent.items() if since < d <= day))
+            elif div > 0:                       # ordered before the ex-date, bought after it
+                for o in pf.pending:
+                    if o.symbol == sym and o.side == "BUY" and o.stop > div:
+                        o.stop = round(o.stop - div, 4)
             # a 'dividend' above half the share price is treated as bad data and ignored
             if 0 < div < 0.5 * float(bar["close"]) and sym in pf.positions:   # held before ex-date
                 pos = pf.positions[sym]
@@ -101,7 +150,9 @@ def run_engine(
         for o in sorted(pf.pending, key=lambda o: o.side != "SELL"):
             bar = today.get(o.symbol)
             if bar is None:
-                if (day - _d(o.created)).days <= ORDER_TTL_DAYS:
+                if o.side == "SELL" and o.symbol in pf.positions:
+                    still_pending.append(o)
+                elif o.side == "BUY" and (day - _d(o.created)).days <= ORDER_TTL_DAYS:
                     still_pending.append(o)
                 continue
             inst = instruments[o.symbol]
@@ -159,8 +210,15 @@ def run_engine(
 
         # 4. signals for the next open ---------------------------------------
         queued = {o.symbol for o in pf.pending}
-        if hasattr(strategy, "active") and not strategy.active(day, prev_day, pf):
+        decided_before = prev_full if monthly else prev_day
+        can_decide = not monthly or day in full_days
+        if not can_decide or (hasattr(strategy, "active")
+                              and not strategy.active(day, decided_before, pf)):
             prev_day = day                      # nothing to decide today (e.g. mid-month)
+            if can_decide:
+                prev_full, pf.last_full_date = day, iso
+            elif pf.last_full_date is None and prev_full:
+                pf.last_full_date = prev_full.isoformat()
             pf.last_date, pf.last_equity = iso, equity
             continue
         hist = {s: bars[s].loc[:day] for s in today            # only symbols with a fresh bar
@@ -173,7 +231,7 @@ def run_engine(
             return series[[d <= day for d in series.index]]
         seen = None if market is None else (
             {c: upto(m) for c, m in market.items()} if isinstance(market, dict) else upto(market))
-        ctx = Context(day, prev_day, hist, pf, scores, n_universe, seen,
+        ctx = Context(day, decided_before, hist, pf, scores, n_universe, seen,
                       {s: i.currency for s, i in instruments.items()})
         candidates = []
         for sym, sig in strategy.signals(ctx).items():
@@ -192,6 +250,12 @@ def run_engine(
             open_risk = pf.open_risk(fx)
             n_open = len(pf.positions)
             cash = pf.cash
+            for o in pf.pending:                # buys still waiting from an earlier day
+                if o.side == "BUY" and o.symbol in pf.last_prices:
+                    px, rate = pf.last_prices[o.symbol], fx[instruments[o.symbol].currency]
+                    open_risk += max(px - o.stop, 0.0) * o.qty * rate if o.stop > 0 else 0.0
+                    cash -= px * o.qty * rate
+                    n_open += 1
             pot_scale = 1.0
             if getattr(strategy, "spend_all_cash", False):
                 # The whole pot (cash incl. dividends + what today's sells will bring in) is
@@ -236,6 +300,10 @@ def run_engine(
                 n_open += 1
 
         prev_day = day
+        if not ctx.deferred:
+            prev_full, pf.last_full_date = day, iso
+        elif pf.last_full_date is None and prev_full:
+            pf.last_full_date = prev_full.isoformat()
         pf.last_date, pf.last_equity = iso, equity
 
     return equity_rows

@@ -28,6 +28,7 @@ ask:
   min_commission: 29
   slippage_bps: 5
   min_order_value: 2000
+  fx_spread: 0.0025            # currency exchange when buying or selling foreign shares (Nordnet, ASK)
   foreign_dividend_withholding: 0.15
 
 universe:

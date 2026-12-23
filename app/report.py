@@ -16,8 +16,14 @@ def append_csv(path: Path, rows: list[dict]) -> None:
         return
     path.parent.mkdir(parents=True, exist_ok=True)
     new = not path.exists()
+    fields = list(rows[0].keys())
+    if not new:
+        with path.open(newline="") as fh:
+            header = next(csv.reader(fh), [])
+        if header and header != fields:         # would make the file unreadable (2026-12-17)
+            raise ValueError(f"{path.name}: columns {fields} do not match the file's {header}")
     with path.open("a", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        w = csv.DictWriter(fh, fieldnames=fields)
         if new:
             w.writeheader()
         w.writerows(rows)
@@ -58,6 +64,7 @@ def model_summary(model, state_dir: Path, pf: Portfolio, fx: dict, starting_cash
         "equity": round(eq, 2), "cash": round(pf.cash, 2),
         "return_pct": round((eq / starting_cash - 1) * 100, 3),
         "max_drawdown_pct": round(st["max_drawdown_pct"], 3),
+        "avg_invested_pct": _avg_invested(curve),
         "fills": st["fills"], "closed_trades": st["closed_trades"],
         "win_rate_pct": None if st["win_rate_pct"] is None else round(st["win_rate_pct"], 1),
         "fees": round(st["fees"], 2), "dividends": round(st["dividends"], 2),
@@ -74,6 +81,13 @@ def model_summary(model, state_dir: Path, pf: Portfolio, fx: dict, starting_cash
         "journal": _last_journal(d / "journal.md"),
         "llm": _llm_usage(d / "llm_usage.csv"),
     }
+
+
+def _avg_invested(curve: pd.DataFrame) -> float | None:
+    """Average share of the money that was in shares at the close, after the first day."""
+    if len(curve) < 2:
+        return None
+    return round(float((curve["positions_value"] / curve["equity"]).iloc[1:].mean() * 100), 1)
 
 
 def _last_journal(path: Path) -> dict | None:
@@ -146,6 +160,10 @@ def excess_stats(model: dict, bench: dict | None, historical_excess: float | Non
     return out
 
 
+def _pct0(v) -> str:
+    return "–" if v is None else f"{v:.0f} %"
+
+
 def excess_t_stat(model: dict, bench: dict | None) -> tuple[int, float | None]:
     """Backward-compatible wrapper: (days, t-statistic against the benchmark)."""
     s = excess_stats(model, bench)
@@ -178,12 +196,12 @@ def write_outputs(summaries: list[dict], state_dir: Path, docs_dir: Path,
     lines = ["# Lekepenger: modelltesten", "",
              f"Siste børsdag behandlet: **{payload['last_date']}** · startkapital "
              f"{starting_cash:,.0f} {base} per modell".replace(",", " "), "",
-             "| # | Modell | Verdi | Avkastning | Mot referanse | Største fall | Handler | Kurtasje |",
-             "|---:|---|---:|---:|---:|---:|---:|---:|"]
+             "| # | Modell | Verdi | Avkastning | Mot referanse | Største fall | Snitt investert | Handler | Kurtasje |",
+             "|---:|---|---:|---:|---:|---:|---:|---:|---:|"]
     for i, m in enumerate(ranked, 1):
         vs = "–" if m["vs_benchmark_pct"] is None else f"{m['vs_benchmark_pct']:+.2f} %"
         lines.append(f"| {i} | {m['name']} | {m['equity']:,.0f} | {m['return_pct']:+.2f} % | {vs} "
-                     f"| {m['max_drawdown_pct']:.2f} % | {m['fills']} | {m['fees']:,.0f} |".replace(",", " "))
+                     f"| {m['max_drawdown_pct']:.2f} % | {_pct0(m.get('avg_invested_pct'))} | {m['fills']} | {m['fees']:,.0f} |".replace(",", " "))
     if payload["index"]:
         lines += ["", f"{payload['index']['name']} (indeks, med utbytte) i samme periode: "
                       f"**{payload['index']['return_pct']:+.2f} %**"]

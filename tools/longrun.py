@@ -53,6 +53,12 @@ print("shares with data, by first year:", {int(k): int(v) for k, v in by_year.cu
 gaps = {s: float(pd.Series(pd.to_datetime(list(df.index))).diff().dt.days.median()) for s, df in bars.items() if len(df) > 2}
 print("median days between bars:", pd.Series(gaps).describe()[["min", "50%", "max"]].to_dict(), flush=True)
 
+from app.engine import open_market_days
+_all = [d for d in sorted({d for df in bars.values() for d in df.index}) if d >= START]
+_full = open_market_days(bars, instruments, _all)
+_partial = [str(d) for p, d in zip(_all, _all[1:]) if p.month != d.month and d not in _full]
+print(f"months whose first day had a closed home market: {len(_partial)}: {_partial}", flush=True)
+
 _cache = {}
 def tradable(day):
     key = (day.year, day.month)
