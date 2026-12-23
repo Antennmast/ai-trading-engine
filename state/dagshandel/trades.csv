@@ -299,3 +299,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-22,IDEX,SELL,1276,12.7936,NOK,1.0,10,-856.15,flat at close
 2026-12-22,AUTO,SELL,980,17.7811,NOK,1.0,10,-66.65,flat at close
 2026-12-22,SMOP,SELL,260,67.3663,NOK,1.0,10,24.5,flat at close
+2026-12-23,FRO,BUY,35,500.4501,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-23,HUNT,BUY,593,29.4147,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-23,BORR,BUY,349,50.025,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-23,OET,BUY,20,865.4325,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-23,TGS,BUY,116,149.3747,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-23,FRO,SELL,35,495.852,NOK,1.0,10.0,-170.94,flat at close
+2026-12-23,HUNT,SELL,593,30.8845,NOK,1.0,10.0,861.62,flat at close
+2026-12-23,BORR,SELL,349,48.6257,NOK,1.0,10.0,-498.36,flat at close
+2026-12-23,OET,SELL,20,865.567,NOK,1.0,10.0,-7.31,flat at close
+2026-12-23,TGS,SELL,116,149.6251,NOK,1.0,10.0,19.06,flat at close

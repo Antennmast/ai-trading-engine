@@ -557,3 +557,21 @@
 - **HUNT** (HUNTER GROUP) -0.05: Ekstremt oppvarmet etter 44 % på 20 dager og 14,6 % på 5 dager, med svært høy volatilitet; overskuddsrisikoen er stor.
 - **DDRIL** (DOLPHIN DRILLING) -0.10: Kursen har steget 53 % på 20 dager og ligger 7,8 % under toppen, noe som tyder på overstrekning.
 - **IDEX** (IDEX BIOMETRICS) -0.10: Svært høy volatilitet og ekstrem 60-dagers avkastning gjør inngang mmindre attraktiv nå.
+
+## 2026-12-23
+
+- **SNTIA** (SENTIA) +0.35: Kontraktsnyhet fra Falkenberg, ny 52-ukers høy og positiv momentum over flere perioder.
+- **ZAP** (ZAPTEC) +0.35: Ny 52-ukers høy med sterk 5- og 20-dagers avkastning og moderat volatilitet.
+- **ENDUR** (ENDÚR) +0.35: Flere oppkjøp og jevn oppgang på toppen med lav volatilitet gir et positivt bilde.
+- **NKR** (NEKKAR) +0.30: Stark trend med ny 52-ukers høy og moderat volatilitet, men ingen konkret nyhet utover finanskalenderen.
+- **MORLD** (MORELD) +0.30: Jevn oppgang over 126 dager og nær toppen, med lav volatilitet og begrenset nyhetsbilde.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Nær 52-ukers høy med sterk 20-dagers oppgang og moderat risiko, men uten nye nyheter.
+- **GN.CO** (GN STORE NORD) +0.30: Ny 52-ukers høy med god avkastning på alle horisonter og moderat volatilitet.
+- **GOD** (GOODTECH) +0.30: Rammeavtale med Akershus Energi Varme støtter en jevn oppgang, og kursen er på toppen.
+- **CMBTO** (CMB.TECH) +0.25: Ny høy og sterk 5-dagers avkastning, men 60-dagers trend er svakere og kortsiktig løp kan være strukket.
+- **MEDI** (MEDISTIM) +0.20: Solid langsiktig trend, men noe under toppen og svakere momentum de siste 20 dagene.
+- **HUNT** (HUNTER GROUP) +0.00: Svært sterk oppgang, men svært høy volatilitet og overopphetet kurs gir begrenset inngangsattraktivitet.
+- **DDRIL** (DOLPHIN DRILLING) +0.00: Rask oppgang på 20 dager, men høy volatilitet og usikkerhet etter utnevnelse av interimsdirektør.
+- **BORR** (BORR DRILLING) -0.05: Er 19 % under toppen og har svakere langsiktig trend, mens insidertransaksjonen gir lite signal.
+- **DFENS** (FJORD DEFENCE GR) -0.10: Er 15 % under 52-ukers høyde etter en kortvarig oppgang, og lisensnyheten gir begrenset støtte.
+- **IDEX** (IDEX BIOMETRICS) -0.20: Svak siste uke, 9 % under 52-ukers høy og svært høy volatilitet gir liten margin for en inngang.

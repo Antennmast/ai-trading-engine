@@ -57,3 +57,4 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-22,PUBLI,SELL,363,18.8206,NOK,1.0,10,103.01,bounce: close above 5-day average
 2026-12-22,KNEBV.HE,SELL,15,59.8301,EUR,10.62452,10,108.02,bounce: close above 5-day average
 2026-12-22,ESSITY-B.ST,BUY,45,289.7448,SEK,0.9446,10,0.0,dip in uptrend (RSI 10); sized by open-risk limit
+2026-12-23,PLT,BUY,269,13.8869,NOK,1.0,10.0,0.0,dip in uptrend (RSI 6); sized by risk per trade
