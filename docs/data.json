@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-24 14:19",
+ "updated_utc": "2026-12-24 22:03",
  "last_date": "2026-12-23",
  "starting_cash": 100000.0,
  "base_currency": "NOK",
@@ -8925,7 +8925,7 @@
  },
  "index": {
   "name": "OSEBX",
-  "return_pct": 3.535,
+  "return_pct": 3.534,
   "curve": [
    [
     "2026-11-10",
@@ -9054,14 +9054,16 @@
    [
     "2026-12-23",
     3.535
+   ],
+   [
+    "2026-12-24",
+    3.534
    ]
   ]
  },
  "data_check": {
   "date": "2026-12-23",
-  "compared": 249,
-  "mismatched": [
-   "2020"
-  ]
+  "compared": 248,
+  "mismatched": []
  }
 }
