@@ -593,3 +593,21 @@
 - **HUNT** (HUNTER GROUP) +0.00: Ekstrem 126-dagers avkastning og høy volatilitet gir overopphetet risiko, selv om LTI-presiseringen er nøytral.
 - **DFENS** (FJORD DEFENCE GR) +0.00: 17,5 % under 52-ukers høy og svakere 126-dagers trend tilsier at momentumet er i ferd med å svekkes.
 - **IDEX** (IDEX BIOMETRICS) -0.30: Fall på 10 % siste uke, nærmere 10 % under toppen, høy volatilitet og CFO-skifte gir svak risikoprofil.
+
+## 2026-12-29
+
+- **MORLD** (MORELD) +0.30: Stark trend over alle perioder med kurs på 52-ukers høy, men moderat volatilitet gir fortsatt god risiko-avkastning.
+- **NKR** (NEKKAR) +0.30: Sterk 60-dagers avkastning og stigende kurs, men finanskalenderen bør følges med tanke på kommende rapport.
+- **DDRIL** (DOLPHIN DRILLING) +0.30: Positiva kontraktsnyheter och starkt 20-dagarsmomentum, men volatiliteten är förhöjd.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Jevn oppgang over alle horisonter, handler på toppen og har moderat volatilitet.
+- **GOD** (GOODTECH) +0.30: Solid trend over 20, 60 og 126 dager og en rammeavtale med Akershus Energi Varme som positivt signal.
+- **SNTIA** (SENTIA) +0.25: Jevn oppgang de siste 20 dagene med lav volatilitet, men momentumet er mindre enn hos de sterkeste.
+- **CMBTO** (CMB.TECH) +0.25: Sterk trend over 126 dager og kraftig 5-dagersoppgang, men kortsiktig strekk kan gi tilbakefall.
+- **GN.CO** (GN STORE NORD) +0.25: Jevn trend over 60 og 126 dager med kurs på toppnivå og lav volatilitet, uten egne nyheter.
+- **MEDI** (MEDISTIM) +0.20: Solid langsiktig trend, men kursen har flatet ut de siste 20 dagene og ligger nær toppen.
+- **ENDUR** (ENDÚR) +0.20: Stabil oppgang nær toppnivå, men emisjon av vederlagsaksjer ved oppkjøp av Notech gir en viss utvanningsrisiko.
+- **SUBC** (SUBSEA 7) +0.20: Positiv kursutvikling på kort sikt, men salget av Seven Borealis gir usikker effekt på verdsettelsen.
+- **ZAP** (ZAPTEC) +0.15: God 20-dagers avkastning, men svakere 60-dagers trend og kun en finanskalender som nyhet.
+- **HUNT** (HUNTER GROUP) +0.00: Extremt stark rörelse men med mycket hög volatilitet (5,4 % dagligen), vilket ger hög risk för ett rörligt innehav.
+- **DFENS** (FJORD DEFENCE GR) -0.10: Kursen er 15,5 % under 52-ukers høy og 126-dagers avkastningen er svak, så momentumet er svekket.
+- **BORR** (BORR DRILLING) -0.15: Kursen er 19 % under 52-ukers høy og 126-dagers avkastningen er svak, så oppgangen virker skjør.
