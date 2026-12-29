@@ -309,3 +309,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-23,BORR,SELL,349,48.6257,NOK,1.0,10.0,-498.36,flat at close
 2026-12-23,OET,SELL,20,865.567,NOK,1.0,10.0,-7.31,flat at close
 2026-12-23,TGS,SELL,116,149.6251,NOK,1.0,10.0,19.06,flat at close
+2026-12-28,FRO,BUY,35,506.0529,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-28,OET,BUY,20,884.442,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-28,CMBTO,BUY,87,203.6017,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-28,BWO,BUY,374,46.4732,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-28,HUNT,BUY,566,31.4657,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-28,FRO,SELL,35,507.746,NOK,1.0,10.0,49.26,flat at close
+2026-12-28,OET,SELL,20,891.554,NOK,1.0,10.0,132.24,flat at close
+2026-12-28,CMBTO,SELL,87,206.3967,NOK,1.0,10.0,233.17,flat at close
+2026-12-28,BWO,SELL,374,46.3768,NOK,1.0,10.0,-46.06,flat at close
+2026-12-28,HUNT,SELL,566,32.084,NOK,1.0,10.0,339.91,flat at close

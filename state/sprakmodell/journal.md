@@ -575,3 +575,21 @@
 - **BORR** (BORR DRILLING) -0.05: Er 19 % under toppen og har svakere langsiktig trend, mens insidertransaksjonen gir lite signal.
 - **DFENS** (FJORD DEFENCE GR) -0.10: Er 15 % under 52-ukers høyde etter en kortvarig oppgang, og lisensnyheten gir begrenset støtte.
 - **IDEX** (IDEX BIOMETRICS) -0.20: Svak siste uke, 9 % under 52-ukers høy og svært høy volatilitet gir liten margin for en inngang.
+
+## 2026-12-28
+
+- **MORLD** (MORELD) +0.35: Jevn oppgang på alle horisonter og en moderat volatilitet gir et robust momentumbilde.
+- **NKR** (NEKKAR) +0.30: Sterk trend over 60 og 126 dager med lav volatilitet, men aksjen ligger på toppen og har steget mye, så den holdes med varsomhet.
+- **SNTIA** (SENTIA) +0.30: Jevn oppgang på alle horisonter med lav volatilitet, men svakere avkastning over 60 dager enn de sterkeste aksjene.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Stabil oppgang på alle horisonter, på toppen og med moderat volatilitet.
+- **CMBTO** (CMB.TECH) +0.30: Sterk 126-dagers trend og ny 5-dagers oppgang nær toppen, uten negative nyheter.
+- **GOD** (GOODTECH) +0.30: Rammeavtale med Akershus Energi Varme støtter fundamentalt, og kursen er på 52-ukers høy med jevn trend.
+- **MEDI** (MEDISTIM) +0.25: Solid trend og nær toppen, men 20-dagers avkastningen er svakere og kursen har nettopp begynt å falle fra høyden.
+- **DDRIL** (DOLPHIN DRILLING) +0.25: Nye langsiktige kontrakter er positivt, men interimsskifte i toppledelsen og høy volatilitet trekker ned.
+- **ZAP** (ZAPTEC) +0.25: Sterk 20-dagers og 126-dagers trend på 0 % fra toppen, men kun finanskalender som nyhet.
+- **ENDUR** (ENDÚR) +0.25: Jevn trend og lav volatilitet, men aksjeutstedelse knyttet til oppkjøp gir noe usikkerhet.
+- **GN.CO** (GN STORE NORD) +0.25: Jevn oppgang og nær 52-ukers høy, men ingen nyheter og moderat momentum på kort sikt.
+- **BORR** (BORR DRILLING) +0.05: Nær 20 % under toppen og lav 126-dagers avkastning; PDMR-transaksjonen gir ingen klar retning.
+- **HUNT** (HUNTER GROUP) +0.00: Ekstrem 126-dagers avkastning og høy volatilitet gir overopphetet risiko, selv om LTI-presiseringen er nøytral.
+- **DFENS** (FJORD DEFENCE GR) +0.00: 17,5 % under 52-ukers høy og svakere 126-dagers trend tilsier at momentumet er i ferd med å svekkes.
+- **IDEX** (IDEX BIOMETRICS) -0.30: Fall på 10 % siste uke, nærmere 10 % under toppen, høy volatilitet og CFO-skifte gir svak risikoprofil.

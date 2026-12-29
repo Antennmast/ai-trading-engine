@@ -107,3 +107,6 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-22,ESSITY-B.ST,BUY,35,289.7448,SEK,0.9439,10.0,0.0,dip in uptrend (RSI 10)
 2026-12-23,MOWI,SELL,44,221.6891,NOK,1.0,10.0,173.94,bounce: close above 5-day average
 2026-12-23,PLT,BUY,700,13.8869,NOK,1.0,10.0,0.0,dip in uptrend (RSI 6)
+2026-12-28,AZN.ST,SELL,5,1858.0705,SEK,0.9451,10.0,71.04,bounce: close above 5-day average
+2026-12-28,ESSITY-B.ST,SELL,35,293.0534,SEK,0.9451,10.0,99.44,bounce: close above 5-day average
+2026-12-28,IDEX,BUY,766,12.9064,NOK,1.0,10.0,0.0,dip in uptrend (RSI 10)
