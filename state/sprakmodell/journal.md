@@ -611,3 +611,21 @@
 - **HUNT** (HUNTER GROUP) +0.00: Extremt stark rörelse men med mycket hög volatilitet (5,4 % dagligen), vilket ger hög risk för ett rörligt innehav.
 - **DFENS** (FJORD DEFENCE GR) -0.10: Kursen er 15,5 % under 52-ukers høy og 126-dagers avkastningen er svak, så momentumet er svekket.
 - **BORR** (BORR DRILLING) -0.15: Kursen er 19 % under 52-ukers høy og 126-dagers avkastningen er svak, så oppgangen virker skjør.
+
+## 2026-12-30
+
+- **NKR** (NEKKAR) +0.35: Starkt momentum på alla tidsperioder och kursen nära årshögsta; finanskalendern är neutral.
+- **MORLD** (MORELD) +0.35: Mycket stark trend över 126 dagar, positiv veckoutveckling och kursen nära högsta.
+- **SNTIA** (SENTIA) +0.30: Jämn uppgång med god momentum på 20 dagar och kursen nära 52-veckorshögsta.
+- **DDRIL** (DOLPHIN DRILLING) +0.30: Starkt momentum efter ett nytt långtidskontrakt för Borgland Dolphin, men volatiliteten är hög.
+- **SMOP** (SMARTOPTICS GROUP) +0.30: Jämn och positiv trend över 60 och 126 dagar med måttlig volatilitet och kursen nära högsta.
+- **SUBC** (SUBSEA 7) +0.30: Stabil uppgång i alla tidsperioder, på årshögsta och med relativt låg volatilitet.
+- **MEDI** (MEDISTIM) +0.25: Stabil uppgang över 60 och 126 dagar, men svagare de senaste 20 dagarna och nära toppen.
+- **CMBTO** (CMB.TECH) +0.25: Kraftig veckouppgång och kurs på årshögsta, men en del av uppgången kan redan vara prissatt.
+- **ZAP** (ZAPTEC) +0.20: Stabil uppåttrend över 20 och 126 dagar och kursen nära högsta, med neutral kalenderinfo.
+- **ENDUR** (ENDÚR) +0.20: Stabil uppgång över 60 och 126 dagar nära högsta, men emissionen av ersättningsaktier i samband med förvärvet ger viss utspädningsrisk.
+- **FRO** (FRONTLINE) +0.15: Stark kortsiktig rörelse på +12 % i veckan och kurs på årshögsta, men 60-dagarsutvecklingen är svagare.
+- **OET** (OKEANIS ECO TANKER) +0.10 (sprik 0.30 mellom 3 svar): Stark 126-dagarsutveckling, men efter en kraftig veckouppgång är risken för återgång förhöjd.
+- **HUNT** (HUNTER GROUP) -0.10 (sprik 0.30 mellom 3 svar): Extremt överhettad efter en uppgång på över 390 % på 126 dagar och +26 % på en vecka, med hög volatilitet.
+- **DFENS** (FJORD DEFENCE GR) -0.20: Svag vecka på -5,8 % och kursen 16 % under årshögsta, vilket försvagar den kortsiktiga bilden.
+- **BORR** (BORR DRILLING) -0.30: Kursen ligger 21,5 % under årshögsta och den senaste veckan är negativ, vilket talar emot ett köp.

@@ -329,3 +329,13 @@ date,symbol,side,qty,price,currency,fx,fee,pnl,reason
 2026-12-29,OET,SELL,19,934.5325,NOK,1.0,10.0,561.53,flat at close
 2026-12-29,KCC,SELL,153,116.9415,NOK,1.0,10.0,217.02,flat at close
 2026-12-29,OTL,SELL,276,64.5677,NOK,1.0,10.0,248.31,flat at close
+2026-12-30,OET,BUY,19,953.4765,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-30,HUNT,BUY,550,32.9665,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-30,FRO,BUY,33,540.27,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-30,NRC,BUY,1662,10.8854,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-30,CMBTO,BUY,84,215.1075,NOK,1.0,10.0,0.0,day trade: uptrend
+2026-12-30,OET,SELL,19,962.5185,NOK,1.0,10.0,161.8,flat at close
+2026-12-30,HUNT,SELL,550,34.6327,NOK,1.0,10.0,906.41,flat at close
+2026-12-30,FRO,SELL,33,546.5266,NOK,1.0,10.0,196.47,flat at close
+2026-12-30,NRC,SELL,1662,10.5547,NOK,1.0,10.0,-559.66,flat at close
+2026-12-30,CMBTO,SELL,84,218.8905,NOK,1.0,10.0,307.77,flat at close
