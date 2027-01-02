@@ -1,0 +1,9261 @@
+{
+ "updated_utc": "2027-01-02 14:01",
+ "last_date": "2026-12-30",
+ "starting_cash": 100000.0,
+ "base_currency": "NOK",
+ "models": [
+  {
+   "key": "referanse",
+   "name": "Referanse",
+   "blurb": "Kjøp og hold alle omsettelige aksjer likt vektet, uten kostnader.",
+   "benchmark": true,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 106229.37,
+   "cash": 452.91,
+   "return_pct": 6.229,
+   "max_drawdown_pct": -4.283,
+   "avg_invested_pct": 99.1,
+   "fills": 241,
+   "closed_trades": 0,
+   "win_rate_pct": null,
+   "fees": 0.0,
+   "dividends": 517.99,
+   "positions": [
+    {
+     "symbol": "ABB.ST",
+     "qty": 0.6,
+     "avg": 839.6,
+     "last": 857.4,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 2.12
+    },
+    {
+     "symbol": "ABG",
+     "qty": 66.77,
+     "avg": 7.15,
+     "last": 6.98,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -2.38
+    },
+    {
+     "symbol": "ACR",
+     "qty": 109.9,
+     "avg": 4.16,
+     "last": 4.75,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 14.32
+    },
+    {
+     "symbol": "ADDT-B.ST",
+     "qty": 1.52,
+     "avg": 327.6,
+     "last": 351.4,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 7.26
+    },
+    {
+     "symbol": "AFG",
+     "qty": 2.4,
+     "avg": 199.07,
+     "last": 231.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 16.29
+    },
+    {
+     "symbol": "AKAST",
+     "qty": 52.74,
+     "avg": 11.54,
+     "last": 10.88,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -5.7
+    },
+    {
+     "symbol": "AKER",
+     "qty": 0.43,
+     "avg": 1098.0,
+     "last": 1034.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -5.83
+    },
+    {
+     "symbol": "AKRBP",
+     "qty": 1.51,
+     "avg": 317.1,
+     "last": 321.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.29
+    },
+    {
+     "symbol": "AKSO",
+     "qty": 12.91,
+     "avg": 36.96,
+     "last": 38.96,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.41
+    },
+    {
+     "symbol": "ALFA.ST",
+     "qty": 0.93,
+     "avg": 540.8,
+     "last": 545.8,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 0.92
+    },
+    {
+     "symbol": "AMBU-B.CO",
+     "qty": 3.91,
+     "avg": 86.4,
+     "last": 91.95,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 6.42
+    },
+    {
+     "symbol": "APR",
+     "qty": 12.4,
+     "avg": 33.0,
+     "last": 40.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 23.64
+    },
+    {
+     "symbol": "ARCH",
+     "qty": 27.54,
+     "avg": 17.02,
+     "last": 17.02,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.0
+    },
+    {
+     "symbol": "ARR",
+     "qty": 95.72,
+     "avg": 5.02,
+     "last": 5.86,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 16.73
+    },
+    {
+     "symbol": "ASSA-B.ST",
+     "qty": 1.28,
+     "avg": 389.0,
+     "last": 402.1,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 3.37
+    },
+    {
+     "symbol": "ATCO-A.ST",
+     "qty": 2.61,
+     "avg": 193.0,
+     "last": 194.6,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 0.83
+    },
+    {
+     "symbol": "ATEA",
+     "qty": 2.87,
+     "avg": 169.72,
+     "last": 193.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 13.95
+    },
+    {
+     "symbol": "AUSS",
+     "qty": 5.26,
+     "avg": 90.4,
+     "last": 90.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.44
+    },
+    {
+     "symbol": "AUTO",
+     "qty": 30.41,
+     "avg": 15.7,
+     "last": 17.77,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 13.18
+    },
+    {
+     "symbol": "AZN.ST",
+     "qty": 0.27,
+     "avg": 1836.5,
+     "last": 1865.0,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 1.55
+    },
+    {
+     "symbol": "B2I",
+     "qty": 19.3,
+     "avg": 24.75,
+     "last": 24.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -1.01
+    },
+    {
+     "symbol": "BAKKA",
+     "qty": 1.08,
+     "avg": 442.6,
+     "last": 412.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -6.87
+    },
+    {
+     "symbol": "BAVA.CO",
+     "qty": 1.39,
+     "avg": 241.2,
+     "last": 266.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 10.28
+    },
+    {
+     "symbol": "BEWI",
+     "qty": 26.23,
+     "avg": 19.25,
+     "last": 18.3,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -4.95
+    },
+    {
+     "symbol": "BNOR",
+     "qty": 0.89,
+     "avg": 535.0,
+     "last": 520.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -2.8
+    },
+    {
+     "symbol": "BOL.ST",
+     "qty": 0.96,
+     "avg": 527.4,
+     "last": 454.4,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -13.84
+    },
+    {
+     "symbol": "BONHR",
+     "qty": 1.73,
+     "avg": 277.0,
+     "last": 301.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.66
+    },
+    {
+     "symbol": "BORR",
+     "qty": 15.75,
+     "avg": 30.2,
+     "last": 47.09,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 55.93
+    },
+    {
+     "symbol": "BOUV",
+     "qty": 9.4,
+     "avg": 50.8,
+     "last": 56.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.42
+    },
+    {
+     "symbol": "BRG",
+     "qty": 3.01,
+     "avg": 157.6,
+     "last": 163.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 3.81
+    },
+    {
+     "symbol": "BWE",
+     "qty": 10.5,
+     "avg": 46.05,
+     "last": 53.3,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 15.74
+    },
+    {
+     "symbol": "BWLPG",
+     "qty": 2.46,
+     "avg": 207.23,
+     "last": 245.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.52
+    },
+    {
+     "symbol": "BWO",
+     "qty": 12.37,
+     "avg": 38.74,
+     "last": 47.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 21.85
+    },
+    {
+     "symbol": "CARL-B.CO",
+     "qty": 0.33,
+     "avg": 1018.5,
+     "last": 1018.5,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 0.0
+    },
+    {
+     "symbol": "CLOUD",
+     "qty": 36.8,
+     "avg": 12.7,
+     "last": 14.04,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 10.55
+    },
+    {
+     "symbol": "CMBTO",
+     "qty": 3.11,
+     "avg": 158.71,
+     "last": 219.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 37.99
+    },
+    {
+     "symbol": "COLO-B.CO",
+     "qty": 0.69,
+     "avg": 490.0,
+     "last": 479.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -2.24
+    },
+    {
+     "symbol": "COSH",
+     "qty": 3.88,
+     "avg": 129.93,
+     "last": 118.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -9.18
+    },
+    {
+     "symbol": "CRNA",
+     "qty": 48.84,
+     "avg": 9.4,
+     "last": 9.03,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -3.94
+    },
+    {
+     "symbol": "DANSKE.CO",
+     "qty": 0.91,
+     "avg": 372.0,
+     "last": 370.2,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -0.48
+    },
+    {
+     "symbol": "DDRIL",
+     "qty": 215.8,
+     "avg": 2.2,
+     "last": 3.19,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 45.0
+    },
+    {
+     "symbol": "DELIA",
+     "qty": 26.41,
+     "avg": 18.2,
+     "last": 16.48,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -9.45
+    },
+    {
+     "symbol": "DEMANT.CO",
+     "qty": 0.91,
+     "avg": 369.2,
+     "last": 417.6,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 13.11
+    },
+    {
+     "symbol": "DFENS",
+     "qty": 36.8,
+     "avg": 12.9,
+     "last": 17.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 31.78
+    },
+    {
+     "symbol": "DNB",
+     "qty": 1.46,
+     "avg": 326.1,
+     "last": 321.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -1.32
+    },
+    {
+     "symbol": "DNO",
+     "qty": 23.76,
+     "avg": 20.34,
+     "last": 21.66,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 6.49
+    },
+    {
+     "symbol": "DOFG",
+     "qty": 3.84,
+     "avg": 128.86,
+     "last": 154.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 20.2
+    },
+    {
+     "symbol": "DSV.CO",
+     "qty": 0.23,
+     "avg": 1438.5,
+     "last": 1430.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -0.59
+    },
+    {
+     "symbol": "ELISA.HE",
+     "qty": 1.32,
+     "avg": 33.64,
+     "last": 36.26,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 7.79
+    },
+    {
+     "symbol": "ELK",
+     "qty": 14.81,
+     "avg": 32.38,
+     "last": 34.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.78
+    },
+    {
+     "symbol": "ELO",
+     "qty": 13.35,
+     "avg": 36.2,
+     "last": 39.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.29
+    },
+    {
+     "symbol": "ELUX-B.ST",
+     "qty": 15.38,
+     "avg": 32.28,
+     "last": 27.41,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -15.09
+    },
+    {
+     "symbol": "ENDUR",
+     "qty": 3.67,
+     "avg": 129.2,
+     "last": 166.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 28.95
+    },
+    {
+     "symbol": "ENH",
+     "qty": 73.66,
+     "avg": 6.78,
+     "last": 6.88,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.51
+    },
+    {
+     "symbol": "ENTRA",
+     "qty": 4.67,
+     "avg": 100.2,
+     "last": 106.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 6.39
+    },
+    {
+     "symbol": "ENVIP",
+     "qty": 11.21,
+     "avg": 39.65,
+     "last": 31.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -20.18
+    },
+    {
+     "symbol": "EPI-A.ST",
+     "qty": 2.01,
+     "avg": 251.7,
+     "last": 241.9,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -3.89
+    },
+    {
+     "symbol": "EPR",
+     "qty": 5.71,
+     "avg": 83.0,
+     "last": 85.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.41
+    },
+    {
+     "symbol": "EQNR",
+     "qty": 1.25,
+     "avg": 385.57,
+     "last": 395.1,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.47
+    },
+    {
+     "symbol": "EQT.ST",
+     "qty": 1.61,
+     "avg": 313.16,
+     "last": 300.3,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -4.11
+    },
+    {
+     "symbol": "ERIC-B.ST",
+     "qty": 4.81,
+     "avg": 104.75,
+     "last": 113.15,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 8.02
+    },
+    {
+     "symbol": "ESSITY-B.ST",
+     "qty": 1.7,
+     "avg": 290.1,
+     "last": 293.2,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 1.07
+    },
+    {
+     "symbol": "EVO.ST",
+     "qty": 0.58,
+     "avg": 852.4,
+     "last": 923.0,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 8.28
+    },
+    {
+     "symbol": "FLS.CO",
+     "qty": 0.59,
+     "avg": 593.0,
+     "last": 492.6,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -16.93
+    },
+    {
+     "symbol": "FORTUM.HE",
+     "qty": 1.92,
+     "avg": 23.43,
+     "last": 22.76,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -2.86
+    },
+    {
+     "symbol": "FRO",
+     "qty": 1.19,
+     "avg": 421.97,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 29.58
+    },
+    {
+     "symbol": "GETI-B.ST",
+     "qty": 1.83,
+     "avg": 271.2,
+     "last": 296.1,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 9.18
+    },
+    {
+     "symbol": "GJF",
+     "qty": 1.72,
+     "avg": 276.0,
+     "last": 295.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.1
+    },
+    {
+     "symbol": "GMAB.CO",
+     "qty": 0.09,
+     "avg": 3600.0,
+     "last": 3727.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 3.53
+    },
+    {
+     "symbol": "GN.CO",
+     "qty": 2.8,
+     "avg": 119.55,
+     "last": 144.8,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 21.12
+    },
+    {
+     "symbol": "GOD",
+     "qty": 31.86,
+     "avg": 14.9,
+     "last": 17.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.46
+    },
+    {
+     "symbol": "HAFNI",
+     "qty": 5.52,
+     "avg": 86.5,
+     "last": 92.35,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 6.76
+    },
+    {
+     "symbol": "HAUTO",
+     "qty": 2.88,
+     "avg": 171.65,
+     "last": 176.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 3.06
+    },
+    {
+     "symbol": "HEX",
+     "qty": 36.98,
+     "avg": 12.9,
+     "last": 13.08,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.4
+    },
+    {
+     "symbol": "HEXA-B.ST",
+     "qty": 4.63,
+     "avg": 107.45,
+     "last": 109.2,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 1.63
+    },
+    {
+     "symbol": "HM-B.ST",
+     "qty": 2.77,
+     "avg": 178.15,
+     "last": 174.25,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -2.19
+    },
+    {
+     "symbol": "HSHP",
+     "qty": 3.25,
+     "avg": 152.63,
+     "last": 179.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 17.41
+    },
+    {
+     "symbol": "HUH1V.HE",
+     "qty": 1.69,
+     "avg": 26.6,
+     "last": 26.98,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 1.43
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 30.67,
+     "avg": 15.5,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 123.55
+    },
+    {
+     "symbol": "IDEX",
+     "qty": 39.12,
+     "avg": 12.9,
+     "last": 12.25,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -5.04
+    },
+    {
+     "symbol": "INDU-C.ST",
+     "qty": 0.92,
+     "avg": 545.2,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 0.29
+    },
+    {
+     "symbol": "INVE-B.ST",
+     "qty": 1.15,
+     "avg": 433.2,
+     "last": 426.25,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -1.6
+    },
+    {
+     "symbol": "ISS.CO",
+     "qty": 1.08,
+     "avg": 311.4,
+     "last": 326.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 4.69
+    },
+    {
+     "symbol": "JYSK.CO",
+     "qty": 0.29,
+     "avg": 1155.0,
+     "last": 1108.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -4.07
+    },
+    {
+     "symbol": "KCC",
+     "qty": 4.58,
+     "avg": 103.6,
+     "last": 119.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 15.25
+    },
+    {
+     "symbol": "KCR.HE",
+     "qty": 1.52,
+     "avg": 29.56,
+     "last": 31.38,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 6.16
+    },
+    {
+     "symbol": "KEMIRA.HE",
+     "qty": 2.87,
+     "avg": 15.59,
+     "last": 15.88,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 1.86
+    },
+    {
+     "symbol": "KESKOB.HE",
+     "qty": 1.75,
+     "avg": 25.62,
+     "last": 25.98,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 1.41
+    },
+    {
+     "symbol": "KID",
+     "qty": 3.25,
+     "avg": 150.19,
+     "last": 153.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.41
+    },
+    {
+     "symbol": "KINV-B.ST",
+     "qty": 6.89,
+     "avg": 71.84,
+     "last": 76.62,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 6.65
+    },
+    {
+     "symbol": "KIT",
+     "qty": 5.18,
+     "avg": 92.4,
+     "last": 95.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 3.46
+    },
+    {
+     "symbol": "KNEBV.HE",
+     "qty": 0.78,
+     "avg": 57.64,
+     "last": 60.86,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 5.59
+    },
+    {
+     "symbol": "KOA",
+     "qty": 231.59,
+     "avg": 2.03,
+     "last": 2.14,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.68
+    },
+    {
+     "symbol": "KOG",
+     "qty": 1.34,
+     "avg": 358.0,
+     "last": 406.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 13.58
+    },
+    {
+     "symbol": "LIFCO-B.ST",
+     "qty": 1.73,
+     "avg": 287.2,
+     "last": 312.4,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 8.77
+    },
+    {
+     "symbol": "LINK",
+     "qty": 18.57,
+     "avg": 25.5,
+     "last": 24.22,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -5.02
+    },
+    {
+     "symbol": "LSG",
+     "qty": 10.55,
+     "avg": 44.44,
+     "last": 43.68,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -1.71
+    },
+    {
+     "symbol": "MAERSK-B.CO",
+     "qty": 0.02,
+     "avg": 19345.0,
+     "last": 22520.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 16.41
+    },
+    {
+     "symbol": "MANTA.HE",
+     "qty": 7.69,
+     "avg": 5.89,
+     "last": 5.91,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 0.34
+    },
+    {
+     "symbol": "MEDI",
+     "qty": 1.51,
+     "avg": 316.0,
+     "last": 351.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.08
+    },
+    {
+     "symbol": "METSO.HE",
+     "qty": 2.6,
+     "avg": 17.44,
+     "last": 15.67,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -10.15
+    },
+    {
+     "symbol": "MGN",
+     "qty": 23.16,
+     "avg": 20.65,
+     "last": 21.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.66
+    },
+    {
+     "symbol": "MING",
+     "qty": 2.13,
+     "avg": 222.5,
+     "last": 224.05,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 0.7
+    },
+    {
+     "symbol": "MORG",
+     "qty": 4.2,
+     "avg": 112.9,
+     "last": 114.94,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.81
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 17.92,
+     "avg": 26.85,
+     "last": 32.45,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 20.86
+    },
+    {
+     "symbol": "MOWI",
+     "qty": 2.13,
+     "avg": 225.98,
+     "last": 225.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.08
+    },
+    {
+     "symbol": "MPCC",
+     "qty": 19.8,
+     "avg": 24.51,
+     "last": 23.72,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -3.22
+    },
+    {
+     "symbol": "MULTI",
+     "qty": 3.57,
+     "avg": 134.0,
+     "last": 137.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.24
+    },
+    {
+     "symbol": "NAPA",
+     "qty": 11.47,
+     "avg": 41.9,
+     "last": 40.1,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -4.3
+    },
+    {
+     "symbol": "NAS",
+     "qty": 34.74,
+     "avg": 13.62,
+     "last": 14.72,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.08
+    },
+    {
+     "symbol": "NDA-FI.HE",
+     "qty": 2.64,
+     "avg": 17.07,
+     "last": 16.23,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -4.95
+    },
+    {
+     "symbol": "NEL",
+     "qty": 235.62,
+     "avg": 2.04,
+     "last": 1.77,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -13.33
+    },
+    {
+     "symbol": "NESTE.HE",
+     "qty": 1.66,
+     "avg": 27.07,
+     "last": 22.48,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -16.96
+    },
+    {
+     "symbol": "NHY",
+     "qty": 6.84,
+     "avg": 70.26,
+     "last": 65.98,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -6.09
+    },
+    {
+     "symbol": "NIBE-B.ST",
+     "qty": 11.07,
+     "avg": 43.65,
+     "last": 41.5,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -4.93
+    },
+    {
+     "symbol": "NKR",
+     "qty": 24.99,
+     "avg": 19.0,
+     "last": 24.1,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 26.84
+    },
+    {
+     "symbol": "NKT.CO",
+     "qty": 0.39,
+     "avg": 885.0,
+     "last": 782.5,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -11.58
+    },
+    {
+     "symbol": "NOD",
+     "qty": 2.61,
+     "avg": 184.2,
+     "last": 193.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.21
+    },
+    {
+     "symbol": "NOKIA.HE",
+     "qty": 6.03,
+     "avg": 7.63,
+     "last": 7.87,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 3.17
+    },
+    {
+     "symbol": "NONG",
+     "qty": 2.58,
+     "avg": 184.0,
+     "last": 188.92,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.67
+    },
+    {
+     "symbol": "NORAM",
+     "qty": 10.87,
+     "avg": 44.56,
+     "last": 46.35,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 4.01
+    },
+    {
+     "symbol": "NORBT",
+     "qty": 2.85,
+     "avg": 171.4,
+     "last": 192.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.02
+    },
+    {
+     "symbol": "NORCO",
+     "qty": 13.24,
+     "avg": 36.25,
+     "last": 38.95,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.45
+    },
+    {
+     "symbol": "NOVO-B.CO",
+     "qty": 1.24,
+     "avg": 271.5,
+     "last": 283.2,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 4.31
+    },
+    {
+     "symbol": "NRC",
+     "qty": 52.29,
+     "avg": 9.1,
+     "last": 10.56,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 16.04
+    },
+    {
+     "symbol": "NSIS-B.CO",
+     "qty": 0.76,
+     "avg": 440.2,
+     "last": 476.2,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 8.18
+    },
+    {
+     "symbol": "NSKOG",
+     "qty": 13.15,
+     "avg": 36.4,
+     "last": 43.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.78
+    },
+    {
+     "symbol": "NTI",
+     "qty": 426.18,
+     "avg": 1.14,
+     "last": 1.14,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 0.0
+    },
+    {
+     "symbol": "ODF",
+     "qty": 4.04,
+     "avg": 118.0,
+     "last": 139.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.31
+    },
+    {
+     "symbol": "ODFB",
+     "qty": 4.06,
+     "avg": 118.6,
+     "last": 138.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 17.03
+    },
+    {
+     "symbol": "ODL",
+     "qty": 4.7,
+     "avg": 104.35,
+     "last": 113.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.29
+    },
+    {
+     "symbol": "OET",
+     "qty": 0.67,
+     "avg": 777.99,
+     "last": 963.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 23.78
+    },
+    {
+     "symbol": "OKEA",
+     "qty": 10.95,
+     "avg": 45.6,
+     "last": 50.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.18
+    },
+    {
+     "symbol": "ONCIN",
+     "qty": 7.19,
+     "avg": 63.8,
+     "last": 96.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 51.1
+    },
+    {
+     "symbol": "ORK",
+     "qty": 4.45,
+     "avg": 106.0,
+     "last": 111.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.09
+    },
+    {
+     "symbol": "ORNBV.HE",
+     "qty": 0.44,
+     "avg": 101.9,
+     "last": 104.8,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 2.85
+    },
+    {
+     "symbol": "ORSTED.CO",
+     "qty": 2.32,
+     "avg": 145.75,
+     "last": 156.95,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 7.68
+    },
+    {
+     "symbol": "OTEC",
+     "qty": 27.29,
+     "avg": 17.46,
+     "last": 17.66,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.15
+    },
+    {
+     "symbol": "OTL",
+     "qty": 7.94,
+     "avg": 60.0,
+     "last": 64.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.33
+    },
+    {
+     "symbol": "OUT1V.HE",
+     "qty": 11.93,
+     "avg": 3.76,
+     "last": 3.49,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -7.24
+    },
+    {
+     "symbol": "PARB",
+     "qty": 9.5,
+     "avg": 50.4,
+     "last": 50.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.0
+    },
+    {
+     "symbol": "PEN",
+     "qty": 16.32,
+     "avg": 29.59,
+     "last": 29.55,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.13
+    },
+    {
+     "symbol": "PEXIP",
+     "qty": 6.86,
+     "avg": 69.7,
+     "last": 83.1,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.23
+    },
+    {
+     "symbol": "PHO",
+     "qty": 11.36,
+     "avg": 42.0,
+     "last": 46.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 9.52
+    },
+    {
+     "symbol": "PLSV",
+     "qty": 9.91,
+     "avg": 49.89,
+     "last": 53.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.04
+    },
+    {
+     "symbol": "PLT",
+     "qty": 42.24,
+     "avg": 11.2,
+     "last": 13.52,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 20.71
+    },
+    {
+     "symbol": "PNDORA.CO",
+     "qty": 0.35,
+     "avg": 955.6,
+     "last": 934.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -2.26
+    },
+    {
+     "symbol": "PNOR",
+     "qty": 45.04,
+     "avg": 10.58,
+     "last": 12.28,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 16.07
+    },
+    {
+     "symbol": "PROT",
+     "qty": 0.99,
+     "avg": 481.0,
+     "last": 529.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 9.98
+    },
+    {
+     "symbol": "PRS",
+     "qty": 111.06,
+     "avg": 4.5,
+     "last": 5.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 15.56
+    },
+    {
+     "symbol": "PUBLI",
+     "qty": 27.44,
+     "avg": 17.61,
+     "last": 18.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.3
+    },
+    {
+     "symbol": "QTCOM.HE",
+     "qty": 1.48,
+     "avg": 30.3,
+     "last": 30.06,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -0.79
+    },
+    {
+     "symbol": "RBREW.CO",
+     "qty": 0.74,
+     "avg": 450.2,
+     "last": 483.6,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 7.42
+    },
+    {
+     "symbol": "REACH",
+     "qty": 84.03,
+     "avg": 5.7,
+     "last": 5.37,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -5.79
+    },
+    {
+     "symbol": "ROCK-B.CO",
+     "qty": 1.55,
+     "avg": 215.8,
+     "last": 175.2,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -18.81
+    },
+    {
+     "symbol": "SAAB-B.ST",
+     "qty": 0.76,
+     "avg": 659.8,
+     "last": 770.3,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 16.75
+    },
+    {
+     "symbol": "SALM",
+     "qty": 0.8,
+     "avg": 593.0,
+     "last": 555.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -6.32
+    },
+    {
+     "symbol": "SALME",
+     "qty": 226.08,
+     "avg": 2.12,
+     "last": 2.39,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.47
+    },
+    {
+     "symbol": "SAMPO.HE",
+     "qty": 4.5,
+     "avg": 9.95,
+     "last": 10.57,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 6.23
+    },
+    {
+     "symbol": "SAND.ST",
+     "qty": 1.36,
+     "avg": 371.6,
+     "last": 351.6,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -5.38
+    },
+    {
+     "symbol": "SATS",
+     "qty": 10.39,
+     "avg": 45.85,
+     "last": 49.1,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.09
+    },
+    {
+     "symbol": "SB1NO",
+     "qty": 1.98,
+     "avg": 239.5,
+     "last": 227.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -5.22
+    },
+    {
+     "symbol": "SBNOR",
+     "qty": 2.27,
+     "avg": 208.5,
+     "last": 206.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.77
+    },
+    {
+     "symbol": "SCA-B.ST",
+     "qty": 4.15,
+     "avg": 119.8,
+     "last": 106.3,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -11.27
+    },
+    {
+     "symbol": "SCATC",
+     "qty": 5.2,
+     "avg": 91.75,
+     "last": 93.05,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.42
+    },
+    {
+     "symbol": "SEA1",
+     "qty": 18.88,
+     "avg": 25.15,
+     "last": 28.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.92
+    },
+    {
+     "symbol": "SEB-A.ST",
+     "qty": 2.24,
+     "avg": 222.7,
+     "last": 209.5,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -5.93
+    },
+    {
+     "symbol": "SECU-B.ST",
+     "qty": 3.15,
+     "avg": 160.11,
+     "last": 168.8,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 5.42
+    },
+    {
+     "symbol": "SHB-A.ST",
+     "qty": 3.02,
+     "avg": 165.05,
+     "last": 160.6,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -2.7
+    },
+    {
+     "symbol": "SINCH.ST",
+     "qty": 11.83,
+     "avg": 42.05,
+     "last": 44.27,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 5.28
+    },
+    {
+     "symbol": "SKA-B.ST",
+     "qty": 1.64,
+     "avg": 301.9,
+     "last": 332.6,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 10.17
+    },
+    {
+     "symbol": "SKF-B.ST",
+     "qty": 1.81,
+     "avg": 278.3,
+     "last": 276.3,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -0.72
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 8.92,
+     "avg": 54.2,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 26.2
+    },
+    {
+     "symbol": "SNI",
+     "qty": 1.52,
+     "avg": 322.0,
+     "last": 358.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.18
+    },
+    {
+     "symbol": "SNTIA",
+     "qty": 5.49,
+     "avg": 89.0,
+     "last": 106.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.55
+    },
+    {
+     "symbol": "SOFF",
+     "qty": 6.93,
+     "avg": 66.7,
+     "last": 78.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 17.24
+    },
+    {
+     "symbol": "SOMA",
+     "qty": 17.08,
+     "avg": 28.0,
+     "last": 32.15,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 14.82
+    },
+    {
+     "symbol": "SPOL",
+     "qty": 2.26,
+     "avg": 210.0,
+     "last": 206.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -1.62
+    },
+    {
+     "symbol": "STB",
+     "qty": 2.3,
+     "avg": 206.0,
+     "last": 209.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.55
+    },
+    {
+     "symbol": "STERV.HE",
+     "qty": 4.74,
+     "avg": 9.44,
+     "last": 8.67,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -8.1
+    },
+    {
+     "symbol": "SUBC",
+     "qty": 1.51,
+     "avg": 316.4,
+     "last": 413.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 30.72
+    },
+    {
+     "symbol": "SWED-A.ST",
+     "qty": 1.19,
+     "avg": 420.0,
+     "last": 405.1,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": -3.55
+    },
+    {
+     "symbol": "SWON",
+     "qty": 4.52,
+     "avg": 105.0,
+     "last": 99.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -4.95
+    },
+    {
+     "symbol": "TEL",
+     "qty": 3.51,
+     "avg": 134.9,
+     "last": 138.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.74
+    },
+    {
+     "symbol": "TEL2-B.ST",
+     "qty": 3.06,
+     "avg": 162.0,
+     "last": 169.2,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 4.44
+    },
+    {
+     "symbol": "TELIA.ST",
+     "qty": 10.17,
+     "avg": 48.54,
+     "last": 53.7,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 10.63
+    },
+    {
+     "symbol": "TGS",
+     "qty": 3.53,
+     "avg": 136.0,
+     "last": 156.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 14.85
+    },
+    {
+     "symbol": "TIETO.HE",
+     "qty": 2.47,
+     "avg": 18.1,
+     "last": 19.04,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 5.19
+    },
+    {
+     "symbol": "TOM",
+     "qty": 4.71,
+     "avg": 101.1,
+     "last": 86.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -14.44
+    },
+    {
+     "symbol": "TREL-B.ST",
+     "qty": 1.08,
+     "avg": 463.6,
+     "last": 490.4,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 5.78
+    },
+    {
+     "symbol": "TRMED",
+     "qty": 113.85,
+     "avg": 4.2,
+     "last": 3.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -18.93
+    },
+    {
+     "symbol": "TRYG.CO",
+     "qty": 2.05,
+     "avg": 163.0,
+     "last": 174.9,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": 7.3
+    },
+    {
+     "symbol": "UPM.HE",
+     "qty": 2.06,
+     "avg": 21.8,
+     "last": 21.37,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": -1.97
+    },
+    {
+     "symbol": "VALMT.HE",
+     "qty": 1.56,
+     "avg": 28.74,
+     "last": 29.22,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 1.67
+    },
+    {
+     "symbol": "VAR",
+     "qty": 10.05,
+     "avg": 48.96,
+     "last": 45.78,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -6.49
+    },
+    {
+     "symbol": "VEI",
+     "qty": 2.14,
+     "avg": 221.5,
+     "last": 251.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 13.54
+    },
+    {
+     "symbol": "VEND",
+     "qty": 2.01,
+     "avg": 236.0,
+     "last": 235.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.34
+    },
+    {
+     "symbol": "VOLV-B.ST",
+     "qty": 1.55,
+     "avg": 322.8,
+     "last": 354.2,
+     "stop": 0.0,
+     "currency": "SEK",
+     "pnl_pct": 9.73
+    },
+    {
+     "symbol": "VOW",
+     "qty": 168.66,
+     "avg": 2.82,
+     "last": 2.23,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -20.74
+    },
+    {
+     "symbol": "VTURA",
+     "qty": 14.05,
+     "avg": 34.0,
+     "last": 33.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.29
+    },
+    {
+     "symbol": "VWS.CO",
+     "qty": 1.69,
+     "avg": 187.5,
+     "last": 172.55,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -7.97
+    },
+    {
+     "symbol": "WAWI",
+     "qty": 2.99,
+     "avg": 160.6,
+     "last": 181.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.95
+    },
+    {
+     "symbol": "WRT1V.HE",
+     "qty": 1.74,
+     "avg": 26.21,
+     "last": 27.03,
+     "stop": 0.0,
+     "currency": "EUR",
+     "pnl_pct": 3.13
+    },
+    {
+     "symbol": "WWI",
+     "qty": 0.54,
+     "avg": 882.0,
+     "last": 1012.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 14.74
+    },
+    {
+     "symbol": "WWIB",
+     "qty": 0.55,
+     "avg": 832.0,
+     "last": 995.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.59
+    },
+    {
+     "symbol": "XPLRA",
+     "qty": 19.3,
+     "avg": 25.0,
+     "last": 26.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 6.8
+    },
+    {
+     "symbol": "YAR",
+     "qty": 1.18,
+     "avg": 402.0,
+     "last": 402.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 0.17
+    },
+    {
+     "symbol": "ZAP",
+     "qty": 8.13,
+     "avg": 58.3,
+     "last": 77.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 33.62
+    },
+    {
+     "symbol": "ZEAL.CO",
+     "qty": 1.34,
+     "avg": 249.6,
+     "last": 236.0,
+     "stop": 0.0,
+     "currency": "DKK",
+     "pnl_pct": -5.45
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-29",
+     "symbol": "PUBLI",
+     "side": "BUY",
+     "qty": 0.3408,
+     "price": 18.79,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "PUBLI",
+     "side": "DIV",
+     "qty": 27.0985,
+     "price": 0.2371,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 6.42,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-18",
+     "symbol": "HSHP",
+     "side": "BUY",
+     "qty": 0.0396,
+     "price": 161.6,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-18",
+     "symbol": "HSHP",
+     "side": "DIV",
+     "qty": 3.2114999999999996,
+     "price": 1.9962,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 6.41,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-16",
+     "symbol": "NORAM",
+     "side": "BUY",
+     "qty": 0.1148,
+     "price": 42.7,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-16",
+     "symbol": "NORAM",
+     "side": "DIV",
+     "qty": 10.7526,
+     "price": 0.4571,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 4.92,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 39.1221,
+     "price": 12.9,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "benchmark equal weight"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "MPCC",
+     "side": "BUY",
+     "qty": 0.3385,
+     "price": 22.77,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "MPCC",
+     "side": "DIV",
+     "qty": 19.4656,
+     "price": 0.3972,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 7.73,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "BUY",
+     "qty": 0.0561,
+     "price": 474.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 1.1361,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 26.67,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 0.1038,
+     "price": 185.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "CMBTO",
+     "side": "DIV",
+     "qty": 3.0048,
+     "price": 6.4123,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 19.27,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-07",
+     "symbol": "ENH",
+     "side": "BUY",
+     "qty": 3.529,
+     "price": 6.34,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "reason": "dividend reinvested"
+    },
+    {
+     "date": "2026-12-07",
+     "symbol": "ENH",
+     "side": "DIV",
+     "qty": 70.1279,
+     "price": 0.32,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 22.44,
+     "reason": "dividend"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100752.92
+    ],
+    [
+     "2026-11-12",
+     100556.78
+    ],
+    [
+     "2026-11-13",
+     100564.13
+    ],
+    [
+     "2026-11-16",
+     100432.43
+    ],
+    [
+     "2026-11-17",
+     99314.72
+    ],
+    [
+     "2026-11-18",
+     98677.89
+    ],
+    [
+     "2026-11-19",
+     98526.0
+    ],
+    [
+     "2026-11-20",
+     96437.96
+    ],
+    [
+     "2026-11-23",
+     97849.9
+    ],
+    [
+     "2026-11-24",
+     97126.5
+    ],
+    [
+     "2026-11-25",
+     96572.34
+    ],
+    [
+     "2026-11-26",
+     97898.86
+    ],
+    [
+     "2026-11-27",
+     99008.77
+    ],
+    [
+     "2026-11-30",
+     99553.22
+    ],
+    [
+     "2026-12-01",
+     100152.13
+    ],
+    [
+     "2026-12-02",
+     100924.36
+    ],
+    [
+     "2026-12-03",
+     101427.88
+    ],
+    [
+     "2026-12-04",
+     101984.16
+    ],
+    [
+     "2026-12-07",
+     102294.68
+    ],
+    [
+     "2026-12-08",
+     102431.73
+    ],
+    [
+     "2026-12-09",
+     102838.89
+    ],
+    [
+     "2026-12-10",
+     101960.58
+    ],
+    [
+     "2026-12-11",
+     100986.79
+    ],
+    [
+     "2026-12-14",
+     101914.87
+    ],
+    [
+     "2026-12-15",
+     101234.08
+    ],
+    [
+     "2026-12-16",
+     100986.32
+    ],
+    [
+     "2026-12-17",
+     101604.91
+    ],
+    [
+     "2026-12-18",
+     102399.42
+    ],
+    [
+     "2026-12-21",
+     103037.47
+    ],
+    [
+     "2026-12-22",
+     103838.34
+    ],
+    [
+     "2026-12-23",
+     104647.3
+    ],
+    [
+     "2026-12-28",
+     105365.82
+    ],
+    [
+     "2026-12-29",
+     106248.5
+    ],
+    [
+     "2026-12-30",
+     106229.37
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": null,
+   "error": null,
+   "volatility_pct": 12.6,
+   "return_same_risk_pct": 6.23,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "trend",
+   "name": "Trend",
+   "blurb": "Kjøper aksjer i opptrend, glidende stop-loss.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 103973.76,
+   "cash": 80486.74,
+   "return_pct": 3.974,
+   "max_drawdown_pct": -0.701,
+   "avg_invested_pct": 22.6,
+   "fills": 13,
+   "closed_trades": 4,
+   "win_rate_pct": 50.0,
+   "fees": 130.0,
+   "dividends": 80.81,
+   "positions": [
+    {
+     "symbol": "DDRIL",
+     "qty": 1083,
+     "avg": 2.6,
+     "last": 3.19,
+     "stop": 2.82,
+     "currency": "NOK",
+     "pnl_pct": 22.63
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 114,
+     "avg": 22.51,
+     "last": 34.65,
+     "stop": 28.94,
+     "currency": "NOK",
+     "pnl_pct": 53.92
+    },
+    {
+     "symbol": "KID",
+     "qty": 14,
+     "avg": 150.68,
+     "last": 153.8,
+     "stop": 147.6,
+     "currency": "NOK",
+     "pnl_pct": 2.07
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 251,
+     "avg": 30.42,
+     "last": 32.45,
+     "stop": 30.41,
+     "currency": "NOK",
+     "pnl_pct": 6.69
+    },
+    {
+     "symbol": "NKR",
+     "qty": 240,
+     "avg": 19.01,
+     "last": 24.1,
+     "stop": 22.6,
+     "currency": "NOK",
+     "pnl_pct": 26.78
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-09",
+     "symbol": "DDRIL",
+     "side": "BUY",
+     "qty": 1083,
+     "price": 2.6013,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by open-risk limit"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "AMBU-B.CO",
+     "side": "SELL",
+     "qty": 53,
+     "price": 93.0181,
+     "currency": "DKK",
+     "fx": 1.4328,
+     "fee": 10.0,
+     "pnl": 493.08,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "MORLD",
+     "side": "BUY",
+     "qty": 251,
+     "price": 30.4152,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    },
+    {
+     "date": "2026-12-07",
+     "symbol": "GMAB.CO",
+     "side": "SELL",
+     "qty": 1,
+     "price": 3886.5201,
+     "currency": "DKK",
+     "fx": 1.4382,
+     "fee": 10.0,
+     "pnl": 44.07,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-04",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 114,
+     "price": 22.5113,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "ORNBV.HE",
+     "side": "SELL",
+     "qty": 6,
+     "price": 100.3105,
+     "currency": "EUR",
+     "fx": 10.66282,
+     "fee": 10.0,
+     "pnl": -114.95,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "AMBU-B.CO",
+     "side": "DIV",
+     "qty": 53,
+     "price": 0.56,
+     "currency": "DKK",
+     "fx": 1.4255,
+     "fee": 0.0,
+     "pnl": 42.31,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "GMAB.CO",
+     "side": "BUY",
+     "qty": 1,
+     "price": 3848.9235,
+     "currency": "DKK",
+     "fx": 1.4314,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-25",
+     "symbol": "ELUX-B.ST",
+     "side": "SELL",
+     "qty": 140,
+     "price": 29.6088,
+     "currency": "SEK",
+     "fx": 0.9579,
+     "fee": 10.0,
+     "pnl": -370.39,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-17",
+     "symbol": "KID",
+     "side": "DIV",
+     "qty": 14,
+     "price": 2.75,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 38.5,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-12",
+     "symbol": "KID",
+     "side": "BUY",
+     "qty": 14,
+     "price": 150.6753,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by open-risk limit"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "AMBU-B.CO",
+     "side": "BUY",
+     "qty": 53,
+     "price": 86.3932,
+     "currency": "DKK",
+     "fx": 1.4171,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "ORNBV.HE",
+     "side": "BUY",
+     "qty": 6,
+     "price": 101.951,
+     "currency": "EUR",
+     "fx": 10.6011,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "ELUX-B.ST",
+     "side": "BUY",
+     "qty": 140,
+     "price": 32.2961,
+     "currency": "SEK",
+     "fx": 0.9584,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "NKR",
+     "side": "BUY",
+     "qty": 240,
+     "price": 19.0095,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend; sized by risk per trade"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100124.65
+    ],
+    [
+     "2026-11-12",
+     100041.72
+    ],
+    [
+     "2026-11-13",
+     100568.77
+    ],
+    [
+     "2026-11-16",
+     100637.58
+    ],
+    [
+     "2026-11-17",
+     100378.58
+    ],
+    [
+     "2026-11-18",
+     100289.28
+    ],
+    [
+     "2026-11-19",
+     100165.53
+    ],
+    [
+     "2026-11-20",
+     99932.05
+    ],
+    [
+     "2026-11-23",
+     100267.79
+    ],
+    [
+     "2026-11-24",
+     100308.37
+    ],
+    [
+     "2026-11-25",
+     100153.79
+    ],
+    [
+     "2026-11-26",
+     100236.1
+    ],
+    [
+     "2026-11-27",
+     100941.43
+    ],
+    [
+     "2026-11-30",
+     100740.32
+    ],
+    [
+     "2026-12-01",
+     101001.61
+    ],
+    [
+     "2026-12-02",
+     101619.26
+    ],
+    [
+     "2026-12-03",
+     101490.5
+    ],
+    [
+     "2026-12-04",
+     101729.13
+    ],
+    [
+     "2026-12-07",
+     101321.45
+    ],
+    [
+     "2026-12-08",
+     101129.4
+    ],
+    [
+     "2026-12-09",
+     101240.43
+    ],
+    [
+     "2026-12-10",
+     101586.26
+    ],
+    [
+     "2026-12-11",
+     101309.56
+    ],
+    [
+     "2026-12-14",
+     101378.5
+    ],
+    [
+     "2026-12-15",
+     101409.37
+    ],
+    [
+     "2026-12-16",
+     101639.93
+    ],
+    [
+     "2026-12-17",
+     101845.83
+    ],
+    [
+     "2026-12-18",
+     102164.38
+    ],
+    [
+     "2026-12-21",
+     102181.65
+    ],
+    [
+     "2026-12-22",
+     102480.94
+    ],
+    [
+     "2026-12-23",
+     102798.77
+    ],
+    [
+     "2026-12-28",
+     103612.4
+    ],
+    [
+     "2026-12-29",
+     103953.05
+    ],
+    [
+     "2026-12-30",
+     103973.76
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": -2.255,
+   "error": null,
+   "volatility_pct": 4.6,
+   "return_same_risk_pct": 10.9,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "momentum",
+   "name": "Momentum",
+   "blurb": "Holder de 10 sterkeste siste år (uten siste måned), bytter månedlig.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": 0.085,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 131328.65,
+   "cash": 5730.09,
+   "return_pct": 31.329,
+   "max_drawdown_pct": -4.497,
+   "avg_invested_pct": 95.6,
+   "fills": 16,
+   "closed_trades": 3,
+   "win_rate_pct": 100.0,
+   "fees": 160.0,
+   "dividends": 2767.41,
+   "positions": [
+    {
+     "symbol": "BWLPG",
+     "qty": 45,
+     "avg": 232.12,
+     "last": 245.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.81
+    },
+    {
+     "symbol": "CRNA",
+     "qty": 1282,
+     "avg": 8.32,
+     "last": 9.03,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.48
+    },
+    {
+     "symbol": "FRO",
+     "qty": 23,
+     "avg": 419.61,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 30.31
+    },
+    {
+     "symbol": "HAUTO",
+     "qty": 56,
+     "avg": 171.99,
+     "last": 176.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.86
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 624,
+     "avg": 15.51,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 123.44
+    },
+    {
+     "symbol": "OET",
+     "qty": 12,
+     "avg": 781.39,
+     "last": 963.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 23.24
+    },
+    {
+     "symbol": "OKEA",
+     "qty": 214,
+     "avg": 45.52,
+     "last": 50.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.37
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 186,
+     "avg": 57.83,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.28
+    },
+    {
+     "symbol": "WAWI",
+     "qty": 60,
+     "avg": 160.68,
+     "last": 181.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.89
+    },
+    {
+     "symbol": "ZAP",
+     "qty": 165,
+     "avg": 58.33,
+     "last": 77.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 33.55
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 23,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 540.02,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "BWLPG",
+     "side": "DIV",
+     "qty": 45,
+     "price": 12.7189,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 572.35,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "BWLPG",
+     "side": "BUY",
+     "qty": 45,
+     "price": 232.116,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+109%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 186,
+     "price": 57.8289,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+110%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CRNA",
+     "side": "BUY",
+     "qty": 1282,
+     "price": 8.3242,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+800%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "NSKOG",
+     "side": "SELL",
+     "qty": 267,
+     "price": 38.2808,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 487.33,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "HSHP",
+     "side": "SELL",
+     "qty": 64,
+     "price": 158.9205,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 389.63,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CMBTO",
+     "side": "SELL",
+     "qty": 61,
+     "price": 181.5092,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 1431.45,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "OKEA",
+     "side": "DIV",
+     "qty": 214,
+     "price": 2.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 428.0,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-23",
+     "symbol": "HAUTO",
+     "side": "DIV",
+     "qty": 56,
+     "price": 5.0461,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 282.58,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-20",
+     "symbol": "OET",
+     "side": "DIV",
+     "qty": 12,
+     "price": 68.2976,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 819.57,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-20",
+     "symbol": "HSHP",
+     "side": "DIV",
+     "qty": 64,
+     "price": 1.9514,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 124.89,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "OKEA",
+     "side": "BUY",
+     "qty": 214,
+     "price": 45.5227,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+116%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 61,
+     "price": 157.8789,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+125%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "HAUTO",
+     "side": "BUY",
+     "qty": 56,
+     "price": 171.9859,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+127%)"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     102287.59
+    ],
+    [
+     "2026-11-12",
+     101826.35
+    ],
+    [
+     "2026-11-13",
+     102000.66
+    ],
+    [
+     "2026-11-16",
+     101480.89
+    ],
+    [
+     "2026-11-17",
+     102272.81
+    ],
+    [
+     "2026-11-18",
+     102770.99
+    ],
+    [
+     "2026-11-19",
+     101962.14
+    ],
+    [
+     "2026-11-20",
+     100514.19
+    ],
+    [
+     "2026-11-23",
+     104183.68
+    ],
+    [
+     "2026-11-24",
+     104521.28
+    ],
+    [
+     "2026-11-25",
+     104362.63
+    ],
+    [
+     "2026-11-26",
+     105371.73
+    ],
+    [
+     "2026-11-27",
+     106330.93
+    ],
+    [
+     "2026-11-30",
+     109118.28
+    ],
+    [
+     "2026-12-01",
+     110475.58
+    ],
+    [
+     "2026-12-02",
+     110784.58
+    ],
+    [
+     "2026-12-03",
+     112584.13
+    ],
+    [
+     "2026-12-04",
+     112062.73
+    ],
+    [
+     "2026-12-07",
+     112849.75
+    ],
+    [
+     "2026-12-08",
+     115239.01
+    ],
+    [
+     "2026-12-09",
+     116758.19
+    ],
+    [
+     "2026-12-10",
+     116757.73
+    ],
+    [
+     "2026-12-11",
+     112095.89
+    ],
+    [
+     "2026-12-14",
+     111508.09
+    ],
+    [
+     "2026-12-15",
+     112845.59
+    ],
+    [
+     "2026-12-16",
+     115034.33
+    ],
+    [
+     "2026-12-17",
+     118407.09
+    ],
+    [
+     "2026-12-18",
+     119315.99
+    ],
+    [
+     "2026-12-21",
+     120583.75
+    ],
+    [
+     "2026-12-22",
+     122919.73
+    ],
+    [
+     "2026-12-23",
+     124183.89
+    ],
+    [
+     "2026-12-28",
+     126054.09
+    ],
+    [
+     "2026-12-29",
+     128727.65
+    ],
+    [
+     "2026-12-30",
+     131328.65
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 25.1,
+   "error": null,
+   "volatility_pct": 22.5,
+   "return_same_risk_pct": 17.52,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "momentumbrems",
+   "name": "Momentum med brems",
+   "blurb": "Som Momentum, men en aksje holdes ikke når hjemmemarkedets indeks er under 200-dagerssnittet. Den delen står i kontanter.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 131328.65,
+   "cash": 5730.09,
+   "return_pct": 31.329,
+   "max_drawdown_pct": -4.497,
+   "avg_invested_pct": 95.6,
+   "fills": 16,
+   "closed_trades": 3,
+   "win_rate_pct": 100.0,
+   "fees": 160.0,
+   "dividends": 2767.41,
+   "positions": [
+    {
+     "symbol": "BWLPG",
+     "qty": 45,
+     "avg": 232.12,
+     "last": 245.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.81
+    },
+    {
+     "symbol": "CRNA",
+     "qty": 1282,
+     "avg": 8.32,
+     "last": 9.03,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.48
+    },
+    {
+     "symbol": "FRO",
+     "qty": 23,
+     "avg": 419.61,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 30.31
+    },
+    {
+     "symbol": "HAUTO",
+     "qty": 56,
+     "avg": 171.99,
+     "last": 176.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.86
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 624,
+     "avg": 15.51,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 123.44
+    },
+    {
+     "symbol": "OET",
+     "qty": 12,
+     "avg": 781.39,
+     "last": 963.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 23.24
+    },
+    {
+     "symbol": "OKEA",
+     "qty": 214,
+     "avg": 45.52,
+     "last": 50.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.37
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 186,
+     "avg": 57.83,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.28
+    },
+    {
+     "symbol": "WAWI",
+     "qty": 60,
+     "avg": 160.68,
+     "last": 181.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.89
+    },
+    {
+     "symbol": "ZAP",
+     "qty": 165,
+     "avg": 58.33,
+     "last": 77.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 33.55
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 23,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 540.02,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "BWLPG",
+     "side": "DIV",
+     "qty": 45,
+     "price": 12.7189,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 572.35,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "BWLPG",
+     "side": "BUY",
+     "qty": 45,
+     "price": 232.116,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+109%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 186,
+     "price": 57.8289,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+110%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CRNA",
+     "side": "BUY",
+     "qty": 1282,
+     "price": 8.3242,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+800%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "NSKOG",
+     "side": "SELL",
+     "qty": 267,
+     "price": 38.2808,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 487.33,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "HSHP",
+     "side": "SELL",
+     "qty": 64,
+     "price": 158.9205,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 389.63,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CMBTO",
+     "side": "SELL",
+     "qty": 61,
+     "price": 181.5092,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 1431.45,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "OKEA",
+     "side": "DIV",
+     "qty": 214,
+     "price": 2.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 428.0,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-23",
+     "symbol": "HAUTO",
+     "side": "DIV",
+     "qty": 56,
+     "price": 5.0461,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 282.58,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-20",
+     "symbol": "OET",
+     "side": "DIV",
+     "qty": 12,
+     "price": 68.2976,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 819.57,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-20",
+     "symbol": "HSHP",
+     "side": "DIV",
+     "qty": 64,
+     "price": 1.9514,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 124.89,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "OKEA",
+     "side": "BUY",
+     "qty": 214,
+     "price": 45.5227,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+116%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 61,
+     "price": 157.8789,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+125%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "HAUTO",
+     "side": "BUY",
+     "qty": 56,
+     "price": 171.9859,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+127%)"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     102287.59
+    ],
+    [
+     "2026-11-12",
+     101826.35
+    ],
+    [
+     "2026-11-13",
+     102000.66
+    ],
+    [
+     "2026-11-16",
+     101480.89
+    ],
+    [
+     "2026-11-17",
+     102272.81
+    ],
+    [
+     "2026-11-18",
+     102770.99
+    ],
+    [
+     "2026-11-19",
+     101962.14
+    ],
+    [
+     "2026-11-20",
+     100514.19
+    ],
+    [
+     "2026-11-23",
+     104183.68
+    ],
+    [
+     "2026-11-24",
+     104521.28
+    ],
+    [
+     "2026-11-25",
+     104362.63
+    ],
+    [
+     "2026-11-26",
+     105371.73
+    ],
+    [
+     "2026-11-27",
+     106330.93
+    ],
+    [
+     "2026-11-30",
+     109118.28
+    ],
+    [
+     "2026-12-01",
+     110475.58
+    ],
+    [
+     "2026-12-02",
+     110784.58
+    ],
+    [
+     "2026-12-03",
+     112584.13
+    ],
+    [
+     "2026-12-04",
+     112062.73
+    ],
+    [
+     "2026-12-07",
+     112849.75
+    ],
+    [
+     "2026-12-08",
+     115239.01
+    ],
+    [
+     "2026-12-09",
+     116758.19
+    ],
+    [
+     "2026-12-10",
+     116757.73
+    ],
+    [
+     "2026-12-11",
+     112095.89
+    ],
+    [
+     "2026-12-14",
+     111508.09
+    ],
+    [
+     "2026-12-15",
+     112845.59
+    ],
+    [
+     "2026-12-16",
+     115034.33
+    ],
+    [
+     "2026-12-17",
+     118407.09
+    ],
+    [
+     "2026-12-18",
+     119315.99
+    ],
+    [
+     "2026-12-21",
+     120583.75
+    ],
+    [
+     "2026-12-22",
+     122919.73
+    ],
+    [
+     "2026-12-23",
+     124183.89
+    ],
+    [
+     "2026-12-28",
+     126054.09
+    ],
+    [
+     "2026-12-29",
+     128727.65
+    ],
+    [
+     "2026-12-30",
+     131328.65
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 25.1,
+   "error": null,
+   "volatility_pct": 22.5,
+   "return_same_risk_pct": 17.52,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "momentumstopp",
+   "name": "Momentum med stopp",
+   "blurb": "Som Momentum, men en aksje som faller 10 % etter kjøp selges. Pengene står i kontanter til neste månedsbytte.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 128689.12,
+   "cash": 14646.56,
+   "return_pct": 28.689,
+   "max_drawdown_pct": -4.496,
+   "avg_invested_pct": 93.4,
+   "fills": 17,
+   "closed_trades": 4,
+   "win_rate_pct": 75.0,
+   "fees": 170.0,
+   "dividends": 2782.33,
+   "positions": [
+    {
+     "symbol": "BWLPG",
+     "qty": 45,
+     "avg": 232.12,
+     "last": 245.6,
+     "stop": 198.24,
+     "currency": "NOK",
+     "pnl_pct": 5.81
+    },
+    {
+     "symbol": "CRNA",
+     "qty": 1282,
+     "avg": 8.32,
+     "last": 9.03,
+     "stop": 7.5,
+     "currency": "NOK",
+     "pnl_pct": 8.48
+    },
+    {
+     "symbol": "FRO",
+     "qty": 23,
+     "avg": 419.61,
+     "last": 546.8,
+     "stop": 414.91,
+     "currency": "NOK",
+     "pnl_pct": 30.31
+    },
+    {
+     "symbol": "HAUTO",
+     "qty": 56,
+     "avg": 171.99,
+     "last": 176.9,
+     "stop": 147.86,
+     "currency": "NOK",
+     "pnl_pct": 2.86
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 624,
+     "avg": 15.51,
+     "last": 34.65,
+     "stop": 20.39,
+     "currency": "NOK",
+     "pnl_pct": 123.44
+    },
+    {
+     "symbol": "OKEA",
+     "qty": 214,
+     "avg": 45.52,
+     "last": 50.7,
+     "stop": 42.37,
+     "currency": "NOK",
+     "pnl_pct": 11.37
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 186,
+     "avg": 57.83,
+     "last": 68.4,
+     "stop": 51.48,
+     "currency": "NOK",
+     "pnl_pct": 18.28
+    },
+    {
+     "symbol": "WAWI",
+     "qty": 60,
+     "avg": 160.68,
+     "last": 181.4,
+     "stop": 147.24,
+     "currency": "NOK",
+     "pnl_pct": 12.89
+    },
+    {
+     "symbol": "ZAP",
+     "qty": 165,
+     "avg": 58.33,
+     "last": 77.9,
+     "stop": 54.09,
+     "currency": "NOK",
+     "pnl_pct": 33.55
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-15",
+     "symbol": "OET",
+     "side": "SELL",
+     "qty": 12,
+     "price": 742.6285,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -475.14,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 23,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 540.02,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "BWLPG",
+     "side": "DIV",
+     "qty": 45,
+     "price": 12.7189,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 572.35,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "BWLPG",
+     "side": "BUY",
+     "qty": 45,
+     "price": 232.116,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+109%), stop -10%"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 186,
+     "price": 57.8289,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+110%), stop -10%"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CRNA",
+     "side": "BUY",
+     "qty": 1282,
+     "price": 8.3242,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+800%), stop -10%"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CMBTO",
+     "side": "SELL",
+     "qty": 61,
+     "price": 181.5092,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 1431.45,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "HSHP",
+     "side": "SELL",
+     "qty": 64,
+     "price": 158.9205,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 389.63,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "NSKOG",
+     "side": "SELL",
+     "qty": 267,
+     "price": 38.2808,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 487.33,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "OKEA",
+     "side": "DIV",
+     "qty": 214,
+     "price": 2.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 428.0,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-23",
+     "symbol": "HAUTO",
+     "side": "DIV",
+     "qty": 56,
+     "price": 5.0461,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 282.58,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-20",
+     "symbol": "OET",
+     "side": "DIV",
+     "qty": 12,
+     "price": 69.377,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 832.52,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-20",
+     "symbol": "HSHP",
+     "side": "DIV",
+     "qty": 64,
+     "price": 1.9822,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 126.86,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "OKEA",
+     "side": "BUY",
+     "qty": 214,
+     "price": 45.5227,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+116%), stop -10%"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 61,
+     "price": 157.8789,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+125%), stop -10%"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     102287.59
+    ],
+    [
+     "2026-11-12",
+     101826.35
+    ],
+    [
+     "2026-11-13",
+     102000.66
+    ],
+    [
+     "2026-11-16",
+     101480.89
+    ],
+    [
+     "2026-11-17",
+     102272.81
+    ],
+    [
+     "2026-11-18",
+     102770.99
+    ],
+    [
+     "2026-11-19",
+     101962.14
+    ],
+    [
+     "2026-11-20",
+     100529.11
+    ],
+    [
+     "2026-11-23",
+     104198.61
+    ],
+    [
+     "2026-11-24",
+     104536.2
+    ],
+    [
+     "2026-11-25",
+     104377.56
+    ],
+    [
+     "2026-11-26",
+     105386.66
+    ],
+    [
+     "2026-11-27",
+     106345.86
+    ],
+    [
+     "2026-11-30",
+     109133.21
+    ],
+    [
+     "2026-12-01",
+     110490.5
+    ],
+    [
+     "2026-12-02",
+     110799.51
+    ],
+    [
+     "2026-12-03",
+     112599.06
+    ],
+    [
+     "2026-12-04",
+     112077.66
+    ],
+    [
+     "2026-12-07",
+     112864.68
+    ],
+    [
+     "2026-12-08",
+     115253.94
+    ],
+    [
+     "2026-12-09",
+     116773.12
+    ],
+    [
+     "2026-12-10",
+     116772.66
+    ],
+    [
+     "2026-12-11",
+     112110.82
+    ],
+    [
+     "2026-12-14",
+     111523.02
+    ],
+    [
+     "2026-12-15",
+     112666.06
+    ],
+    [
+     "2026-12-16",
+     114866.8
+    ],
+    [
+     "2026-12-17",
+     117759.56
+    ],
+    [
+     "2026-12-18",
+     118668.46
+    ],
+    [
+     "2026-12-21",
+     119468.22
+    ],
+    [
+     "2026-12-22",
+     121564.2
+    ],
+    [
+     "2026-12-23",
+     122708.36
+    ],
+    [
+     "2026-12-28",
+     124266.56
+    ],
+    [
+     "2026-12-29",
+     126424.12
+    ],
+    [
+     "2026-12-30",
+     128689.12
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 22.46,
+   "error": null,
+   "volatility_pct": 21.8,
+   "return_same_risk_pct": 16.58,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "momentum20",
+   "name": "Momentum 20",
+   "blurb": "Som Momentum, men 20 aksjer, og hele potten (salg + utbytte) fordeles på de nye kjøpene ved månedsbyttet.",
+   "benchmark": false,
+   "variant_of": "momentum",
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": "dot",
+   "last_date": "2026-12-30",
+   "equity": 123826.28,
+   "cash": 1615.1,
+   "return_pct": 23.826,
+   "max_drawdown_pct": -3.965,
+   "avg_invested_pct": 98.0,
+   "fills": 30,
+   "closed_trades": 6,
+   "win_rate_pct": 83.3,
+   "fees": 300.0,
+   "dividends": 1579.48,
+   "positions": [
+    {
+     "symbol": "BNOR",
+     "qty": 14,
+     "avg": 523.26,
+     "last": 520.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.62
+    },
+    {
+     "symbol": "BWLPG",
+     "qty": 25,
+     "avg": 206.7,
+     "last": 245.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.82
+    },
+    {
+     "symbol": "CRNA",
+     "qty": 875,
+     "avg": 8.32,
+     "last": 9.03,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.48
+    },
+    {
+     "symbol": "DNO",
+     "qty": 352,
+     "avg": 20.99,
+     "last": 21.66,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 3.19
+    },
+    {
+     "symbol": "EQNR",
+     "qty": 18,
+     "avg": 400.0,
+     "last": 395.1,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -1.22
+    },
+    {
+     "symbol": "FRO",
+     "qty": 12,
+     "avg": 419.61,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 30.31
+    },
+    {
+     "symbol": "GOD",
+     "qty": 350,
+     "avg": 14.91,
+     "last": 17.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.4
+    },
+    {
+     "symbol": "HAFNI",
+     "qty": 60,
+     "avg": 86.54,
+     "last": 92.35,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 6.71
+    },
+    {
+     "symbol": "HAUTO",
+     "qty": 30,
+     "avg": 171.99,
+     "last": 176.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.86
+    },
+    {
+     "symbol": "HSHP",
+     "qty": 34,
+     "avg": 152.68,
+     "last": 179.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 17.37
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 337,
+     "avg": 15.51,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 123.44
+    },
+    {
+     "symbol": "NSKOG",
+     "qty": 144,
+     "avg": 36.42,
+     "last": 43.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.72
+    },
+    {
+     "symbol": "OET",
+     "qty": 6,
+     "avg": 781.39,
+     "last": 963.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 23.24
+    },
+    {
+     "symbol": "OKEA",
+     "qty": 115,
+     "avg": 45.52,
+     "last": 50.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.37
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 98,
+     "avg": 54.23,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 26.14
+    },
+    {
+     "symbol": "VAR",
+     "qty": 162,
+     "avg": 45.22,
+     "last": 45.78,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.23
+    },
+    {
+     "symbol": "WAWI",
+     "qty": 32,
+     "avg": 160.68,
+     "last": 181.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.89
+    },
+    {
+     "symbol": "ZAP",
+     "qty": 89,
+     "avg": 58.33,
+     "last": 77.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 33.55
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-18",
+     "symbol": "HSHP",
+     "side": "DIV",
+     "qty": 34,
+     "price": 1.9962,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 67.87,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 12,
+     "price": 23.4304,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 281.16,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "BWLPG",
+     "side": "DIV",
+     "qty": 25,
+     "price": 12.7189,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 317.97,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "DNO",
+     "side": "BUY",
+     "qty": 352,
+     "price": 20.9905,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 20 momentum 12-1 (+76%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "BNOR",
+     "side": "BUY",
+     "qty": 14,
+     "price": 523.2615,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 20 momentum 12-1 (+85%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "EQNR",
+     "side": "BUY",
+     "qty": 18,
+     "price": 399.9999,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 20 momentum 12-1 (+91%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "VAR",
+     "side": "BUY",
+     "qty": 162,
+     "price": 45.2226,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 20 momentum 12-1 (+97%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CRNA",
+     "side": "BUY",
+     "qty": 875,
+     "price": 8.3242,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 20 momentum 12-1 (+800%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "WWI",
+     "side": "SELL",
+     "qty": 5,
+     "price": 921.539,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 185.49,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "WWIB",
+     "side": "SELL",
+     "qty": 6,
+     "price": 887.556,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 320.84,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "NORAM",
+     "side": "SELL",
+     "qty": 117,
+     "price": 42.9785,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -202.32,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SUBC",
+     "side": "SELL",
+     "qty": 16,
+     "price": 379.81,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 1002.03,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "PLT",
+     "side": "SELL",
+     "qty": 464,
+     "price": 14.9525,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 1728.57,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CMBTO",
+     "side": "SELL",
+     "qty": 33,
+     "price": 181.5092,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 769.8,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "OKEA",
+     "side": "DIV",
+     "qty": 115,
+     "price": 2.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 230.0,
+     "reason": "dividend"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     101407.05
+    ],
+    [
+     "2026-11-12",
+     100947.23
+    ],
+    [
+     "2026-11-13",
+     101393.91
+    ],
+    [
+     "2026-11-16",
+     101359.91
+    ],
+    [
+     "2026-11-17",
+     102111.28
+    ],
+    [
+     "2026-11-18",
+     102366.13
+    ],
+    [
+     "2026-11-19",
+     101948.73
+    ],
+    [
+     "2026-11-20",
+     100174.98
+    ],
+    [
+     "2026-11-23",
+     103162.77
+    ],
+    [
+     "2026-11-24",
+     102470.9
+    ],
+    [
+     "2026-11-25",
+     102342.21
+    ],
+    [
+     "2026-11-26",
+     103562.84
+    ],
+    [
+     "2026-11-27",
+     104926.02
+    ],
+    [
+     "2026-11-30",
+     107607.65
+    ],
+    [
+     "2026-12-01",
+     109344.66
+    ],
+    [
+     "2026-12-02",
+     109800.66
+    ],
+    [
+     "2026-12-03",
+     110578.87
+    ],
+    [
+     "2026-12-04",
+     110193.63
+    ],
+    [
+     "2026-12-07",
+     111309.13
+    ],
+    [
+     "2026-12-08",
+     112794.79
+    ],
+    [
+     "2026-12-09",
+     114090.89
+    ],
+    [
+     "2026-12-10",
+     114023.65
+    ],
+    [
+     "2026-12-11",
+     109566.91
+    ],
+    [
+     "2026-12-14",
+     109700.59
+    ],
+    [
+     "2026-12-15",
+     109814.63
+    ],
+    [
+     "2026-12-16",
+     110900.04
+    ],
+    [
+     "2026-12-17",
+     113119.25
+    ],
+    [
+     "2026-12-18",
+     114486.3
+    ],
+    [
+     "2026-12-21",
+     116074.15
+    ],
+    [
+     "2026-12-22",
+     117848.81
+    ],
+    [
+     "2026-12-23",
+     118263.94
+    ],
+    [
+     "2026-12-28",
+     119965.98
+    ],
+    [
+     "2026-12-29",
+     122427.82
+    ],
+    [
+     "2026-12-30",
+     123826.28
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 17.597,
+   "error": null,
+   "volatility_pct": 20.2,
+   "return_same_risk_pct": 14.9,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "tilbakefall",
+   "name": "Tilbakefall",
+   "blurb": "Kjøper korte dipper i aksjer i opptrend.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 99383.1,
+   "cash": 90513.9,
+   "return_pct": -0.617,
+   "max_drawdown_pct": -1.638,
+   "avg_invested_pct": 20.7,
+   "fills": 63,
+   "closed_trades": 30,
+   "win_rate_pct": 66.7,
+   "fees": 630.0,
+   "dividends": 0.0,
+   "positions": [
+    {
+     "symbol": "IDEX",
+     "qty": 170,
+     "avg": 12.36,
+     "last": 12.25,
+     "stop": 9.68,
+     "currency": "NOK",
+     "pnl_pct": -0.86
+    },
+    {
+     "symbol": "NTI",
+     "qty": 2763,
+     "avg": 1.19,
+     "last": 1.14,
+     "stop": 0.98,
+     "currency": "NOK",
+     "pnl_pct": -4.25
+    },
+    {
+     "symbol": "PLT",
+     "qty": 269,
+     "avg": 13.89,
+     "last": 13.52,
+     "stop": 12.04,
+     "currency": "NOK",
+     "pnl_pct": -2.64
+    }
+   ],
+   "pending": [
+    {
+     "side": "SELL",
+     "qty": 269,
+     "symbol": "PLT",
+     "reason": "time exit"
+    },
+    {
+     "side": "BUY",
+     "qty": 117,
+     "symbol": "APR",
+     "reason": "dip in uptrend (RSI 4); sized by risk per trade"
+    }
+   ],
+   "last_fills": [
+    {
+     "date": "2026-12-29",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 170,
+     "price": 12.3562,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 8); sized by risk per trade"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "NTI",
+     "side": "BUY",
+     "qty": 2763,
+     "price": 1.1906,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 7); sized by risk per trade"
+    },
+    {
+     "date": "2026-12-28",
+     "symbol": "ESSITY-B.ST",
+     "side": "SELL",
+     "qty": 45,
+     "price": 293.0534,
+     "currency": "SEK",
+     "fx": 0.9451,
+     "fee": 10.0,
+     "pnl": 130.71,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-28",
+     "symbol": "AZN.ST",
+     "side": "SELL",
+     "qty": 4,
+     "price": 1858.0705,
+     "currency": "SEK",
+     "fx": 0.9451,
+     "fee": 10.0,
+     "pnl": -3.79,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-23",
+     "symbol": "PLT",
+     "side": "BUY",
+     "qty": 269,
+     "price": 13.8869,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 6); sized by risk per trade"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "ESSITY-B.ST",
+     "side": "BUY",
+     "qty": 45,
+     "price": 289.7448,
+     "currency": "SEK",
+     "fx": 0.9446,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 10); sized by open-risk limit"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "KNEBV.HE",
+     "side": "SELL",
+     "qty": 15,
+     "price": 59.8301,
+     "currency": "EUR",
+     "fx": 10.62452,
+     "fee": 10.0,
+     "pnl": 108.02,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "PUBLI",
+     "side": "SELL",
+     "qty": 363,
+     "price": 18.8206,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 103.01,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "SHB-A.ST",
+     "side": "SELL",
+     "qty": 76,
+     "price": 155.3223,
+     "currency": "SEK",
+     "fx": 0.9469,
+     "fee": 10.0,
+     "pnl": 65.22,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "ASSA-B.ST",
+     "side": "SELL",
+     "qty": 29,
+     "price": 391.3043,
+     "currency": "SEK",
+     "fx": 0.9469,
+     "fee": 10.0,
+     "pnl": 36.94,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-18",
+     "symbol": "PUBLI",
+     "side": "BUY",
+     "qty": 363,
+     "price": 18.5092,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 2); sized by open-risk limit"
+    },
+    {
+     "date": "2026-12-18",
+     "symbol": "KNEBV.HE",
+     "side": "BUY",
+     "qty": 15,
+     "price": 59.0895,
+     "currency": "EUR",
+     "fx": 10.64887,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 2); sized by risk per trade"
+    },
+    {
+     "date": "2026-12-18",
+     "symbol": "AZN.ST",
+     "side": "BUY",
+     "qty": 4,
+     "price": 1856.4277,
+     "currency": "SEK",
+     "fx": 0.9464,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 1); sized by risk per trade"
+    },
+    {
+     "date": "2026-12-17",
+     "symbol": "FORTUM.HE",
+     "side": "SELL",
+     "qty": 31,
+     "price": 21.6092,
+     "currency": "EUR",
+     "fx": 10.6796,
+     "fee": 10.0,
+     "pnl": -292.08,
+     "reason": "time exit"
+    },
+    {
+     "date": "2026-12-17",
+     "symbol": "HM-B.ST",
+     "side": "SELL",
+     "qty": 51,
+     "price": 168.4158,
+     "currency": "SEK",
+     "fx": 0.9469,
+     "fee": 10.0,
+     "pnl": -416.74,
+     "reason": "time exit"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100066.05
+    ],
+    [
+     "2026-11-12",
+     100096.05
+    ],
+    [
+     "2026-11-13",
+     100246.93
+    ],
+    [
+     "2026-11-16",
+     100139.4
+    ],
+    [
+     "2026-11-17",
+     99860.78
+    ],
+    [
+     "2026-11-18",
+     99459.99
+    ],
+    [
+     "2026-11-19",
+     99653.69
+    ],
+    [
+     "2026-11-20",
+     98684.15
+    ],
+    [
+     "2026-11-23",
+     99126.17
+    ],
+    [
+     "2026-11-24",
+     98852.23
+    ],
+    [
+     "2026-11-25",
+     98605.14
+    ],
+    [
+     "2026-11-26",
+     98930.16
+    ],
+    [
+     "2026-11-27",
+     99190.88
+    ],
+    [
+     "2026-11-30",
+     99320.66
+    ],
+    [
+     "2026-12-01",
+     99350.63
+    ],
+    [
+     "2026-12-02",
+     99543.7
+    ],
+    [
+     "2026-12-03",
+     99406.81
+    ],
+    [
+     "2026-12-04",
+     99828.64
+    ],
+    [
+     "2026-12-07",
+     99816.77
+    ],
+    [
+     "2026-12-08",
+     99752.92
+    ],
+    [
+     "2026-12-09",
+     99847.6
+    ],
+    [
+     "2026-12-10",
+     99568.02
+    ],
+    [
+     "2026-12-11",
+     99523.69
+    ],
+    [
+     "2026-12-14",
+     99756.47
+    ],
+    [
+     "2026-12-15",
+     99718.48
+    ],
+    [
+     "2026-12-16",
+     99120.23
+    ],
+    [
+     "2026-12-17",
+     99031.47
+    ],
+    [
+     "2026-12-18",
+     99210.68
+    ],
+    [
+     "2026-12-21",
+     99279.69
+    ],
+    [
+     "2026-12-22",
+     99492.13
+    ],
+    [
+     "2026-12-23",
+     99697.53
+    ],
+    [
+     "2026-12-28",
+     99474.86
+    ],
+    [
+     "2026-12-29",
+     99334.52
+    ],
+    [
+     "2026-12-30",
+     99383.1
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": -6.846,
+   "error": null,
+   "volatility_pct": 4.6,
+   "return_same_risk_pct": -1.68,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "sentiment",
+   "name": "Sentiment",
+   "blurb": "Trend, men kjøper bare når aksjescore er 60 eller høyere.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 103349.68,
+   "cash": 75373.78,
+   "return_pct": 3.35,
+   "max_drawdown_pct": -0.779,
+   "avg_invested_pct": 31.1,
+   "fills": 11,
+   "closed_trades": 3,
+   "win_rate_pct": 0.0,
+   "fees": 110.0,
+   "dividends": 112.7,
+   "positions": [
+    {
+     "symbol": "AFG",
+     "qty": 25,
+     "avg": 199.1,
+     "last": 231.5,
+     "stop": 223.38,
+     "currency": "NOK",
+     "pnl_pct": 16.27
+    },
+    {
+     "symbol": "IDEX",
+     "qty": 178,
+     "avg": 12.21,
+     "last": 12.25,
+     "stop": 11.17,
+     "currency": "NOK",
+     "pnl_pct": 0.36
+    },
+    {
+     "symbol": "MEDI",
+     "qty": 20,
+     "avg": 325.16,
+     "last": 351.0,
+     "stop": 337.07,
+     "currency": "NOK",
+     "pnl_pct": 7.95
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 222,
+     "avg": 26.86,
+     "last": 32.45,
+     "stop": 30.41,
+     "currency": "NOK",
+     "pnl_pct": 20.8
+    },
+    {
+     "symbol": "NKR",
+     "qty": 240,
+     "avg": 19.01,
+     "last": 24.1,
+     "stop": 22.6,
+     "currency": "NOK",
+     "pnl_pct": 26.78
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-15",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 178,
+     "price": 12.2061,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.45; sized by risk per trade"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "MOWI",
+     "side": "SELL",
+     "qty": 49,
+     "price": 226.1939,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -6.03,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "AFG",
+     "side": "BUY",
+     "qty": 25,
+     "price": 199.0995,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.67; sized by open-risk limit"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "MEDI",
+     "side": "BUY",
+     "qty": 20,
+     "price": 325.1625,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.57; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-25",
+     "symbol": "SALM",
+     "side": "SELL",
+     "qty": 13,
+     "price": 569.715,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -316.56,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-25",
+     "symbol": "ENDUR",
+     "side": "SELL",
+     "qty": 29,
+     "price": 135.8035,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -156.94,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-13",
+     "symbol": "ENDUR",
+     "side": "BUY",
+     "qty": 29,
+     "price": 140.8704,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.49; sized by open-risk limit"
+    },
+    {
+     "date": "2026-11-13",
+     "symbol": "MOWI",
+     "side": "DIV",
+     "qty": 49,
+     "price": 2.3,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 112.7,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "SALM",
+     "side": "BUY",
+     "qty": 13,
+     "price": 593.2965,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.60; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "MOWI",
+     "side": "BUY",
+     "qty": 49,
+     "price": 226.113,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.58; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "MORLD",
+     "side": "BUY",
+     "qty": 222,
+     "price": 26.8634,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.55; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "NKR",
+     "side": "BUY",
+     "qty": 240,
+     "price": 19.0095,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.52; sized by risk per trade"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100134.25
+    ],
+    [
+     "2026-11-12",
+     99892.35
+    ],
+    [
+     "2026-11-13",
+     100176.61
+    ],
+    [
+     "2026-11-16",
+     100207.31
+    ],
+    [
+     "2026-11-17",
+     100400.31
+    ],
+    [
+     "2026-11-18",
+     100547.91
+    ],
+    [
+     "2026-11-19",
+     100159.61
+    ],
+    [
+     "2026-11-20",
+     100062.91
+    ],
+    [
+     "2026-11-23",
+     100686.11
+    ],
+    [
+     "2026-11-24",
+     100223.71
+    ],
+    [
+     "2026-11-25",
+     100406.0
+    ],
+    [
+     "2026-11-26",
+     100720.16
+    ],
+    [
+     "2026-11-27",
+     101098.06
+    ],
+    [
+     "2026-11-30",
+     101354.46
+    ],
+    [
+     "2026-12-01",
+     101094.56
+    ],
+    [
+     "2026-12-02",
+     101728.66
+    ],
+    [
+     "2026-12-03",
+     101685.36
+    ],
+    [
+     "2026-12-04",
+     102015.76
+    ],
+    [
+     "2026-12-07",
+     102248.66
+    ],
+    [
+     "2026-12-08",
+     102531.96
+    ],
+    [
+     "2026-12-09",
+     102792.36
+    ],
+    [
+     "2026-12-10",
+     102686.06
+    ],
+    [
+     "2026-12-11",
+     102133.96
+    ],
+    [
+     "2026-12-14",
+     102106.67
+    ],
+    [
+     "2026-12-15",
+     102088.58
+    ],
+    [
+     "2026-12-16",
+     102068.68
+    ],
+    [
+     "2026-12-17",
+     101991.18
+    ],
+    [
+     "2026-12-18",
+     102374.88
+    ],
+    [
+     "2026-12-21",
+     102511.78
+    ],
+    [
+     "2026-12-22",
+     102593.88
+    ],
+    [
+     "2026-12-23",
+     102774.48
+    ],
+    [
+     "2026-12-28",
+     103331.08
+    ],
+    [
+     "2026-12-29",
+     103417.08
+    ],
+    [
+     "2026-12-30",
+     103349.68
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": -2.879,
+   "error": null,
+   "volatility_pct": 4.5,
+   "return_same_risk_pct": 9.46,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "sprakmodell",
+   "name": "Språkmodell",
+   "blurb": "Trend, men en språkmodell (Claude Haiku) avgjør hvilke aksjer som kjøpes. Skriver dagbok.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 102988.29,
+   "cash": 74319.19,
+   "return_pct": 2.988,
+   "max_drawdown_pct": -0.892,
+   "avg_invested_pct": 24.7,
+   "fills": 8,
+   "closed_trades": 2,
+   "win_rate_pct": 0.0,
+   "fees": 80.0,
+   "dividends": 0.0,
+   "positions": [
+    {
+     "symbol": "MEDI",
+     "qty": 18,
+     "avg": 316.16,
+     "last": 351.0,
+     "stop": 337.07,
+     "currency": "NOK",
+     "pnl_pct": 11.02
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 222,
+     "avg": 26.86,
+     "last": 32.45,
+     "stop": 30.41,
+     "currency": "NOK",
+     "pnl_pct": 20.8
+    },
+    {
+     "symbol": "NKR",
+     "qty": 240,
+     "avg": 19.01,
+     "last": 24.1,
+     "stop": 22.6,
+     "currency": "NOK",
+     "pnl_pct": 26.78
+    },
+    {
+     "symbol": "SNTIA",
+     "qty": 88,
+     "avg": 101.65,
+     "last": 106.4,
+     "stop": 101.74,
+     "currency": "NOK",
+     "pnl_pct": 4.67
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-08",
+     "symbol": "SNTIA",
+     "side": "BUY",
+     "qty": 88,
+     "price": 101.6508,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.40; sized by risk per trade"
+    },
+    {
+     "date": "2026-12-07",
+     "symbol": "GMAB.CO",
+     "side": "SELL",
+     "qty": 1,
+     "price": 3886.5201,
+     "currency": "DKK",
+     "fx": 1.4382,
+     "fee": 10,
+     "pnl": -391.92,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-04",
+     "symbol": "GMAB.CO",
+     "side": "BUY",
+     "qty": 1,
+     "price": 4152.075,
+     "currency": "DKK",
+     "fx": 1.4357,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.35; sized by risk per trade"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "ORNBV.HE",
+     "side": "SELL",
+     "qty": 6,
+     "price": 100.3105,
+     "currency": "EUR",
+     "fx": 10.66282,
+     "fee": 10,
+     "pnl": -114.95,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "MORLD",
+     "side": "BUY",
+     "qty": 222,
+     "price": 26.8634,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.30; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "MEDI",
+     "side": "BUY",
+     "qty": 18,
+     "price": 316.158,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.30; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "ORNBV.HE",
+     "side": "BUY",
+     "qty": 6,
+     "price": 101.951,
+     "currency": "EUR",
+     "fx": 10.6011,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.30; sized by risk per trade"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "NKR",
+     "side": "BUY",
+     "qty": 240,
+     "price": 19.0095,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.30; sized by risk per trade"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100075.5
+    ],
+    [
+     "2026-11-12",
+     100015.81
+    ],
+    [
+     "2026-11-13",
+     100167.61
+    ],
+    [
+     "2026-11-16",
+     100201.6
+    ],
+    [
+     "2026-11-17",
+     100164.99
+    ],
+    [
+     "2026-11-18",
+     100234.66
+    ],
+    [
+     "2026-11-19",
+     100005.23
+    ],
+    [
+     "2026-11-20",
+     100012.44
+    ],
+    [
+     "2026-11-23",
+     100387.36
+    ],
+    [
+     "2026-11-24",
+     100788.66
+    ],
+    [
+     "2026-11-25",
+     100951.1
+    ],
+    [
+     "2026-11-26",
+     101141.22
+    ],
+    [
+     "2026-11-27",
+     101476.42
+    ],
+    [
+     "2026-11-30",
+     101580.8
+    ],
+    [
+     "2026-12-01",
+     101609.6
+    ],
+    [
+     "2026-12-02",
+     102108.83
+    ],
+    [
+     "2026-12-03",
+     101713.4
+    ],
+    [
+     "2026-12-04",
+     101906.48
+    ],
+    [
+     "2026-12-07",
+     101686.66
+    ],
+    [
+     "2026-12-08",
+     101851.49
+    ],
+    [
+     "2026-12-09",
+     101921.59
+    ],
+    [
+     "2026-12-10",
+     101786.99
+    ],
+    [
+     "2026-12-11",
+     101324.79
+    ],
+    [
+     "2026-12-14",
+     101479.09
+    ],
+    [
+     "2026-12-15",
+     101406.39
+    ],
+    [
+     "2026-12-16",
+     101287.29
+    ],
+    [
+     "2026-12-17",
+     101198.29
+    ],
+    [
+     "2026-12-18",
+     101700.59
+    ],
+    [
+     "2026-12-21",
+     101937.39
+    ],
+    [
+     "2026-12-22",
+     102168.29
+    ],
+    [
+     "2026-12-23",
+     102336.79
+    ],
+    [
+     "2026-12-28",
+     102957.09
+    ],
+    [
+     "2026-12-29",
+     103080.99
+    ],
+    [
+     "2026-12-30",
+     102988.29
+    ]
+   ],
+   "journal": {
+    "date": "2026-12-30",
+    "lines": [
+     "NKR (NEKKAR) +0.35: Starkt momentum på alla tidsperioder och kursen nära årshögsta; finanskalendern är neutral.",
+     "MORLD (MORELD) +0.35: Mycket stark trend över 126 dagar, positiv veckoutveckling och kursen nära högsta.",
+     "SNTIA (SENTIA) +0.30: Jämn uppgång med god momentum på 20 dagar och kursen nära 52-veckorshögsta.",
+     "DDRIL (DOLPHIN DRILLING) +0.30: Starkt momentum efter ett nytt långtidskontrakt för Borgland Dolphin, men volatiliteten är hög.",
+     "SMOP (SMARTOPTICS GROUP) +0.30: Jämn och positiv trend över 60 och 126 dagar med måttlig volatilitet och kursen nära högsta.",
+     "SUBC (SUBSEA 7) +0.30: Stabil uppgång i alla tidsperioder, på årshögsta och med relativt låg volatilitet.",
+     "MEDI (MEDISTIM) +0.25: Stabil uppgang över 60 och 126 dagar, men svagare de senaste 20 dagarna och nära toppen.",
+     "CMBTO (CMB.TECH) +0.25: Kraftig veckouppgång och kurs på årshögsta, men en del av uppgången kan redan vara prissatt.",
+     "ZAP (ZAPTEC) +0.20: Stabil uppåttrend över 20 och 126 dagar och kursen nära högsta, med neutral kalenderinfo.",
+     "ENDUR (ENDÚR) +0.20: Stabil uppgång över 60 och 126 dagar nära högsta, men emissionen av ersättningsaktier i samband med förvärvet ger viss utspädningsrisk.",
+     "FRO (FRONTLINE) +0.15: Stark kortsiktig rörelse på +12 % i veckan och kurs på årshögsta, men 60-dagarsutvecklingen är svagare.",
+     "OET (OKEANIS ECO TANKER) +0.10 (sprik 0.30 mellom 3 svar): Stark 126-dagarsutveckling, men efter en kraftig veckouppgång är risken för återgång förhöjd.",
+     "HUNT (HUNTER GROUP) -0.10 (sprik 0.30 mellom 3 svar): Extremt överhettad efter en uppgång på över 390 % på 126 dagar och +26 % på en vecka, med hög volatilitet.",
+     "DFENS (FJORD DEFENCE GR) -0.20: Svag vecka på -5,8 % och kursen 16 % under årshögsta, vilket försvagar den kortsiktiga bilden.",
+     "BORR (BORR DRILLING) -0.30: Kursen ligger 21,5 % under årshögsta och den senaste veckan är negativ, vilket talar emot ett köp."
+    ]
+   },
+   "llm": {
+    "calls": 36,
+    "cost_usd": 0.1094,
+    "tokens": 439793
+   },
+   "vs_benchmark_pct": -3.241,
+   "error": null,
+   "volatility_pct": 3.8,
+   "return_same_risk_pct": 9.87,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "trend10",
+   "name": "Trend 10",
+   "blurb": "Som Trend, men alltid opptil 10 like store plasser, så nesten alle pengene er i aksjer.",
+   "benchmark": false,
+   "variant_of": "trend",
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": "dot",
+   "last_date": "2026-12-30",
+   "equity": 116280.32,
+   "cash": 28.95,
+   "return_pct": 16.28,
+   "max_drawdown_pct": -2.013,
+   "avg_invested_pct": 91.6,
+   "fills": 26,
+   "closed_trades": 8,
+   "win_rate_pct": 37.5,
+   "fees": 260.0,
+   "dividends": 240.82,
+   "positions": [
+    {
+     "symbol": "BORR",
+     "qty": 212,
+     "avg": 46.73,
+     "last": 47.09,
+     "stop": 43.9,
+     "currency": "NOK",
+     "pnl_pct": 0.77
+    },
+    {
+     "symbol": "DDRIL",
+     "qty": 4355,
+     "avg": 2.38,
+     "last": 3.19,
+     "stop": 2.82,
+     "currency": "NOK",
+     "pnl_pct": 33.97
+    },
+    {
+     "symbol": "DFENS",
+     "qty": 630,
+     "avg": 17.11,
+     "last": 17.0,
+     "stop": 16.01,
+     "currency": "NOK",
+     "pnl_pct": -0.63
+    },
+    {
+     "symbol": "GN.CO",
+     "qty": 56,
+     "avg": 119.61,
+     "last": 144.8,
+     "stop": 137.17,
+     "currency": "DKK",
+     "pnl_pct": 21.06
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 446,
+     "avg": 22.51,
+     "last": 34.65,
+     "stop": 28.94,
+     "currency": "NOK",
+     "pnl_pct": 53.92
+    },
+    {
+     "symbol": "IDEX",
+     "qty": 873,
+     "avg": 11.86,
+     "last": 12.25,
+     "stop": 11.17,
+     "currency": "NOK",
+     "pnl_pct": 3.32
+    },
+    {
+     "symbol": "KID",
+     "qty": 65,
+     "avg": 150.28,
+     "last": 153.8,
+     "stop": 147.6,
+     "currency": "NOK",
+     "pnl_pct": 2.35
+    },
+    {
+     "symbol": "MEDI",
+     "qty": 30,
+     "avg": 316.16,
+     "last": 351.0,
+     "stop": 337.07,
+     "currency": "NOK",
+     "pnl_pct": 11.02
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 347,
+     "avg": 27.91,
+     "last": 32.45,
+     "stop": 30.41,
+     "currency": "NOK",
+     "pnl_pct": 16.25
+    },
+    {
+     "symbol": "NKR",
+     "qty": 508,
+     "avg": 19.01,
+     "last": 24.1,
+     "stop": 22.6,
+     "currency": "NOK",
+     "pnl_pct": 26.78
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-18",
+     "symbol": "BORR",
+     "side": "BUY",
+     "qty": 212,
+     "price": 46.7284,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-12-18",
+     "symbol": "DFENS",
+     "side": "BUY",
+     "qty": 630,
+     "price": 17.1086,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-12-17",
+     "symbol": "GMAB.CO",
+     "side": "SELL",
+     "qty": 1,
+     "price": 3607.8381,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -425.09,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-17",
+     "symbol": "RBREW.CO",
+     "side": "SELL",
+     "qty": 13,
+     "price": 485.6677,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -28.02,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-11",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 873,
+     "price": 11.8559,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "PNDORA.CO",
+     "side": "SELL",
+     "qty": 7,
+     "price": 891.8253,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -649.12,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-09",
+     "symbol": "GMAB.CO",
+     "side": "BUY",
+     "qty": 1,
+     "price": 3899.949,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "AMBU-B.CO",
+     "side": "SELL",
+     "qty": 78,
+     "price": 93.0181,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 724.29,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "DDRIL",
+     "side": "BUY",
+     "qty": 4355,
+     "price": 2.3812,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-12-07",
+     "symbol": "GMAB.CO",
+     "side": "SELL",
+     "qty": 1,
+     "price": 3886.5201,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 394.59,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-04",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 446,
+     "price": 22.5113,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "ORNBV.HE",
+     "side": "SELL",
+     "qty": 8,
+     "price": 100.3105,
+     "currency": "EUR",
+     "fx": 10.631,
+     "fee": 10.0,
+     "pnl": -149.52,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "AMBU-B.CO",
+     "side": "DIV",
+     "qty": 78,
+     "price": 0.56,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 0.0,
+     "pnl": 62.07,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "RBREW.CO",
+     "side": "BUY",
+     "qty": 13,
+     "price": 486.6432,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "MORLD",
+     "side": "BUY",
+     "qty": 347,
+     "price": 27.9139,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100330.71
+    ],
+    [
+     "2026-11-12",
+     100816.09
+    ],
+    [
+     "2026-11-13",
+     101451.66
+    ],
+    [
+     "2026-11-16",
+     101520.37
+    ],
+    [
+     "2026-11-17",
+     101617.51
+    ],
+    [
+     "2026-11-18",
+     100998.23
+    ],
+    [
+     "2026-11-19",
+     100619.98
+    ],
+    [
+     "2026-11-20",
+     99572.07
+    ],
+    [
+     "2026-11-23",
+     100695.95
+    ],
+    [
+     "2026-11-24",
+     100988.05
+    ],
+    [
+     "2026-11-25",
+     100357.74
+    ],
+    [
+     "2026-11-26",
+     101607.42
+    ],
+    [
+     "2026-11-27",
+     103423.69
+    ],
+    [
+     "2026-11-30",
+     103371.93
+    ],
+    [
+     "2026-12-01",
+     104292.34
+    ],
+    [
+     "2026-12-02",
+     105548.99
+    ],
+    [
+     "2026-12-03",
+     104999.03
+    ],
+    [
+     "2026-12-04",
+     105588.46
+    ],
+    [
+     "2026-12-07",
+     105832.22
+    ],
+    [
+     "2026-12-08",
+     106797.59
+    ],
+    [
+     "2026-12-09",
+     107180.7
+    ],
+    [
+     "2026-12-10",
+     107500.0
+    ],
+    [
+     "2026-12-11",
+     106454.21
+    ],
+    [
+     "2026-12-14",
+     107565.71
+    ],
+    [
+     "2026-12-15",
+     108545.41
+    ],
+    [
+     "2026-12-16",
+     110029.22
+    ],
+    [
+     "2026-12-17",
+     111429.19
+    ],
+    [
+     "2026-12-18",
+     111865.79
+    ],
+    [
+     "2026-12-21",
+     112692.0
+    ],
+    [
+     "2026-12-22",
+     112918.96
+    ],
+    [
+     "2026-12-23",
+     113773.13
+    ],
+    [
+     "2026-12-28",
+     115532.43
+    ],
+    [
+     "2026-12-29",
+     115971.9
+    ],
+    [
+     "2026-12-30",
+     116280.32
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 10.051,
+   "error": null,
+   "volatility_pct": 11.3,
+   "return_same_risk_pct": 18.22,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "tilbakefall10",
+   "name": "Tilbakefall 10",
+   "blurb": "Som Tilbakefall, men opptil 10 like store plasser, så nesten alle pengene kan være i aksjer.",
+   "benchmark": false,
+   "variant_of": "tilbakefall",
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": "dot",
+   "last_date": "2026-12-30",
+   "equity": 100065.17,
+   "cash": 81217.67,
+   "return_pct": 0.065,
+   "max_drawdown_pct": -3.77,
+   "avg_invested_pct": 52.4,
+   "fills": 112,
+   "closed_trades": 55,
+   "win_rate_pct": 65.5,
+   "fees": 1120.0,
+   "dividends": 0.0,
+   "positions": [
+    {
+     "symbol": "IDEX",
+     "qty": 766,
+     "avg": 12.91,
+     "last": 12.25,
+     "stop": 9.69,
+     "currency": "NOK",
+     "pnl_pct": -5.09
+    },
+    {
+     "symbol": "PLT",
+     "qty": 700,
+     "avg": 13.89,
+     "last": 13.52,
+     "stop": 12.03,
+     "currency": "NOK",
+     "pnl_pct": -2.64
+    }
+   ],
+   "pending": [
+    {
+     "side": "SELL",
+     "qty": 700,
+     "symbol": "PLT",
+     "reason": "time exit"
+    },
+    {
+     "side": "BUY",
+     "qty": 237,
+     "symbol": "APR",
+     "reason": "dip in uptrend (RSI 4)"
+    }
+   ],
+   "last_fills": [
+    {
+     "date": "2026-12-29",
+     "symbol": "NTI",
+     "side": "SELL",
+     "qty": 8349,
+     "price": 1.1894,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -420.89,
+     "reason": "time exit"
+    },
+    {
+     "date": "2026-12-28",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 766,
+     "price": 12.9064,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 10)"
+    },
+    {
+     "date": "2026-12-28",
+     "symbol": "ESSITY-B.ST",
+     "side": "SELL",
+     "qty": 35,
+     "price": 293.0534,
+     "currency": "SEK",
+     "fx": 0.9451,
+     "fee": 10.0,
+     "pnl": 99.44,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-28",
+     "symbol": "AZN.ST",
+     "side": "SELL",
+     "qty": 5,
+     "price": 1858.0705,
+     "currency": "SEK",
+     "fx": 0.9451,
+     "fee": 10.0,
+     "pnl": 71.04,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-23",
+     "symbol": "PLT",
+     "side": "BUY",
+     "qty": 700,
+     "price": 13.8869,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 6)"
+    },
+    {
+     "date": "2026-12-23",
+     "symbol": "MOWI",
+     "side": "SELL",
+     "qty": 44,
+     "price": 221.6891,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 173.94,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "ESSITY-B.ST",
+     "side": "BUY",
+     "qty": 35,
+     "price": 289.7448,
+     "currency": "SEK",
+     "fx": 0.9439,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 10)"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "KNEBV.HE",
+     "side": "SELL",
+     "qty": 15,
+     "price": 59.8301,
+     "currency": "EUR",
+     "fx": 10.631,
+     "fee": 10.0,
+     "pnl": 85.75,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "PROT",
+     "side": "SELL",
+     "qty": 19,
+     "price": 514.7425,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 141.8,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-22",
+     "symbol": "KCC",
+     "side": "SELL",
+     "qty": 94,
+     "price": 108.5457,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 506.45,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "NTI",
+     "side": "BUY",
+     "qty": 8349,
+     "price": 1.2386,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "dip in uptrend (RSI 3)"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "DSV.CO",
+     "side": "SELL",
+     "qty": 4,
+     "price": 1399.7998,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -94.73,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "NIBE-B.ST",
+     "side": "SELL",
+     "qty": 236,
+     "price": 42.2489,
+     "currency": "SEK",
+     "fx": 0.9439,
+     "fee": 10.0,
+     "pnl": -159.83,
+     "reason": "time exit"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "ASSA-B.ST",
+     "side": "SELL",
+     "qty": 26,
+     "price": 391.3043,
+     "currency": "SEK",
+     "fx": 0.9439,
+     "fee": 10.0,
+     "pnl": 58.96,
+     "reason": "bounce: close above 5-day average"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "PUBLI",
+     "side": "SELL",
+     "qty": 516,
+     "price": 18.4208,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -231.18,
+     "reason": "time exit"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100299.58
+    ],
+    [
+     "2026-11-12",
+     100427.71
+    ],
+    [
+     "2026-11-13",
+     100828.31
+    ],
+    [
+     "2026-11-16",
+     100950.0
+    ],
+    [
+     "2026-11-17",
+     100271.96
+    ],
+    [
+     "2026-11-18",
+     99275.91
+    ],
+    [
+     "2026-11-19",
+     99405.49
+    ],
+    [
+     "2026-11-20",
+     97144.24
+    ],
+    [
+     "2026-11-23",
+     98791.5
+    ],
+    [
+     "2026-11-24",
+     97814.21
+    ],
+    [
+     "2026-11-25",
+     97198.28
+    ],
+    [
+     "2026-11-26",
+     98463.78
+    ],
+    [
+     "2026-11-27",
+     99975.56
+    ],
+    [
+     "2026-11-30",
+     100504.89
+    ],
+    [
+     "2026-12-01",
+     100711.0
+    ],
+    [
+     "2026-12-02",
+     100967.52
+    ],
+    [
+     "2026-12-03",
+     100892.99
+    ],
+    [
+     "2026-12-04",
+     101145.46
+    ],
+    [
+     "2026-12-07",
+     101146.34
+    ],
+    [
+     "2026-12-08",
+     101063.6
+    ],
+    [
+     "2026-12-09",
+     101279.15
+    ],
+    [
+     "2026-12-10",
+     100781.49
+    ],
+    [
+     "2026-12-11",
+     100873.29
+    ],
+    [
+     "2026-12-14",
+     101384.54
+    ],
+    [
+     "2026-12-15",
+     100255.7
+    ],
+    [
+     "2026-12-16",
+     99569.38
+    ],
+    [
+     "2026-12-17",
+     99851.28
+    ],
+    [
+     "2026-12-18",
+     100669.81
+    ],
+    [
+     "2026-12-21",
+     100337.09
+    ],
+    [
+     "2026-12-22",
+     100517.65
+    ],
+    [
+     "2026-12-23",
+     100698.2
+    ],
+    [
+     "2026-12-28",
+     99873.77
+    ],
+    [
+     "2026-12-29",
+     99692.47
+    ],
+    [
+     "2026-12-30",
+     100065.17
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": -6.164,
+   "error": null,
+   "volatility_pct": 12.4,
+   "return_same_risk_pct": 0.07,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "sentiment10",
+   "name": "Sentiment 10",
+   "blurb": "Som Sentiment, men opptil 10 like store plasser, så nesten alle pengene er i aksjer.",
+   "benchmark": false,
+   "variant_of": "sentiment",
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": "dot",
+   "last_date": "2026-12-30",
+   "equity": 113507.96,
+   "cash": 123.91,
+   "return_pct": 13.508,
+   "max_drawdown_pct": -1.978,
+   "avg_invested_pct": 95.7,
+   "fills": 30,
+   "closed_trades": 10,
+   "win_rate_pct": 40.0,
+   "fees": 300.0,
+   "dividends": 96.6,
+   "positions": [
+    {
+     "symbol": "AFG",
+     "qty": 48,
+     "avg": 199.1,
+     "last": 231.5,
+     "stop": 223.38,
+     "currency": "NOK",
+     "pnl_pct": 16.27
+    },
+    {
+     "symbol": "CMBTO",
+     "qty": 51,
+     "avg": 199.1,
+     "last": 219.0,
+     "stop": 204.29,
+     "currency": "NOK",
+     "pnl_pct": 10.0
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 430,
+     "avg": 23.56,
+     "last": 34.65,
+     "stop": 28.94,
+     "currency": "NOK",
+     "pnl_pct": 47.06
+    },
+    {
+     "symbol": "IDEX",
+     "qty": 831,
+     "avg": 12.21,
+     "last": 12.25,
+     "stop": 11.17,
+     "currency": "NOK",
+     "pnl_pct": 0.36
+    },
+    {
+     "symbol": "KID",
+     "qty": 67,
+     "avg": 148.07,
+     "last": 153.8,
+     "stop": 147.6,
+     "currency": "NOK",
+     "pnl_pct": 3.87
+    },
+    {
+     "symbol": "KOG",
+     "qty": 26,
+     "avg": 394.9,
+     "last": 406.6,
+     "stop": 387.1,
+     "currency": "NOK",
+     "pnl_pct": 2.96
+    },
+    {
+     "symbol": "MEDI",
+     "qty": 30,
+     "avg": 316.16,
+     "last": 351.0,
+     "stop": 337.07,
+     "currency": "NOK",
+     "pnl_pct": 11.02
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 364,
+     "avg": 26.86,
+     "last": 32.45,
+     "stop": 30.41,
+     "currency": "NOK",
+     "pnl_pct": 20.8
+    },
+    {
+     "symbol": "NKR",
+     "qty": 508,
+     "avg": 19.01,
+     "last": 24.1,
+     "stop": 22.6,
+     "currency": "NOK",
+     "pnl_pct": 26.78
+    },
+    {
+     "symbol": "VEI",
+     "qty": 42,
+     "avg": 227.61,
+     "last": 251.5,
+     "stop": 244.89,
+     "currency": "NOK",
+     "pnl_pct": 10.49
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-22",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 51,
+     "price": 199.0995,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.52"
+    },
+    {
+     "date": "2026-12-21",
+     "symbol": "SATS",
+     "side": "SELL",
+     "qty": 213,
+     "price": 47.0533,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 209.45,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-15",
+     "symbol": "IDEX",
+     "side": "BUY",
+     "qty": 831,
+     "price": 12.2061,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.45"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "MOWI",
+     "side": "SELL",
+     "qty": 42,
+     "price": 226.1939,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -6.6,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "KOG",
+     "side": "BUY",
+     "qty": 26,
+     "price": 394.8974,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.60"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 430,
+     "price": 23.5618,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.52"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "NONG",
+     "side": "SELL",
+     "qty": 53,
+     "price": 181.0095,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -88.53,
+     "reason": "close below slow SMA"
+    },
+    {
+     "date": "2026-12-11",
+     "symbol": "GJF",
+     "side": "SELL",
+     "qty": 34,
+     "price": 284.4934,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 76.78,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "VEI",
+     "side": "BUY",
+     "qty": 42,
+     "price": 227.6137,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.51"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "SATS",
+     "side": "BUY",
+     "qty": 213,
+     "price": 46.023,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.54"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "GJF",
+     "side": "BUY",
+     "qty": 34,
+     "price": 281.9409,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.54"
+    },
+    {
+     "date": "2026-11-26",
+     "symbol": "AFG",
+     "side": "BUY",
+     "qty": 48,
+     "price": 199.0995,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.67"
+    },
+    {
+     "date": "2026-11-25",
+     "symbol": "SB1NO",
+     "side": "SELL",
+     "qty": 40,
+     "price": 229.4834,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -415.45,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-25",
+     "symbol": "WWIB",
+     "side": "SELL",
+     "qty": 11,
+     "price": 839.7614,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 70.8,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-25",
+     "symbol": "ENDUR",
+     "side": "SELL",
+     "qty": 74,
+     "price": 135.8035,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 473.88,
+     "reason": "stop hit"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100219.12
+    ],
+    [
+     "2026-11-12",
+     100415.27
+    ],
+    [
+     "2026-11-13",
+     101291.27
+    ],
+    [
+     "2026-11-16",
+     101304.22
+    ],
+    [
+     "2026-11-17",
+     101897.47
+    ],
+    [
+     "2026-11-18",
+     102120.82
+    ],
+    [
+     "2026-11-19",
+     101087.82
+    ],
+    [
+     "2026-11-20",
+     100100.65
+    ],
+    [
+     "2026-11-23",
+     101307.95
+    ],
+    [
+     "2026-11-24",
+     100468.33
+    ],
+    [
+     "2026-11-25",
+     100445.52
+    ],
+    [
+     "2026-11-26",
+     101246.38
+    ],
+    [
+     "2026-11-27",
+     102208.09
+    ],
+    [
+     "2026-11-30",
+     102598.39
+    ],
+    [
+     "2026-12-01",
+     102201.69
+    ],
+    [
+     "2026-12-02",
+     103494.11
+    ],
+    [
+     "2026-12-03",
+     103656.68
+    ],
+    [
+     "2026-12-04",
+     104758.54
+    ],
+    [
+     "2026-12-07",
+     105533.39
+    ],
+    [
+     "2026-12-08",
+     106058.74
+    ],
+    [
+     "2026-12-09",
+     106297.66
+    ],
+    [
+     "2026-12-10",
+     105872.81
+    ],
+    [
+     "2026-12-11",
+     104619.37
+    ],
+    [
+     "2026-12-14",
+     104865.11
+    ],
+    [
+     "2026-12-15",
+     106149.54
+    ],
+    [
+     "2026-12-16",
+     107303.89
+    ],
+    [
+     "2026-12-17",
+     107662.69
+    ],
+    [
+     "2026-12-18",
+     107982.59
+    ],
+    [
+     "2026-12-21",
+     107766.48
+    ],
+    [
+     "2026-12-22",
+     108652.31
+    ],
+    [
+     "2026-12-23",
+     109951.21
+    ],
+    [
+     "2026-12-28",
+     111859.61
+    ],
+    [
+     "2026-12-29",
+     112309.21
+    ],
+    [
+     "2026-12-30",
+     113507.96
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 7.279,
+   "error": null,
+   "volatility_pct": 11.5,
+   "return_same_risk_pct": 14.82,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "sprakmodell10",
+   "name": "Språkmodell 10",
+   "blurb": "Som Språkmodell, men opptil 10 like store plasser, så nesten alle pengene kan være i aksjer.",
+   "benchmark": false,
+   "variant_of": "sprakmodell",
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": "dot",
+   "last_date": "2026-12-30",
+   "equity": 113750.76,
+   "cash": 421.41,
+   "return_pct": 13.751,
+   "max_drawdown_pct": -1.955,
+   "avg_invested_pct": 91.7,
+   "fills": 22,
+   "closed_trades": 6,
+   "win_rate_pct": 33.3,
+   "fees": 220.0,
+   "dividends": 240.82,
+   "positions": [
+    {
+     "symbol": "ENDUR",
+     "qty": 64,
+     "avg": 166.08,
+     "last": 166.6,
+     "stop": 159.33,
+     "currency": "NOK",
+     "pnl_pct": 0.31
+    },
+    {
+     "symbol": "GN.CO",
+     "qty": 55,
+     "avg": 122.91,
+     "last": 144.8,
+     "stop": 137.17,
+     "currency": "DKK",
+     "pnl_pct": 17.81
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 419,
+     "avg": 24.56,
+     "last": 34.65,
+     "stop": 28.94,
+     "currency": "NOK",
+     "pnl_pct": 41.07
+    },
+    {
+     "symbol": "KID",
+     "qty": 65,
+     "avg": 150.28,
+     "last": 153.8,
+     "stop": 147.6,
+     "currency": "NOK",
+     "pnl_pct": 2.35
+    },
+    {
+     "symbol": "KOG",
+     "qty": 26,
+     "avg": 385.19,
+     "last": 406.6,
+     "stop": 387.1,
+     "currency": "NOK",
+     "pnl_pct": 5.56
+    },
+    {
+     "symbol": "MEDI",
+     "qty": 30,
+     "avg": 316.16,
+     "last": 351.0,
+     "stop": 337.07,
+     "currency": "NOK",
+     "pnl_pct": 11.02
+    },
+    {
+     "symbol": "MORLD",
+     "qty": 364,
+     "avg": 26.86,
+     "last": 32.45,
+     "stop": 30.41,
+     "currency": "NOK",
+     "pnl_pct": 20.8
+    },
+    {
+     "symbol": "NKR",
+     "qty": 508,
+     "avg": 19.01,
+     "last": 24.1,
+     "stop": 22.6,
+     "currency": "NOK",
+     "pnl_pct": 26.78
+    },
+    {
+     "symbol": "SNTIA",
+     "qty": 103,
+     "avg": 98.05,
+     "last": 106.4,
+     "stop": 101.74,
+     "currency": "NOK",
+     "pnl_pct": 8.52
+    },
+    {
+     "symbol": "SUBC",
+     "qty": 26,
+     "avg": 375.59,
+     "last": 413.6,
+     "stop": 392.17,
+     "currency": "NOK",
+     "pnl_pct": 10.12
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-18",
+     "symbol": "ENDUR",
+     "side": "BUY",
+     "qty": 64,
+     "price": 166.083,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.35"
+    },
+    {
+     "date": "2026-12-17",
+     "symbol": "GMAB.CO",
+     "side": "SELL",
+     "qty": 1,
+     "price": 3607.8381,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -425.09,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-11",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 419,
+     "price": 24.5623,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.20"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "PNDORA.CO",
+     "side": "SELL",
+     "qty": 7,
+     "price": 891.8253,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -649.12,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-09",
+     "symbol": "GMAB.CO",
+     "side": "BUY",
+     "qty": 1,
+     "price": 3899.949,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.30"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "AMBU-B.CO",
+     "side": "SELL",
+     "qty": 78,
+     "price": 93.0181,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 724.29,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "KOG",
+     "side": "BUY",
+     "qty": 26,
+     "price": 385.1925,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.30"
+    },
+    {
+     "date": "2026-12-07",
+     "symbol": "GMAB.CO",
+     "side": "SELL",
+     "qty": 1,
+     "price": 3886.5201,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 394.59,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-04",
+     "symbol": "SUBC",
+     "side": "BUY",
+     "qty": 26,
+     "price": 375.5877,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.25"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "ORNBV.HE",
+     "side": "SELL",
+     "qty": 8,
+     "price": 100.3105,
+     "currency": "EUR",
+     "fx": 10.631,
+     "fee": 10.0,
+     "pnl": -149.52,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "AMBU-B.CO",
+     "side": "DIV",
+     "qty": 78,
+     "price": 0.56,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 0.0,
+     "pnl": 62.07,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SNTIA",
+     "side": "BUY",
+     "qty": 103,
+     "price": 98.049,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.25"
+    },
+    {
+     "date": "2026-12-01",
+     "symbol": "CARL-B.CO",
+     "side": "SELL",
+     "qty": 6,
+     "price": 966.1774,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": -460.44,
+     "reason": "stop hit"
+    },
+    {
+     "date": "2026-11-17",
+     "symbol": "KID",
+     "side": "DIV",
+     "qty": 65,
+     "price": 2.75,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 178.75,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-12",
+     "symbol": "GN.CO",
+     "side": "BUY",
+     "qty": 55,
+     "price": 122.9114,
+     "currency": "DKK",
+     "fx": 1.421,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "uptrend, score +0.25"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100082.19
+    ],
+    [
+     "2026-11-12",
+     99683.01
+    ],
+    [
+     "2026-11-13",
+     100212.07
+    ],
+    [
+     "2026-11-16",
+     100381.59
+    ],
+    [
+     "2026-11-17",
+     99983.42
+    ],
+    [
+     "2026-11-18",
+     99565.33
+    ],
+    [
+     "2026-11-19",
+     99033.37
+    ],
+    [
+     "2026-11-20",
+     98419.54
+    ],
+    [
+     "2026-11-23",
+     99449.71
+    ],
+    [
+     "2026-11-24",
+     100474.46
+    ],
+    [
+     "2026-11-25",
+     100758.07
+    ],
+    [
+     "2026-11-26",
+     101954.76
+    ],
+    [
+     "2026-11-27",
+     103695.57
+    ],
+    [
+     "2026-11-30",
+     103631.43
+    ],
+    [
+     "2026-12-01",
+     104384.33
+    ],
+    [
+     "2026-12-02",
+     105481.34
+    ],
+    [
+     "2026-12-03",
+     105201.12
+    ],
+    [
+     "2026-12-04",
+     105966.57
+    ],
+    [
+     "2026-12-07",
+     106093.31
+    ],
+    [
+     "2026-12-08",
+     105650.89
+    ],
+    [
+     "2026-12-09",
+     106303.66
+    ],
+    [
+     "2026-12-10",
+     106092.0
+    ],
+    [
+     "2026-12-11",
+     104255.94
+    ],
+    [
+     "2026-12-14",
+     104593.19
+    ],
+    [
+     "2026-12-15",
+     105571.69
+    ],
+    [
+     "2026-12-16",
+     106121.83
+    ],
+    [
+     "2026-12-17",
+     106373.08
+    ],
+    [
+     "2026-12-18",
+     106668.41
+    ],
+    [
+     "2026-12-21",
+     107273.87
+    ],
+    [
+     "2026-12-22",
+     108992.56
+    ],
+    [
+     "2026-12-23",
+     110922.71
+    ],
+    [
+     "2026-12-28",
+     112552.14
+    ],
+    [
+     "2026-12-29",
+     113255.29
+    ],
+    [
+     "2026-12-30",
+     113750.76
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 7.522,
+   "error": null,
+   "volatility_pct": 12.2,
+   "return_same_risk_pct": 14.25,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "scoretopp",
+   "name": "Score topp 10",
+   "blurb": "Holder de 10 aksjene med høyest aksjescore, bytter månedlig.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": 0.067,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 117746.66,
+   "cash": 5912.16,
+   "return_pct": 17.747,
+   "max_drawdown_pct": -3.101,
+   "avg_invested_pct": 95.1,
+   "fills": 28,
+   "closed_trades": 9,
+   "win_rate_pct": 55.6,
+   "fees": 280.0,
+   "dividends": 1852.83,
+   "positions": [
+    {
+     "symbol": "AFG",
+     "qty": 48,
+     "avg": 204.1,
+     "last": 231.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 13.42
+    },
+    {
+     "symbol": "BWLPG",
+     "qty": 42,
+     "avg": 232.12,
+     "last": 245.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 5.81
+    },
+    {
+     "symbol": "FRO",
+     "qty": 20,
+     "avg": 489.84,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.63
+    },
+    {
+     "symbol": "GOD",
+     "qty": 643,
+     "avg": 15.56,
+     "last": 17.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 14.41
+    },
+    {
+     "symbol": "HSHP",
+     "qty": 62,
+     "avg": 159.08,
+     "last": 179.2,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.65
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 434,
+     "avg": 22.96,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 50.9
+    },
+    {
+     "symbol": "MOWI",
+     "qty": 42,
+     "avg": 226.11,
+     "last": 225.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.14
+    },
+    {
+     "symbol": "ODL",
+     "qty": 93,
+     "avg": 105.05,
+     "last": 113.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 7.57
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 172,
+     "avg": 57.83,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.28
+    },
+    {
+     "symbol": "WWI",
+     "qty": 10,
+     "avg": 922.46,
+     "last": 1012.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 9.71
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-18",
+     "symbol": "HSHP",
+     "side": "DIV",
+     "qty": 62,
+     "price": 1.9962,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 123.76,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 20,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 469.58,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "BWLPG",
+     "side": "DIV",
+     "qty": 42,
+     "price": 12.7189,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 534.19,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "GOD",
+     "side": "BUY",
+     "qty": 643,
+     "price": 15.5578,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (78)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "FRO",
+     "side": "BUY",
+     "qty": 20,
+     "price": 489.8448,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (78)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 434,
+     "price": 22.9615,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (78)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "HSHP",
+     "side": "BUY",
+     "qty": 62,
+     "price": 159.0795,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "AFG",
+     "side": "BUY",
+     "qty": 48,
+     "price": 204.102,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "WWI",
+     "side": "BUY",
+     "qty": 10,
+     "price": 922.461,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 172,
+     "price": 57.8289,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "BWLPG",
+     "side": "BUY",
+     "qty": 42,
+     "price": 232.116,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (80)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "ODL",
+     "side": "BUY",
+     "qty": 93,
+     "price": 105.0525,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (80)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "ZAP",
+     "side": "SELL",
+     "qty": 165,
+     "price": 60.7696,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 392.67,
+     "reason": "dropped out of top scores"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "WWIB",
+     "side": "SELL",
+     "qty": 11,
+     "price": 887.556,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 596.54,
+     "reason": "dropped out of top scores"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SBNOR",
+     "side": "SELL",
+     "qty": 46,
+     "price": 204.8475,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -182.81,
+     "reason": "dropped out of top scores"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100152.39
+    ],
+    [
+     "2026-11-12",
+     99907.69
+    ],
+    [
+     "2026-11-13",
+     100538.99
+    ],
+    [
+     "2026-11-16",
+     100322.29
+    ],
+    [
+     "2026-11-17",
+     100458.04
+    ],
+    [
+     "2026-11-18",
+     100908.79
+    ],
+    [
+     "2026-11-19",
+     100557.09
+    ],
+    [
+     "2026-11-20",
+     98925.19
+    ],
+    [
+     "2026-11-23",
+     100410.39
+    ],
+    [
+     "2026-11-24",
+     98951.29
+    ],
+    [
+     "2026-11-25",
+     98855.09
+    ],
+    [
+     "2026-11-26",
+     100606.79
+    ],
+    [
+     "2026-11-27",
+     100974.94
+    ],
+    [
+     "2026-11-30",
+     101972.34
+    ],
+    [
+     "2026-12-01",
+     101868.94
+    ],
+    [
+     "2026-12-02",
+     102010.37
+    ],
+    [
+     "2026-12-03",
+     102977.96
+    ],
+    [
+     "2026-12-04",
+     102864.16
+    ],
+    [
+     "2026-12-07",
+     103882.36
+    ],
+    [
+     "2026-12-08",
+     105889.64
+    ],
+    [
+     "2026-12-09",
+     106938.24
+    ],
+    [
+     "2026-12-10",
+     106493.54
+    ],
+    [
+     "2026-12-11",
+     103622.09
+    ],
+    [
+     "2026-12-14",
+     103637.35
+    ],
+    [
+     "2026-12-15",
+     103741.24
+    ],
+    [
+     "2026-12-16",
+     104999.5
+    ],
+    [
+     "2026-12-17",
+     107828.84
+    ],
+    [
+     "2026-12-18",
+     108999.06
+    ],
+    [
+     "2026-12-21",
+     110024.36
+    ],
+    [
+     "2026-12-22",
+     111631.01
+    ],
+    [
+     "2026-12-23",
+     112509.66
+    ],
+    [
+     "2026-12-28",
+     114250.81
+    ],
+    [
+     "2026-12-29",
+     116380.56
+    ],
+    [
+     "2026-12-30",
+     117746.66
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 11.518,
+   "error": null,
+   "volatility_pct": 17.4,
+   "return_same_risk_pct": 12.85,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "scoretopp_ask",
+   "name": "Score topp 10 ASK",
+   "blurb": "Som Score topp 10, men bare aksjer som kan eies på aksjesparekonto, og med kurtasje som hos norsk megler.",
+   "benchmark": false,
+   "variant_of": "scoretopp",
+   "ask_only": true,
+   "historical_excess": 0.067,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 116178.66,
+   "cash": 5494.31,
+   "return_pct": 16.179,
+   "max_drawdown_pct": -2.732,
+   "avg_invested_pct": 95.3,
+   "fills": 28,
+   "closed_trades": 9,
+   "win_rate_pct": 44.4,
+   "fees": 812.0,
+   "dividends": 1096.3,
+   "positions": [
+    {
+     "symbol": "AFG",
+     "qty": 47,
+     "avg": 204.1,
+     "last": 231.5,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 13.42
+    },
+    {
+     "symbol": "CMBTO",
+     "qty": 53,
+     "avg": 181.69,
+     "last": 219.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 20.53
+    },
+    {
+     "symbol": "FRO",
+     "qty": 19,
+     "avg": 489.84,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.63
+    },
+    {
+     "symbol": "GJF",
+     "qty": 34,
+     "avg": 288.34,
+     "last": 295.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.52
+    },
+    {
+     "symbol": "GOD",
+     "qty": 636,
+     "avg": 15.56,
+     "last": 17.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 14.41
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 429,
+     "avg": 22.96,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 50.9
+    },
+    {
+     "symbol": "MOWI",
+     "qty": 42,
+     "avg": 226.11,
+     "last": 225.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": -0.14
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 170,
+     "avg": 57.83,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.28
+    },
+    {
+     "symbol": "SUBC",
+     "qty": 25,
+     "avg": 380.19,
+     "last": 413.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.79
+    },
+    {
+     "symbol": "WWI",
+     "qty": 10,
+     "avg": 922.46,
+     "last": 1012.0,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 9.71
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 19,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 446.1,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "CMBTO",
+     "side": "DIV",
+     "qty": 53,
+     "price": 6.4123,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 339.85,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 53,
+     "price": 181.6908,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (77)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "GJF",
+     "side": "BUY",
+     "qty": 34,
+     "price": 288.3441,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (77)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SUBC",
+     "side": "BUY",
+     "qty": 25,
+     "price": 380.19,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (77)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "GOD",
+     "side": "BUY",
+     "qty": 636,
+     "price": 15.5578,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (78)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "FRO",
+     "side": "BUY",
+     "qty": 19,
+     "price": 489.8448,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (78)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 429,
+     "price": 22.9615,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (78)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "AFG",
+     "side": "BUY",
+     "qty": 47,
+     "price": 204.102,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "WWI",
+     "side": "BUY",
+     "qty": 10,
+     "price": 922.461,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 170,
+     "price": 57.8289,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 score (79)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "ZAP",
+     "side": "SELL",
+     "qty": 165,
+     "price": 60.7696,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 373.67,
+     "reason": "dropped out of top scores"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "WWIB",
+     "side": "SELL",
+     "qty": 11,
+     "price": 887.556,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 577.54,
+     "reason": "dropped out of top scores"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SBNOR",
+     "side": "SELL",
+     "qty": 46,
+     "price": 204.8475,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": -201.81,
+     "reason": "dropped out of top scores"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SB1NO",
+     "side": "SELL",
+     "qty": 40,
+     "price": 232.3838,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": -318.44,
+     "reason": "dropped out of top scores"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     99749.53
+    ],
+    [
+     "2026-11-12",
+     99627.33
+    ],
+    [
+     "2026-11-13",
+     100219.91
+    ],
+    [
+     "2026-11-16",
+     100121.21
+    ],
+    [
+     "2026-11-17",
+     100498.79
+    ],
+    [
+     "2026-11-18",
+     100794.34
+    ],
+    [
+     "2026-11-19",
+     100530.12
+    ],
+    [
+     "2026-11-20",
+     99151.44
+    ],
+    [
+     "2026-11-23",
+     100628.32
+    ],
+    [
+     "2026-11-24",
+     99148.54
+    ],
+    [
+     "2026-11-25",
+     98865.36
+    ],
+    [
+     "2026-11-26",
+     100413.06
+    ],
+    [
+     "2026-11-27",
+     100492.0
+    ],
+    [
+     "2026-11-30",
+     100932.6
+    ],
+    [
+     "2026-12-01",
+     100684.4
+    ],
+    [
+     "2026-12-02",
+     100690.85
+    ],
+    [
+     "2026-12-03",
+     101098.7
+    ],
+    [
+     "2026-12-04",
+     101225.9
+    ],
+    [
+     "2026-12-07",
+     102320.9
+    ],
+    [
+     "2026-12-08",
+     104064.26
+    ],
+    [
+     "2026-12-09",
+     105060.91
+    ],
+    [
+     "2026-12-10",
+     104563.36
+    ],
+    [
+     "2026-12-11",
+     102190.81
+    ],
+    [
+     "2026-12-14",
+     102473.31
+    ],
+    [
+     "2026-12-15",
+     102627.56
+    ],
+    [
+     "2026-12-16",
+     103927.01
+    ],
+    [
+     "2026-12-17",
+     106535.71
+    ],
+    [
+     "2026-12-18",
+     107399.56
+    ],
+    [
+     "2026-12-21",
+     108370.01
+    ],
+    [
+     "2026-12-22",
+     110364.81
+    ],
+    [
+     "2026-12-23",
+     111628.81
+    ],
+    [
+     "2026-12-28",
+     113201.11
+    ],
+    [
+     "2026-12-29",
+     115083.31
+    ],
+    [
+     "2026-12-30",
+     116178.66
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 9.95,
+   "error": null,
+   "volatility_pct": 16.0,
+   "return_same_risk_pct": 12.73,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "momentum_ask",
+   "name": "Momentum ASK",
+   "blurb": "Som Momentum, men bare aksjer som kan eies på aksjesparekonto, og med kurtasje som hos norsk megler.",
+   "benchmark": false,
+   "variant_of": "momentum",
+   "ask_only": true,
+   "historical_excess": 0.085,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 131526.09,
+   "cash": 5812.27,
+   "return_pct": 31.526,
+   "max_drawdown_pct": -3.405,
+   "avg_invested_pct": 96.0,
+   "fills": 16,
+   "closed_trades": 3,
+   "win_rate_pct": 100.0,
+   "fees": 464.0,
+   "dividends": 1250.6,
+   "positions": [
+    {
+     "symbol": "CRNA",
+     "qty": 1290,
+     "avg": 8.32,
+     "last": 9.03,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 8.48
+    },
+    {
+     "symbol": "FRO",
+     "qty": 23,
+     "avg": 419.61,
+     "last": 546.8,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 30.31
+    },
+    {
+     "symbol": "HAUTO",
+     "qty": 56,
+     "avg": 171.99,
+     "last": 176.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 2.86
+    },
+    {
+     "symbol": "HUNT",
+     "qty": 624,
+     "avg": 15.51,
+     "last": 34.65,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 123.44
+    },
+    {
+     "symbol": "NSKOG",
+     "qty": 267,
+     "avg": 36.42,
+     "last": 43.6,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 19.72
+    },
+    {
+     "symbol": "OKEA",
+     "qty": 214,
+     "avg": 45.52,
+     "last": 50.7,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 11.37
+    },
+    {
+     "symbol": "SMOP",
+     "qty": 187,
+     "avg": 57.83,
+     "last": 68.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 18.28
+    },
+    {
+     "symbol": "VAR",
+     "qty": 239,
+     "avg": 45.22,
+     "last": 45.78,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 1.23
+    },
+    {
+     "symbol": "WAWI",
+     "qty": 60,
+     "avg": 160.68,
+     "last": 181.4,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 12.89
+    },
+    {
+     "symbol": "ZAP",
+     "qty": 165,
+     "avg": 58.33,
+     "last": 77.9,
+     "stop": 0.0,
+     "currency": "NOK",
+     "pnl_pct": 33.55
+    }
+   ],
+   "pending": [],
+   "last_fills": [
+    {
+     "date": "2026-12-08",
+     "symbol": "FRO",
+     "side": "DIV",
+     "qty": 23,
+     "price": 23.4791,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 540.02,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "VAR",
+     "side": "BUY",
+     "qty": 239,
+     "price": 45.2226,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+97%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "SMOP",
+     "side": "BUY",
+     "qty": 187,
+     "price": 57.8289,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+110%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CRNA",
+     "side": "BUY",
+     "qty": 1290,
+     "price": 8.3242,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+800%)"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "PLT",
+     "side": "SELL",
+     "qty": 860,
+     "price": 14.9525,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 3193.35,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "GOD",
+     "side": "SELL",
+     "qty": 649,
+     "price": 15.5422,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 382.97,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "CMBTO",
+     "side": "SELL",
+     "qty": 61,
+     "price": 181.5092,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 1412.45,
+     "reason": "dropped out of top ranks"
+    },
+    {
+     "date": "2026-12-02",
+     "symbol": "OKEA",
+     "side": "DIV",
+     "qty": 214,
+     "price": 2.0,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 428.0,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-23",
+     "symbol": "HAUTO",
+     "side": "DIV",
+     "qty": 56,
+     "price": 5.0461,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 0.0,
+     "pnl": 282.58,
+     "reason": "dividend"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "GOD",
+     "side": "BUY",
+     "qty": 649,
+     "price": 14.9074,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+108%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "PLT",
+     "side": "BUY",
+     "qty": 860,
+     "price": 11.2056,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+116%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "OKEA",
+     "side": "BUY",
+     "qty": 214,
+     "price": 45.5227,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+116%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 61,
+     "price": 157.8789,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+125%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "HAUTO",
+     "side": "BUY",
+     "qty": 56,
+     "price": 171.9859,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+127%)"
+    },
+    {
+     "date": "2026-11-11",
+     "symbol": "ZAP",
+     "side": "BUY",
+     "qty": 165,
+     "price": 58.3291,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 29.0,
+     "pnl": 0.0,
+     "reason": "top 10 momentum 12-1 (+127%)"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     101039.96
+    ],
+    [
+     "2026-11-12",
+     100863.77
+    ],
+    [
+     "2026-11-13",
+     100953.68
+    ],
+    [
+     "2026-11-16",
+     101904.66
+    ],
+    [
+     "2026-11-17",
+     102421.38
+    ],
+    [
+     "2026-11-18",
+     102988.91
+    ],
+    [
+     "2026-11-19",
+     102644.26
+    ],
+    [
+     "2026-11-20",
+     100198.0
+    ],
+    [
+     "2026-11-23",
+     103682.04
+    ],
+    [
+     "2026-11-24",
+     103559.89
+    ],
+    [
+     "2026-11-25",
+     103704.04
+    ],
+    [
+     "2026-11-26",
+     104821.69
+    ],
+    [
+     "2026-11-27",
+     106366.99
+    ],
+    [
+     "2026-11-30",
+     109755.84
+    ],
+    [
+     "2026-12-01",
+     111173.84
+    ],
+    [
+     "2026-12-02",
+     112532.59
+    ],
+    [
+     "2026-12-03",
+     114202.85
+    ],
+    [
+     "2026-12-04",
+     113686.24
+    ],
+    [
+     "2026-12-07",
+     114388.99
+    ],
+    [
+     "2026-12-08",
+     116258.58
+    ],
+    [
+     "2026-12-09",
+     117151.18
+    ],
+    [
+     "2026-12-10",
+     117778.77
+    ],
+    [
+     "2026-12-11",
+     113768.43
+    ],
+    [
+     "2026-12-14",
+     114005.45
+    ],
+    [
+     "2026-12-15",
+     115645.03
+    ],
+    [
+     "2026-12-16",
+     117768.57
+    ],
+    [
+     "2026-12-17",
+     120450.77
+    ],
+    [
+     "2026-12-18",
+     121155.82
+    ],
+    [
+     "2026-12-21",
+     122139.02
+    ],
+    [
+     "2026-12-22",
+     124371.57
+    ],
+    [
+     "2026-12-23",
+     125649.25
+    ],
+    [
+     "2026-12-28",
+     127408.34
+    ],
+    [
+     "2026-12-29",
+     129381.79
+    ],
+    [
+     "2026-12-30",
+     131526.09
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": 25.297,
+   "error": null,
+   "volatility_pct": 20.8,
+   "return_same_risk_pct": 19.1,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  },
+  {
+   "key": "dagshandel",
+   "name": "Dagshandel",
+   "blurb": "Kjøper på åpning, selger alt på sluttkurs samme dag.",
+   "benchmark": false,
+   "variant_of": null,
+   "ask_only": false,
+   "historical_excess": null,
+   "line_style": null,
+   "last_date": "2026-12-30",
+   "equity": 95742.02,
+   "cash": 95742.02,
+   "return_pct": -4.258,
+   "max_drawdown_pct": -9.933,
+   "avg_invested_pct": 0.0,
+   "fills": 340,
+   "closed_trades": 170,
+   "win_rate_pct": 50.0,
+   "fees": 3400.0,
+   "dividends": 0.0,
+   "positions": [],
+   "pending": [
+    {
+     "side": "BUY",
+     "qty": 523,
+     "symbol": "HUNT",
+     "reason": "day trade: uptrend"
+    },
+    {
+     "side": "BUY",
+     "qty": 18,
+     "symbol": "OET",
+     "reason": "day trade: uptrend"
+    },
+    {
+     "side": "BUY",
+     "qty": 33,
+     "symbol": "FRO",
+     "reason": "day trade: uptrend"
+    },
+    {
+     "side": "BUY",
+     "qty": 3818,
+     "symbol": "ACR",
+     "reason": "day trade: uptrend"
+    },
+    {
+     "side": "BUY",
+     "qty": 82,
+     "symbol": "CMBTO",
+     "reason": "day trade: uptrend"
+    }
+   ],
+   "last_fills": [
+    {
+     "date": "2026-12-30",
+     "symbol": "CMBTO",
+     "side": "SELL",
+     "qty": 84,
+     "price": 218.8905,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 307.77,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "NRC",
+     "side": "SELL",
+     "qty": 1662,
+     "price": 10.5547,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": -559.66,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "FRO",
+     "side": "SELL",
+     "qty": 33,
+     "price": 546.5266,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 196.47,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "HUNT",
+     "side": "SELL",
+     "qty": 550,
+     "price": 34.6327,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 906.41,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "OET",
+     "side": "SELL",
+     "qty": 19,
+     "price": 962.5185,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 161.8,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "CMBTO",
+     "side": "BUY",
+     "qty": 84,
+     "price": 215.1075,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "NRC",
+     "side": "BUY",
+     "qty": 1662,
+     "price": 10.8854,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "FRO",
+     "side": "BUY",
+     "qty": 33,
+     "price": 540.27,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "HUNT",
+     "side": "BUY",
+     "qty": 550,
+     "price": 32.9665,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "OET",
+     "side": "BUY",
+     "qty": 19,
+     "price": 953.4765,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 0.0,
+     "reason": "day trade: uptrend"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "OTL",
+     "side": "SELL",
+     "qty": 276,
+     "price": 64.5677,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 248.31,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "KCC",
+     "side": "SELL",
+     "qty": 153,
+     "price": 116.9415,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 217.02,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "OET",
+     "side": "SELL",
+     "qty": 19,
+     "price": 934.5325,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 561.53,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "NRC",
+     "side": "SELL",
+     "qty": 1655,
+     "price": 10.7946,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 137.71,
+     "reason": "flat at close"
+    },
+    {
+     "date": "2026-12-29",
+     "symbol": "FRO",
+     "side": "SELL",
+     "qty": 34,
+     "price": 533.5331,
+     "currency": "NOK",
+     "fx": 1.0,
+     "fee": 10.0,
+     "pnl": 679.4,
+     "reason": "flat at close"
+    }
+   ],
+   "curve": [
+    [
+     "2026-11-10",
+     100000.0
+    ],
+    [
+     "2026-11-11",
+     100798.22
+    ],
+    [
+     "2026-11-12",
+     100075.29
+    ],
+    [
+     "2026-11-13",
+     99416.07
+    ],
+    [
+     "2026-11-16",
+     97702.0
+    ],
+    [
+     "2026-11-17",
+     97363.86
+    ],
+    [
+     "2026-11-18",
+     96218.84
+    ],
+    [
+     "2026-11-19",
+     96164.46
+    ],
+    [
+     "2026-11-20",
+     94935.42
+    ],
+    [
+     "2026-11-23",
+     95941.99
+    ],
+    [
+     "2026-11-24",
+     94611.62
+    ],
+    [
+     "2026-11-25",
+     94305.68
+    ],
+    [
+     "2026-11-26",
+     95129.22
+    ],
+    [
+     "2026-11-27",
+     95377.59
+    ],
+    [
+     "2026-11-30",
+     95549.36
+    ],
+    [
+     "2026-12-01",
+     93968.32
+    ],
+    [
+     "2026-12-02",
+     92995.87
+    ],
+    [
+     "2026-12-03",
+     92737.13
+    ],
+    [
+     "2026-12-04",
+     92591.46
+    ],
+    [
+     "2026-12-07",
+     92577.23
+    ],
+    [
+     "2026-12-08",
+     92600.22
+    ],
+    [
+     "2026-12-09",
+     92955.96
+    ],
+    [
+     "2026-12-10",
+     91380.6
+    ],
+    [
+     "2026-12-11",
+     90785.81
+    ],
+    [
+     "2026-12-14",
+     91979.27
+    ],
+    [
+     "2026-12-15",
+     91950.23
+    ],
+    [
+     "2026-12-16",
+     93425.63
+    ],
+    [
+     "2026-12-17",
+     94875.33
+    ],
+    [
+     "2026-12-18",
+     93784.73
+    ],
+    [
+     "2026-12-21",
+     92351.67
+    ],
+    [
+     "2026-12-22",
+     92172.67
+    ],
+    [
+     "2026-12-23",
+     92326.74
+    ],
+    [
+     "2026-12-28",
+     92985.26
+    ],
+    [
+     "2026-12-29",
+     94779.23
+    ],
+    [
+     "2026-12-30",
+     95742.02
+    ]
+   ],
+   "journal": null,
+   "llm": null,
+   "vs_benchmark_pct": -10.487,
+   "error": null,
+   "volatility_pct": 16.1,
+   "return_same_risk_pct": -3.33,
+   "days": 34,
+   "t_vs_benchmark": null,
+   "tracking_error_pct": null,
+   "excess_annual_pct": null,
+   "years_needed": null,
+   "t_vs_history": null
+  }
+ ],
+ "universe": {
+  "total": 357,
+  "tradable": 207
+ },
+ "index": {
+  "name": "OSEBX",
+  "return_pct": 5.24,
+  "curve": [
+   [
+    "2026-11-10",
+    0.0
+   ],
+   [
+    "2026-11-11",
+    1.205
+   ],
+   [
+    "2026-11-12",
+    1.207
+   ],
+   [
+    "2026-11-13",
+    1.459
+   ],
+   [
+    "2026-11-16",
+    1.044
+   ],
+   [
+    "2026-11-17",
+    0.696
+   ],
+   [
+    "2026-11-18",
+    -0.363
+   ],
+   [
+    "2026-11-19",
+    -0.608
+   ],
+   [
+    "2026-11-20",
+    -2.101
+   ],
+   [
+    "2026-11-23",
+    -1.608
+   ],
+   [
+    "2026-11-24",
+    -2.463
+   ],
+   [
+    "2026-11-25",
+    -2.479
+   ],
+   [
+    "2026-11-26",
+    -1.053
+   ],
+   [
+    "2026-11-27",
+    -0.397
+   ],
+   [
+    "2026-11-30",
+    0.161
+   ],
+   [
+    "2026-12-01",
+    1.213
+   ],
+   [
+    "2026-12-02",
+    2.587
+   ],
+   [
+    "2026-12-03",
+    2.116
+   ],
+   [
+    "2026-12-04",
+    2.203
+   ],
+   [
+    "2026-12-07",
+    2.948
+   ],
+   [
+    "2026-12-08",
+    2.814
+   ],
+   [
+    "2026-12-09",
+    3.399
+   ],
+   [
+    "2026-12-10",
+    2.463
+   ],
+   [
+    "2026-12-11",
+    -0.53
+   ],
+   [
+    "2026-12-14",
+    0.475
+   ],
+   [
+    "2026-12-15",
+    -0.702
+   ],
+   [
+    "2026-12-16",
+    -1.194
+   ],
+   [
+    "2026-12-17",
+    -0.247
+   ],
+   [
+    "2026-12-18",
+    1.057
+   ],
+   [
+    "2026-12-21",
+    1.904
+   ],
+   [
+    "2026-12-22",
+    3.058
+   ],
+   [
+    "2026-12-23",
+    3.535
+   ],
+   [
+    "2026-12-28",
+    4.145
+   ],
+   [
+    "2026-12-29",
+    5.304
+   ],
+   [
+    "2026-12-30",
+    5.24
+   ],
+   [
+    "2026-12-31",
+    5.24
+   ]
+  ]
+ },
+ "data_check": {
+  "date": "2026-12-30",
+  "compared": 244,
+  "mismatched": []
+ }
+}
